@@ -2,11 +2,12 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 11/28/2026, 10:29:42 AM
+updateTime:: 11/29/2026, 9:02:53 AM
 
 - ## [[2026-11-28 Saturday]]
-	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 256 live works (every link checked) + 157 video demos, each with a GIF preview and creator credit. Updated daily.
+	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 258 live works (every link checked) + 157 video demos, each with a GIF preview and creator credit. Updated daily.
 	- [[github.com/phone-harness/phone-harness]] - let your agent control your phone
+	- [[github.com/pithings/unkernel]] - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 	- [[github.com/thtbee/nectarlink]] - Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account.
 - ## [[2026-11-27 Friday]]
 	- [[github.com/poco-ai/Agentero]] - Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。
@@ -22,7 +23,6 @@ updateTime:: 11/28/2026, 10:29:42 AM
 - ## [[2026-11-18 Wednesday]]
 	- [[github.com/EEliberto/SurgeRelay-macOS]] - 在 Mac 上管理、转换、编辑或分发 Surge 模块，通过固定订阅地址让 iPhone、iPad、Apple TV 和 Mac 等多款设备保持同步。
 	- [[github.com/hzeller/timg]] - A terminal image and video viewer.
-	- [[github.com/pingdotgg/t3code]] - The best way to control Claude Code, Codex and more from any computer or phone
 	- [[github.com/Zleap-AI/SAG-Wiki]] - A lightweight knowledge base for people and agents, with ultra fast indexing and most precise retrieval.
 - ## [[2026-11-17 Tuesday]]
 	- [[github.com/arcboxlabs/arcbox]] - Run AI agents on real and isolated machines — own kernel, filesystem, and network — with <100ms boot. Local first, OCI compatible, pure Rust.
@@ -1797,7 +1797,7 @@ updateTime:: 11/28/2026, 10:29:42 AM
 	- [[github.com/cachix/cachix]] - Command line client for Nix binary cache hosting:
 	- [[github.com/coleam00/Archon]] - The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.
 	- [[github.com/emcie-co/parlant]] - Parlant lets you build and operate reliable CX and support agents from your own AI coding agents.
-	- [[github.com/fastrepl/anarlog]] - Open source Granola AI Alternative
+	- [[github.com/fastrepl/anarlog]] - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
 	- [[github.com/firecracker-microvm/firecracker]] - Secure and fast microVMs for serverless computing.
 	- [[github.com/lanlinju/Animius]] - 一个简洁的播放动漫的App，支持弹幕，多数据源等，使用Jetpack Compose进行开发
 	- [[github.com/Shubhamsaboo/awesome-llm-apps]] - 100+ AI Agents, Agent Skills and RAG Apps - Free and Open Source.
@@ -5985,7 +5985,6 @@ updateTime:: 11/28/2026, 10:29:42 AM
 	- [[github.com/wechaty/wechaty]] - Conversational RPA SDK for Chatbot Makers. Join our Discord: https://discord.gg/7q8NBZbQzt
 - ## [[2017-02-28 Tuesday]]
 	- [[github.com/nolimits4web/swiper]] - Most modern mobile touch slider with hardware accelerated transitions
-	- [[github.com/shadowsocks/shadowsocks-c]] - Self-contained Shadowsocks implementation in C with libuv, asynchronous DNS, and portable static builds for Linux, macOS, Windows, and FreeBSD.
 	- [[github.com/w7corp/easywechat]] - 📦 一个 PHP 微信 SDK
 - ## [[2017-02-27 Monday]]
 	- [[github.com/k4m4/terminals-are-sexy]] - 💥 A curated list of Terminal frameworks, plugins & resources for CLI lovers.
