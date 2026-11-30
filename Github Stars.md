@@ -2,8 +2,14 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 11/29/2026, 9:02:53 AM
+updateTime:: 11/30/2026, 9:48:36 AM
 
+- ## [[2026-11-30 Monday]]
+	- [[github.com/cdredfox/magpie-hy-translate]] - Magpie 腾讯 Hy 翻译插件：匿名直连腾讯混元翻译（Hy 翻译扩展同款接口），无需账号、Cookie 或 API Key。｜Magpie plugin for Tencent Hunyuan (Hy) translation: anonymous direct access to the Hy Translate extension's API, no account, Cookie or API key needed.
+	- [[github.com/KaringX/clashmi]] - Clash Mihomo for iOS/MacOS/Android/Windows/Linux
+	- [[github.com/n0de-sudo/Perfect-Rules]] - V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。
+- ## [[2026-11-29 Sunday]]
+	- [[github.com/integry/propr]] - Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops.
 - ## [[2026-11-28 Saturday]]
 	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 258 live works (every link checked) + 157 video demos, each with a GIF preview and creator credit. Updated daily.
 	- [[github.com/phone-harness/phone-harness]] - let your agent control your phone
@@ -1022,7 +1028,6 @@ updateTime:: 11/29/2026, 9:02:53 AM
 	- [[github.com/debugtheworldbot/keyStats]] - Keyboard & Mouse Stats for macOS/Windows
 	- [[github.com/Devolutions/UniGetUI]] - UniGetUI: The Graphical Interface for your package managers. Could be terribly described as a package manager manager to manage your package managers
 	- [[github.com/heyman/heynote]] - A dedicated scratchpad for power users
-	- [[github.com/KaringX/clashmi]] - Clash Mihomo for iOS/MacOS/Android/Windows/Linux
 	- [[github.com/kepano/defuddle]] - Get the main content of any page as Markdown.
 	- [[github.com/kubenav/kubenav]] - kubenav is the navigator for your Kubernetes clusters right in your pocket.
 	- [[github.com/kubernetes-csi/csi-driver-nfs]] - This driver allows Kubernetes to access NFS server on Linux node.
@@ -1179,7 +1184,7 @@ updateTime:: 11/29/2026, 9:02:53 AM
 	- [[github.com/GodKratos/temporary-containers]] - Firefox Add-on that lets you open automatically managed disposable containers
 	- [[github.com/wshobson/agents]] - Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 - ## [[2026-01-10 Saturday]]
-	- [[github.com/MiroMindAI/MiroThinker]] - MiroThinker is a deep research agent optimized for complex research and prediction tasks. Our latest models, MiroThinker-1.7, achieves 74.0 and 75.3 on the BrowseComp and BrowseComp Zh, respectively.
+	- [[github.com/MiroMindAI/MiroThinker]] - MiroThinker is a general-purpose agentic model optimized for complex, long-horizon tasks. Our latest model, MiroThinker-2.0 preview, achieves 66.3 on Terminal-Bench 2.1 and 72.8 on BrowseComp.
 - ## [[2026-01-09 Friday]]
 	- [[github.com/ChrisTitusTech/winutil]] - Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates
 	- [[github.com/DevXDojo/MrRSS]] - A modern, cross-platform, and free AI RSS reader. 一个现代化、跨平台且免费的 AI RSS 阅读器.
@@ -2490,7 +2495,7 @@ updateTime:: 11/29/2026, 9:02:53 AM
 	- [[github.com/yaolifeng0629/Awesome-independent-tools]] - 收录独立开发、AI出海领域最新、最实用的工具与资源（Build Faster with Better Tools）
 - ## [[2024-12-29 Sunday]]
 	- [[github.com/134130/intellij-mise]] - mise-en-place JetBrain's IntelliJ platform supports
-	- [[github.com/browser-use/browser-use]] - Open-source Python library for AI browser agents, plus Browser Use Cloud: stealth browsers and a hosted agent API.
+	- [[github.com/browser-use/browser-use]] - Browser Use: open source browser agent infrastructure
 	- [[github.com/ghostty-org/ghostty]] - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
 	- [[github.com/statping-ng/statping-ng]] - An updated drop-in for statping. A Status Page for monitoring your websites and applications with beautiful graphs, analytics, and plugins. Run on any type of environment.
 	- [[github.com/VSCodeVim/Vim]] - :star: Vim for Visual Studio Code
@@ -2675,7 +2680,7 @@ updateTime:: 11/29/2026, 9:02:53 AM
 	- [[github.com/DeterminateSystems/magic-nix-cache]] - Save 30-50%+ of CI time without any effort or cost. Use Magic Nix Cache, a totally free and zero-configuration binary cache for Nix on GitHub Actions.
 - ## [[2024-10-19 Saturday]]
 	- [[github.com/Azure/bicep]] - Bicep is a declarative language for describing and deploying Azure resources
-	- [[github.com/rany2/edge-tts]] - Use Microsoft Edge's online text-to-speech service from Python WITHOUT needing Microsoft Edge
+	- [[github.com/rany2/edge-tts]] - Python library and CLI for Microsoft Edge's online text-to-speech: neural voices, MP3 output, SRT subtitles. No Edge or API key needed.
 - ## [[2024-10-18 Friday]]
 	- [[github.com/DeterminateSystems/nix-installer-action]] - The Github Action for the Determinate Nix Installer
 	- [[github.com/gabrielpetersson/fast-grid]] - World's most performant DOM-based web table. Try it! fast-grid.vercel.app/
@@ -2701,8 +2706,8 @@ updateTime:: 11/29/2026, 9:02:53 AM
 	- [[github.com/stackblitz/bolt.new]] - Prompt, run, edit, and deploy full-stack web applications. -- bolt.new -- Help Center: https://support.bolt.new/ -- Community Support: https://discord.com/invite/stackblitz
 	- [[github.com/xcatliu/typescript-tutorial]] - TypeScript 入门教程
 - ## [[2024-10-13 Sunday]]
+	- [[github.com/concord-net/FlClash]] - A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.
 	- [[github.com/sissbruecker/linkding]] - Self-hosted bookmark manager that is designed be to be minimal, fast, and easy to set up using Docker.
-	- [[github.com/Vialibrex/FlClash]] - A multi-platform proxy client based on ClashMeta,simple and easy to use, open-source and ad-free.
 - ## [[2024-10-12 Saturday]]
 	- [[github.com/cloudposse/terraform-aws-ecs-codepipeline]] - Terraform Module for CI/CD with AWS Code Pipeline and Code Build for ECS https://cloudposse.com/
 	- [[github.com/nix-community/nix-direnv]] - A fast, persistent use_nix/use_flake implementation for direnv [maintainer=@Mic92 / @bbenne10]
@@ -4719,7 +4724,7 @@ updateTime:: 11/29/2026, 9:02:53 AM
 	- [[github.com/hyprland-community/theme-repo]] - a place to share your themes
 	- [[github.com/karpathy/llama2.c]] - Inference Llama 2 in one file of pure C
 	- [[github.com/livewire/livewire]] - A full-stack framework for Laravel that takes the pain out of building dynamic UIs.
-	- [[github.com/ollama/ollama]] - Get up and running with Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
+	- [[github.com/ollama/ollama]] - Get up and running with Inkling, Kimi, GLM, MiniMax, DeepSeek, gpt-oss, Qwen, Gemma and other models.
 	- [[github.com/PromtEngineer/localGPT]] - Chat with your documents on your local device using GPT models. No data leaves your device and 100% private.
 	- [[github.com/RayVentura/ShortGPT]] - 🚀🎬 ShortGPT - Experimental AI framework for youtube shorts / tiktok channel automation
 	- [[github.com/tavianator/bfs]] - A breadth-first version of the UNIX find command
