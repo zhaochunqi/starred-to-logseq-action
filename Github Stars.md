@@ -2,16 +2,23 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 11/30/2026, 9:48:36 AM
+updateTime:: 12/1/2026, 5:16:35 PM
 
+- ## [[2026-12-01 Tuesday]]
+	- [[github.com/emanuele-em/kanzo]] - Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.
+	- [[github.com/xiaolutech/logseq-todo]] - GPUI desktop todo manager for Logseq graphs, built on logseq-graph
 - ## [[2026-11-30 Monday]]
 	- [[github.com/cdredfox/magpie-hy-translate]] - Magpie 腾讯 Hy 翻译插件：匿名直连腾讯混元翻译（Hy 翻译扩展同款接口），无需账号、Cookie 或 API Key。｜Magpie plugin for Tencent Hunyuan (Hy) translation: anonymous direct access to the Hy Translate extension's API, no account, Cookie or API key needed.
 	- [[github.com/KaringX/clashmi]] - Clash Mihomo for iOS/MacOS/Android/Windows/Linux
+	- [[github.com/Koimsurai/Arke]] - A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.
 	- [[github.com/n0de-sudo/Perfect-Rules]] - V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。
+	- [[github.com/scriptor-pro/luciole-mono]] - Monospaced version of the Luciole typeface (for visually impaired readers), for terminals and code editors — CC-BY 4.0
+	- [[github.com/shirudo-dev/shirudo]] - eBPF-based security platform
+	- [[github.com/svix/svix-webhooks]] - The open source and enterprise-ready webhooks service 🦀
 - ## [[2026-11-29 Sunday]]
 	- [[github.com/integry/propr]] - Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops.
 - ## [[2026-11-28 Saturday]]
-	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 258 live works (every link checked) + 157 video demos, each with a GIF preview and creator credit. Updated daily.
+	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 271 live works (every link checked) + 160 video demos, each with a GIF preview and creator credit. Updated daily.
 	- [[github.com/phone-harness/phone-harness]] - let your agent control your phone
 	- [[github.com/pithings/unkernel]] - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 	- [[github.com/thtbee/nectarlink]] - Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account.
@@ -529,7 +536,7 @@ updateTime:: 11/30/2026, 9:48:36 AM
 	- [[github.com/marimo-team/marimo]] - A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.
 	- [[github.com/pola-rs/polars]] - Extremely fast Query Engine for DataFrames, written in Rust
 - ## [[2026-06-16 Tuesday]]
-	- [[github.com/AgriciDaniel/claude-seo]] - Universal SEO skill for Claude Code. 26 sub-skills + 19 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/Excel reporting. 9 optional extensions for live SEO data.
+	- [[github.com/AgriciDaniel/claude-seo]] - Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.
 	- [[github.com/nicolargo/glances]] - Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.
 	- [[github.com/obsidianmd/obsidian-clipper]] - Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian.
 - ## [[2026-06-14 Sunday]]
@@ -852,7 +859,7 @@ updateTime:: 11/30/2026, 9:48:36 AM
 	- [[github.com/SecureCamera/SecureCameraAndroid]] - The camera app that minds its own business.
 - ## [[2026-03-22 Sunday]]
 	- [[github.com/clawwork-ai/ClawWork]] - Client for OpenClaw — Connect ClawWork to your own OpenClaw and unlock 10x multi-session productivity.
-	- [[github.com/garrytan/gstack]] - Use Garry Tan's exact Claude Code setup: 23 opinionated tools that serve as CEO, Designer, Eng Manager, Release Manager, Doc Engineer, and QA
+	- [[github.com/garrytan/gstack]] - Ship agent-written code you can trust: review, QA, a destructive-command guard and PRs that carry their own evidence, for Claude Code and other coding agents.
 	- [[github.com/mergisi/awesome-openclaw-agents]] - 197 production-ready AI agent templates for OpenClaw. SOUL.md configs across 24 categories. Submit yours!
 - ## [[2026-03-20 Friday]]
 	- [[github.com/0xJacky/nginx-ui]] - Yet another WebUI for Nginx
@@ -1230,7 +1237,7 @@ updateTime:: 11/30/2026, 9:48:36 AM
 	- [[github.com/kotest/kotest]] - Powerful, elegant and flexible test framework for Kotlin with assertions, property testing and data driven tests.
 	- [[github.com/mrgoonie/claudekit-skills]] - All powerful skills of ClaudeKit.cc!
 	- [[github.com/oliexdev/openScale]] - Open-source weight and body metrics tracker, with support for Bluetooth scales
-	- [[github.com/platonai/Browser4]] - Browser4 — an AI-native browser engine for autonomous agents, intelligent extraction, and large-scale web automation.
+	- [[github.com/platonai/Browser4]] - Browser4 — an AI agent to drive all browsers, intelligent extraction, and large-scale web automation.
 	- [[github.com/privacyshield-ai/privacy-firewall]] - A local AI-powered DLP solution
 	- [[github.com/yusufkaraaslan/Skill_Seekers]] - Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection
 - ## [[2026-01-04 Sunday]]
@@ -2248,7 +2255,7 @@ updateTime:: 11/30/2026, 9:48:36 AM
 - ## [[2025-03-04 Tuesday]]
 	- [[github.com/darkroomengineering/lenis]] - Smooth scroll as it should be
 	- [[github.com/heyjunpenn/aigotools]] - AigoTools can help users quickly create and manage website directory, with built-in site auto-crawling features, and also provides internationalization, SEO, image storage, and other functions. It allows users to quickly deploy their own directory site online.
-	- [[github.com/xxnuo/MTranServer]] - Offline translation model server with low resource consumption, fast speed, and private deployment capability. 低资源占用速度快可私有部署的离线翻译模型服务器
+	- [[github.com/xxnuo/MTranServer]] - Ultra-fast, lightweight, self-hosted offline translation server supporting NMT & LLM architectures (tailored for Firefox NMT & Hy-MT3 models), driven by a blazing-fast C++ engine and native cross-platform, multi-hardware ONNX acceleration. 极速、低资源占用、私有部署离线翻译服务器，兼容机器翻译与大语言模型双架构（当前专属适配 Firefox 机器翻译与 Hy-MT3 模型），由超高速 C++ 引擎驱动，具备 ONNX 原生跨平台多硬件加速能力。
 - ## [[2025-03-03 Monday]]
 	- [[github.com/reproducible-containers/diffoci]] - diff for Docker and OCI container images
 - ## [[2025-03-02 Sunday]]
@@ -2796,7 +2803,7 @@ updateTime:: 11/30/2026, 9:48:36 AM
 - ## [[2024-09-24 Tuesday]]
 	- [[github.com/reclaim-the-stack/get-started]] - Reclaim the Stack in 15 minutes using this get-started stack
 - ## [[2024-09-23 Monday]]
-	- [[github.com/encoredev/encore]] - Infrastructure orchestration from local to your cloud
+	- [[github.com/encoredev/encore]] - The platform where your AI agents build, validate against real infrastructure, and deploy to your own AWS or GCP account.
 	- [[github.com/shaka-project/shaka-player]] - JavaScript player library / DASH & HLS client / MSE-EME player
 	- [[github.com/vidstack/player]] - Deprecated in favour of Video.js 10; security fixes only until January 2028. UI components and hooks for building video and audio players on the web.
 - ## [[2024-09-22 Sunday]]
@@ -2911,7 +2918,6 @@ updateTime:: 11/30/2026, 9:48:36 AM
 - ## [[2024-08-30 Friday]]
 	- [[github.com/jehna/humanify]] - Deobfuscate Javascript code using ChatGPT
 	- [[github.com/mobile-dev-inc/Maestro]] - Painless E2E Automation for Mobile and Web
-	- [[github.com/OpenBB-finance/experimental-openbb-platform-agent]] - R&D playground to play with agents and OpenBB #Archived
 - ## [[2024-08-29 Thursday]]
 	- [[github.com/chartdb/chartdb]] - Database diagrams editor that allows you to visualize and design your DB with a single query.
 - ## [[2024-08-27 Tuesday]]
@@ -3110,7 +3116,7 @@ updateTime:: 11/30/2026, 9:48:36 AM
 	- [[github.com/marmot-z/baicizhan-helper]] - baicizhan chromium browser extension
 	- [[github.com/neomutt/neomutt]] - ✉️ Teaching an Old Dog New Tricks -- IRC: ＃neomutt on irc.libera.chat
 	- [[github.com/renmu123/biliLive-tools]] - 直播一站式处理工具，支持直播录制&视频处理&弹幕处理&录播姬自动上传
-	- [[github.com/serhii-londar/open-source-mac-os-apps]] - 🚀 Awesome list of open source applications for macOS. https://t.me/s/opensourcemacosapps
+	- [[github.com/serhii-londar/open-source-mac-os-apps]] - 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
 	- [[github.com/theowenyoung/markdownload]] - A Firefox and Google Chrome extension to clip websites and download them into a readable markdown file.
 	- [[github.com/twikoojs/twikoo]] - 💬 一个简洁、安全、免费的静态网站评论系统 | A simple, safe, free comment system.
 	- [[github.com/vladimirvivien/ktop]] - A top-like tool for your Kubernetes cluster metrics
@@ -3219,7 +3225,7 @@ updateTime:: 11/30/2026, 9:48:36 AM
 	- [[github.com/sxyazi/dotfiles]] - Some of the dotfiles I can't do without.
 - ## [[2024-06-07 Friday]]
 	- [[github.com/dubzzz/fast-check]] - Property based testing framework for JavaScript (like QuickCheck) written in TypeScript
-	- [[github.com/firecrawl/firecrawl]] - Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.
+	- [[github.com/firecrawl/firecrawl]] - Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.
 	- [[github.com/hudy9x/namviek]] - The open-source project management tool for tiny teams
 	- [[github.com/imputnet/cobalt]] - best way to save what you love
 	- [[github.com/nalgeon/redka]] - Redis re-implemented with SQL
@@ -4832,7 +4838,7 @@ updateTime:: 11/30/2026, 9:48:36 AM
 	- [[github.com/rockerBOO/awesome-neovim]] - Collections of awesome neovim plugins.
 	- [[github.com/wezterm/wezterm]] - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
 - ## [[2023-01-05 Thursday]]
-	- [[github.com/atuinsh/atuin]] - ✨ Making your shell magical
+	- [[github.com/atuinsh/atuin]] - ✨ Shell history and AI agent sessions, searchable, resumable and synced across machines
 	- [[github.com/henrichg/PhoneProfilesPlus]] - Profile manager for Android - event triggered
 - ## [[2023-01-04 Wednesday]]
 	- [[github.com/AlucPro/logseq-plugin-leetcode]] - A logseq plugin that can collect leetcode problems to your note.
@@ -4923,8 +4929,6 @@ updateTime:: 11/30/2026, 9:48:36 AM
 	- [[github.com/omnivore-app/logseq-omnivore]] - Logseq plugin to fetch articles and highlights from Omnivore
 - ## [[2022-06-16 Thursday]]
 	- [[github.com/beekeeper-studio/beekeeper-studio]] - Modern and easy to use database GUI & SQL client for MySQL, Postgres, SQLite, SQL Server, ClickHouse, and more. Linux, MacOS, and Windows.
-- ## [[2022-06-15 Wednesday]]
-	- [[github.com/blackmatrix7/ios_rule_script]] - 分流规则、重写写规则及脚本。 #Archived
 - ## [[2022-06-13 Monday]]
 	- [[github.com/ArtiomTr/jest-coverage-report-action]] - Track your code coverage in every pull request.
 	- [[github.com/daeh/zotero-markdb-connect]] - Zotero plugin that links your Markdown database to Zotero. Jump directly from Zotero Items to connected Markdown files. Automatically tags Zotero Items so you can easily see which papers you've made notes for.
@@ -5072,14 +5076,13 @@ updateTime:: 11/30/2026, 9:48:36 AM
 - ## [[2022-01-03 Monday]]
 	- [[github.com/codenotary/immudb]] - immudb - immutable database based on zero trust, SQL/Key-Value/Document model, tamperproof, data change history
 - ## [[2021-12-31 Friday]]
-	- [[github.com/c99koder/personal-influxdb]] - Import data from various APIs into InfluxDB
+	- [[github.com/c99koder/personal-influxdb]] - Import data from various APIs into InfluxDB #Archived
 	- [[github.com/Heroic-Games-Launcher/HeroicGamesLauncher]] - A games launcher for GOG, Amazon and Epic Games for Linux, Windows and macOS.
 	- [[github.com/markwk/qs_ledger]] - Quantified Self Personal Data Aggregator and Data Analysis
 - ## [[2021-12-27 Monday]]
 	- [[github.com/docmirror/dev-sidecar]] - 开发者边车，github打不开，github加速，git clone加速，git release下载加速，stackoverflow加速
 	- [[github.com/SonarSource/sonarqube]] - Continuous Inspection
 	- [[github.com/XIU2/UserScript]] - 🐵 自用的一些乱七八糟 油猴脚本~
-	- [[github.com/zincsearch/zincsearch]] - ZincSearch . A lightweight alternative to elasticsearch that requires minimal resources, written in Go. #Archived
 - ## [[2021-12-23 Thursday]]
 	- [[github.com/2d-inc/HistoryOfEverything]] - Flutter Launch Timeline Demo
 	- [[github.com/freqtrade/freqtrade]] - Free, open source crypto trading bot
@@ -5109,7 +5112,7 @@ updateTime:: 11/30/2026, 9:48:36 AM
 	- [[github.com/runcat-dev/RunCat365]] - A cute running cat animation on your windows taskbar.
 	- [[github.com/swc-project/swc]] - Rust-based platform for the Web
 - ## [[2021-11-14 Sunday]]
-	- [[github.com/natethinks/jog]] - Simple script to print the last 10 commands you ran in the current directory
+	- [[github.com/njmbuilds/jog]] - Simple script to print the last 10 commands you ran in the current directory
 	- [[github.com/zfl9/chinadns-ng]] - chinadns 重构增强版，支持域名分流、ipset/nftset、UDP/TCP/DoT
 - ## [[2021-11-13 Saturday]]
 	- [[github.com/commaai/openpilot]] - openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
@@ -5673,8 +5676,6 @@ updateTime:: 11/30/2026, 9:48:36 AM
 	- [[github.com/ept/ddia-references]] - Literature references for “Designing Data-Intensive Applications”
 - ## [[2018-08-31 Friday]]
 	- [[github.com/twcloud/tw5-dropbox]] - TiddlyWiki Five in the Sky for Dropbox
-- ## [[2018-08-14 Tuesday]]
-	- [[github.com/DoctorMcKay/node-steam-totp]] - Lightweight module to generate Steam-style TOTP auth codes.
 - ## [[2018-08-13 Monday]]
 	- [[github.com/R0uter/ss.conf-for-surge]] - Generate ss.conf for Surge
 - ## [[2018-08-09 Thursday]]
