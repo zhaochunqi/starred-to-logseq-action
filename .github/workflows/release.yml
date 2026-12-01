@@ -2,11 +2,10 @@ name: Build and Release
 
 on:
   push:
+    # 只在 main 上构建并提交 dist;在别的分支上跑会把 CI 提交到 Renovate 的
+    # PR 分支,Renovate 视为被人改过就不再 rebase,PR 一冲突就永久卡死。
     branches:
-      - "**"
-      # `release` holds only generated data (Github Stars.md); building dist and
-      # pushing there would fight the sync-release workflow.
-      - "!release"
+      - main
     tags:
       - "v*"
 
