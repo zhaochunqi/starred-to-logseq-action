@@ -2,23 +2,25 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/1/2026, 5:16:35 PM
+updateTime:: 12/2/2026, 11:58:41 PM
 
+- ## [[2026-12-02 Wednesday]]
+	- [[github.com/danielroe/airspace]] - The database you already have.
 - ## [[2026-12-01 Tuesday]]
 	- [[github.com/emanuele-em/kanzo]] - Self-hosted, sharable kanban for humans and agents. One 4.7 MB binary, 5 MB of RAM, 10 to 60 tokens per agent reply, starts in 3 ms, zero setup.
+	- [[github.com/longbridge/nsh]] - Native Shell is a native UI framework for iOS, Android, macOS, Windows, Linux and the web, built in Rust.
 	- [[github.com/xiaolutech/logseq-todo]] - GPUI desktop todo manager for Logseq graphs, built on logseq-graph
 - ## [[2026-11-30 Monday]]
 	- [[github.com/cdredfox/magpie-hy-translate]] - Magpie 腾讯 Hy 翻译插件：匿名直连腾讯混元翻译（Hy 翻译扩展同款接口），无需账号、Cookie 或 API Key。｜Magpie plugin for Tencent Hunyuan (Hy) translation: anonymous direct access to the Hy Translate extension's API, no account, Cookie or API key needed.
 	- [[github.com/KaringX/clashmi]] - Clash Mihomo for iOS/MacOS/Android/Windows/Linux
 	- [[github.com/Koimsurai/Arke]] - A fast, beautiful file explorer for Windows that never makes you wait. Built with Rust and GPUI.
 	- [[github.com/n0de-sudo/Perfect-Rules]] - V2rayN，Clash系列，Karing等主流代理软件的完美分流规则源文件，下载直接使用。
-	- [[github.com/scriptor-pro/luciole-mono]] - Monospaced version of the Luciole typeface (for visually impaired readers), for terminals and code editors — CC-BY 4.0
 	- [[github.com/shirudo-dev/shirudo]] - eBPF-based security platform
 	- [[github.com/svix/svix-webhooks]] - The open source and enterprise-ready webhooks service 🦀
 - ## [[2026-11-29 Sunday]]
 	- [[github.com/integry/propr]] - Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops.
 - ## [[2026-11-28 Saturday]]
-	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 271 live works (every link checked) + 160 video demos, each with a GIF preview and creator credit. Updated daily.
+	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 277 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.
 	- [[github.com/phone-harness/phone-harness]] - let your agent control your phone
 	- [[github.com/pithings/unkernel]] - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 	- [[github.com/thtbee/nectarlink]] - Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account.
@@ -171,7 +173,6 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/github/spec-kit]] - 💫 Toolkit to help you get started with SDD or any other process!
 - ## [[2026-09-28 Monday]]
 	- [[github.com/Leonxlnx/taste-skill]] - Agent skills that give coding agents taste: art direction, reference images and a browser check instead of generic AI pages
-	- [[github.com/LSPosed/ZygiskNext]] - Standalone implementation of Zygisk #Archived
 - ## [[2026-09-27 Sunday]]
 	- [[github.com/google/artemis]] - ARTEMIS turns natural-language instructions into reliable Android automation. It automates end-to-end workflows, captures logs, and integrates seamlessly with AI coding assistants such as Antigravity, Codex, and Claude Code.  It also achieves 99%+ success rate on AndroidWorld Benchmark.
 	- [[github.com/hypit-ai/hypit]] - Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command, and get your 100M views.
@@ -287,7 +288,7 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/binaricat/Netcatty]] - SSH workspace, SFTP, and terminals in one
 	- [[github.com/DetachHead/rebased]] - A git client based on the IntelliJ platform
 	- [[github.com/PDFMathTranslate/PDFMathTranslate]] - [EMNLP 2025 Demo] PDF scientific paper translation with preserved formats - 基于 AI 完整保留排版的 PDF 文档全文双语翻译，支持 Google/DeepL/Ollama/OpenAI 等服务，提供 CLI/GUI/MCP/Docker/Zotero
-	- [[github.com/t8y2/dbx]] - 25 MB lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
+	- [[github.com/t8y2/dbx]] - lightweight cross-platform database client for 100+ databases, including MySQL, PostgreSQL, SQLite, Redis, MongoDB, DuckDB, SQL Server, and Dameng. Built-in AI, MCP Server, CLI, desktop and Docker. | 轻量级跨平台数据库管理工具，支持 MySQL、PostgreSQL、SQLite、Redis、MongoDB、达梦等 100+ 数据库，提供桌面端、Docker、CLI、内置 AI 助手和 MCP。
 	- [[github.com/tw93/Kaku]] - A fast, AI-friendly Mac terminal.
 	- [[github.com/webadderallorg/Recordly]] - Create polished demo videos without editing skills. Mac/Windows/Linux
 	- [[github.com/wilhelmsendk/wake-up-supabase]] - A tiny GitHub Actions helper that prevents **free Supabase projects**   from being automatically paused due to inactivity
@@ -301,7 +302,7 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/2dust/v2rayN]] - A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
 	- [[github.com/adysec/tracker]] - BT tracker 服务器列表，提供全网最全的 tracker 列表，每日聚合并测试存活服务器，trackers_all.txt 为全量列表（2902 行），trackers_best.txt 为可用列表（1137 行）
 - ## [[2026-08-12 Wednesday]]
-	- [[github.com/cathrynlavery/diagram-design]] - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
+	- [[github.com/cathrynlavery/diagram-design]] - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 - ## [[2026-08-11 Tuesday]]
 	- [[github.com/Panniantong/Agent-Reach]] - Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.
 	- [[github.com/toeverything/blocksuite]] - 🧩 Content editing tech stack for the web - BlockSuite is a toolkit for building editors and collaborative applications.
@@ -404,10 +405,10 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/mrosnerr/open-zk-kb]] - Shared, persistent memory for AI assistants, built on the Zettelkasten method
 	- [[github.com/SummerSec/SumSec-Skills]] - SummerSec 个人自定义Skill仓库
 - ## [[2026-07-22 Wednesday]]
+	- [[github.com/cpamp-hq/cpamp]] - A self-hosted CPA / CLIProxyAPI management panel and AI gateway observability dashboard for requests, usage, cost, quota, failures, and account health.
 	- [[github.com/dedene/zentty]] - A native macOS terminal for agent-driven development, built on Ghostty.
 	- [[github.com/FlareSolverr/FlareSolverr]] - Proxy server to bypass Cloudflare protection
 	- [[github.com/looplj/axonhub]] - ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control & end-to-end tracing.
-	- [[github.com/seakee/CPA-Manager-Plus]] - A self-hosted CPA / CLIProxyAPI management panel and AI gateway observability dashboard for requests, usage, cost, quota, failures, and account health.
 	- [[github.com/Wei-Shaw/sub2api]] - Sub2API 一站式开源中转服务，让 Claude、Openai 、Gemini、Grok订阅统一接入，支持拼车共享，更高效分摊成本，原生工具无缝使用。
 - ## [[2026-07-20 Monday]]
 	- [[github.com/martinkoutecky/tine]] - No Description Yet.
@@ -436,18 +437,18 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/coolcoala/koala-clash]] - A modern GUI client based on Electron, designed to run in Windows, macOS and Linux for tailored proxy experience
 	- [[github.com/Devi766/Diodos]] - Diodos — Network Tools
 	- [[github.com/Fei-Away/Codex-Dream-Skin]] - Codex Dream Skin
+	- [[github.com/flclashx/FlClashX]] - A fork of the multi-platform proxy client FlClash, based on original Mihomo Core, simple and easy to use, open source and ad-free.
 	- [[github.com/immortalwrt/homeproxy]] - The modern ImmortalWrt proxy platform for ARM64/AMD64 (powered by sing-box)
 	- [[github.com/JohanChane/clashtui]] - Mihomo (Clash.Meta) / sing-box TUI Client
 	- [[github.com/Juwan-Hwang/Zephyr]] - Zephyr: A modern, lightweight, and secure Mihomo / Clash Meta GUI client built with Tauri and Rust.
 	- [[github.com/langchain-ai/openwiki]] - OpenWiki is a CLI that writes and maintains agent documentation for your codebase.
 	- [[github.com/Nemu-x/SlothClash]] - No Description Yet.
-	- [[github.com/pluralplay/FlClashX]] - A fork of the multi-platform proxy client FlClash, based on original Mihomo Core, simple and easy to use, open source and ad-free.
 	- [[github.com/snakem982/Pandora-Box]] - A Simple Mihomo GUI. 一个简易的 Mihomo 桌面客户端
 	- [[github.com/taamarin/box_for_magisk]] - Transparent Proxy for Android(root)
 	- [[github.com/xishang0128/sparkle]] - :electron: Another Mihomo GUI. (🛠building...)
 - ## [[2026-07-15 Wednesday]]
 	- [[github.com/AkimioJR/AutoFilm]] - 一个为Emby、Jellyfin提供生成strm、动漫追番、绘制媒体库海报的小工具
-	- [[github.com/atuinsh/atuin-ai]] - Self-hosted server for Atuin AI, backed by any OpenAI-compatible endpoint
+	- [[github.com/atuinsh/atuin-ai]] - A microharness for your shell
 	- [[github.com/bramble-sh/bramble]] - Local-first password manager with direct device-to-device sync
 	- [[github.com/leandrocp/lumis]] - One highlighter, 8 runtimes. Powered by Tree-sitter and Neovim themes.
 	- [[github.com/mactools-app/MacTools]] - A free and open-source collection of native macOS menu bar tools.
@@ -558,10 +559,10 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/open-gsd/gsd-core]] - Git. Ship. Done - Core
 	- [[github.com/vorpus/performativeUI]] - No Description Yet.
 - ## [[2026-06-11 Thursday]]
+	- [[github.com/hindsightai/hindsight]] - Hindsight: Agent Memory That Learns
 	- [[github.com/pimalaya/himalaya]] - CLI to manage emails
 	- [[github.com/Rongronggg9/RSS-to-Telegram-Bot]] - A Telegram RSS bot that cares about your reading experience (calling for new maintainers: https://github.com/Rongronggg9/RSS-to-Telegram-Bot/issues/747)
 	- [[github.com/shadcn/improve]] - Use your most capable model to audit your codebase and write plans for cheaper models to execute.
-	- [[github.com/vectorize-io/hindsight]] - Hindsight: Agent Memory That Learns
 	- [[github.com/volcengine/OpenViking]] - Self-evolving Context Database for AI Agents. Unify Agent Memory, Knowledge RAG and Skills.
 - ## [[2026-06-10 Wednesday]]
 	- [[github.com/backstage/backstage]] - Backstage is an open framework for building developer portals
@@ -912,7 +913,7 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/falcosecurity/falco]] - Cloud Native Runtime Security
 	- [[github.com/imbue-ai/vet]] - Find issues worth your attention.
 	- [[github.com/lancedb/lancedb]] - Developer-friendly OSS embedded retrieval library for multimodal AI. Search More; Manage Less.
-	- [[github.com/netease-youdao/LobsterAI]] - Open-source, desktop-grade AI agent that gets real work done — data analysis, slides, docs, video & web research. Built on OpenClaw; runs tools on your real desktop and takes commands from your phone via WeChat, Feishu, DingTalk & Telegram.
+	- [[github.com/netease-youdao/LobsterAI]] - Open-source, local-first desktop AI agent powered by DeepSeek Harness (DSH) — native Office editing, browser & computer use, multi-agent, MCP, plugins & scheduled tasks, controllable via WeChat, WeCom, Feishu, DingTalk, QQ, Telegram & Discord.
 	- [[github.com/pskoett/self-improving-agent]] - Self-improvement skill for OpenClaw. It captures learnings, errors, and feature requests to support continuous improvement across sessions. It is a agent knowledge skill made for the skill marketplace
 	- [[github.com/shareAI-lab/learn-claude-code]] - Bash is all you need -  A nano claude code–like 「agent harness」, built from 0 to 1
 	- [[github.com/yangyang0507/starepo]] - Search your GitHub stars with semantic search
@@ -1191,7 +1192,7 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/GodKratos/temporary-containers]] - Firefox Add-on that lets you open automatically managed disposable containers
 	- [[github.com/wshobson/agents]] - Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 - ## [[2026-01-10 Saturday]]
-	- [[github.com/MiroMindAI/MiroThinker]] - MiroThinker is a general-purpose agentic model optimized for complex, long-horizon tasks. Our latest model, MiroThinker-2.0 preview, achieves 66.3 on Terminal-Bench 2.1 and 72.8 on BrowseComp.
+	- [[github.com/MiroMindAI/MiroThinker]] - MiroThinker is a deep research agent optimized for complex research and prediction tasks. Our latest models, MiroThinker-1.7, achieves 74.0 and 75.3 on the BrowseComp and BrowseComp Zh, respectively.
 - ## [[2026-01-09 Friday]]
 	- [[github.com/ChrisTitusTech/winutil]] - Chris Titus Tech's Windows Utility - Install Programs, Tweaks, Fixes, and Updates
 	- [[github.com/DevXDojo/MrRSS]] - A modern, cross-platform, and free AI RSS reader. 一个现代化、跨平台且免费的 AI RSS 阅读器.
@@ -1615,7 +1616,7 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/agentic-commerce-protocol/agentic-commerce-protocol]] - The Agentic Commerce Protocol (ACP) is an interaction model and open standard for connecting buyers, their AI agents, and businesses to complete purchases seamlessly. The specification is currently maintained by OpenAI and Stripe.
 	- [[github.com/dbeaver/dbeaver]] - Free universal database tool and SQL client
 	- [[github.com/dingdangdog/cashbook]] - 适合家庭部署的私人记账本！
-	- [[github.com/dongyubin/IPTV]] - 2026年11月更新直播源，体育直播源、F1直播源，IPTV电视直播源、APTV电视直播源、IPTV直播软件、中国IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6，TVBox接口，福利节目源，IPTV检查工具、电视家替代APP
+	- [[github.com/dongyubin/IPTV]] - 2026年12月更新直播源，体育直播源、F1直播源，IPTV电视直播源、APTV电视直播源、IPTV直播软件、中国IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6，TVBox接口，福利节目源，IPTV检查工具、电视家替代APP
 	- [[github.com/juliangarnier/anime]] - JavaScript animation engine
 	- [[github.com/maxiee/the_maeiee_book]] - 《The Maeiee's Book》（简称 TMB）
 	- [[github.com/neovateai/neovate-code]] - Neovate Code is a code agent to enhance your development. You can use it to generate code, fix bugs, review code, add tests, and more. You can run it in interactive mode or headless mode.
@@ -1680,7 +1681,7 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/ag-ui-protocol/ag-ui]] - AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 	- [[github.com/Alibaba-NLP/DeepResearch]] - Tongyi Deep Research, the Leading Open-source Deep Research Agent
 	- [[github.com/ArvinLovegood/go-stock]] - 🦄🦄🦄AI赋能股票分析：AI加持的股票分析/选股工具。股票行情获取，AI热点资讯分析，AI资金/财务分析，涨跌报警推送。支持A股，港股，美股。支持市场整体/个股情绪分析，AI辅助选股等。数据全部保留在本地。支持DeepSeek，OpenAI， Ollama，LMStudio，AnythingLLM，硅基流动，火山方舟，阿里云百炼等平台或模型。
-	- [[github.com/Mathieu2301/TradingView-API]] - 📈 Get real-time stocks from TradingView
+	- [[github.com/Mathieu2301/TickWire]] - Open-source market data toolkit for TypeScript: official data sources, local indicators and backtests.
 	- [[github.com/myhhub/stock]] - stock股票.获取股票数据,计算股票指标,筹码分布,识别股票形态,综合选股,选股策略,股票验证回测,股票自动交易,支持PC及移动设备。
 	- [[github.com/shashankvemuri/Finance]] - Python toolkit for quantitative finance: stock analysis, technical indicators, strategy backtesting, portfolio optimization, and financial modeling.
 	- [[github.com/StockSharp/StockSharp]] - Algorithmic trading and quantitative trading open source platform to develop trading robots (stock markets, forex, crypto, bitcoins, and options).
@@ -1897,7 +1898,7 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/MrLesk/Backlog.md]] - Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem
 	- [[github.com/OpenCut-app/OpenCut]] - The open-source CapCut alternative
 	- [[github.com/OpenListTeam/OpenList]] - A new AList Fork to Anti Trust Crisis
-	- [[github.com/web-infra-dev/midscene]] - See interfaces like a human. E2E testing in natural language.
+	- [[github.com/web-infra-dev/midscene]] - Use the UI like a user. E2E testing in natural language.
 - ## [[2025-07-09 Wednesday]]
 	- [[github.com/JoshuaKGoldberg/create-typescript-app]] - Quickstart-friendly TypeScript template with comprehensive, configurable, opinionated tooling. 🎁
 	- [[github.com/koajs/koa]] - Expressive middleware for node.js using ES2017 async functions
@@ -2391,7 +2392,6 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/neodb-social/neodb]] - 🧩 a self-hosted server tracking what you read/watch/listen/play, powering a global distributed community federating via ActivityPub and ATProto.
 	- [[github.com/Piecelet/neodb-app]] - Piecelet for NeoDB App - Track and share your books, movies, music, games, performances, a pure SwiftUI client.
 	- [[github.com/WEIFENG2333/VideoCaptioner]] - 🎬 卡卡字幕助手 | VideoCaptioner - 基于 LLM 的智能字幕助手 - 视频字幕生成、断句、校正、字幕翻译全流程处理！- A powered tool for easy and efficient video subtitling.
-	- [[github.com/welldone-software/why-did-you-render]] - why-did-you-render by Welldone Software monkey patches React to notify you about potentially avoidable re-renders. (Works with React Native as well.) #Archived
 	- [[github.com/zhangchenchen/self-consistent-coder]] - 如何成为一名自洽的程序员
 - ## [[2025-01-28 Tuesday]]
 	- [[github.com/alibaba/kubeskoop]] - Network monitoring & diagnosis suite for Kubernetes
@@ -2948,7 +2948,6 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/ldez/traefik-certs-dumper]] - Dump ACME data from Traefik to certificates
 - ## [[2024-08-21 Wednesday]]
 	- [[github.com/std-microblock/chromatic]] - Universal modifier for Chromium/V8 | 广谱注入 Chromium/V8 的通用修改器
-	- [[github.com/tiredofit/docker-traefik-cloudflare-companion]] - Automatically Create CNAME records for containers served by Traefik #Archived
 	- [[github.com/wasi-master/13ft]] - My own custom 12ft.io replacement
 - ## [[2024-08-20 Tuesday]]
 	- [[github.com/janbjorge/pgqueuer]] - PostgreSQL-backed background job and task queue for Python.
@@ -3139,7 +3138,7 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/georgemandis/bubo-rss]] - An irrationally minimalist, static feed reader (RSS, Atom, JSON) you can instantly deploy on Netlify, Glitch or your own server.
 	- [[github.com/iyaja/llama-fs]] - A self-organizing file system with llama 3
 	- [[github.com/JetBrains/Exposed]] - Kotlin SQL Framework
-	- [[github.com/LibreChat-AI/LibreChat]] - Enhanced ChatGPT Clone: Features Agents, MCP, Skills, DeepSeek, Anthropic, AWS, OpenAI, Responses API, Azure, Groq, o1, GPT-5, Mistral, OpenRouter, Vertex AI, Gemini, Artifacts, AI model switching, message search, Code Interpreter, langchain, DALL-E-3, OpenAPI Actions, Functions, Secure Multi-User Auth, Presets, open-source for self-hosting. Active
+	- [[github.com/LibreChat-AI/LibreChat]] - The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.
 	- [[github.com/mrkai77/Loop]] - Window management made elegant.
 	- [[github.com/nicanorflavier/spf-dkim-dmarc-simplified]] - Email security is a key part of internet communication. But what are SPF, DKIM, and DMARC, and how do they work? This guide will explain it all in simple terms to make these concepts clearer.
 	- [[github.com/oracle/graaljs]] - GraalJS – A high-performance, ECMAScript compliant, and embeddable JavaScript runtime for Java
@@ -3588,7 +3587,7 @@ updateTime:: 12/1/2026, 5:16:35 PM
 	- [[github.com/wasp-lang/wasp]] - The batteries-included full-stack framework for the AI era. Develop JS/TS web apps (React, Node.js, and Prisma) using declarative code that abstracts away complex full-stack features like auth, background jobs, RPC, email sending, end-to-end type safety, single-command deployment, and more.
 	- [[github.com/withastro/starlight]] - 🌟 Build beautiful, accessible, high-performance documentation websites with Astro
 - ## [[2024-02-24 Saturday]]
-	- [[github.com/spider-rs/spider]] - Foundational low latency web data collecting in Rust
+	- [[github.com/spider-rs/spider]] - Web crawler and scraper in Rust. The engine behind Spider Cloud.
 - ## [[2024-02-22 Thursday]]
 	- [[github.com/wasp-lang/open-saas]] - A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.
 	- [[github.com/weijunext/indie-hacker-tools]] - 收录独立开发者出海技术栈和工具
@@ -5076,7 +5075,6 @@ updateTime:: 12/1/2026, 5:16:35 PM
 - ## [[2022-01-03 Monday]]
 	- [[github.com/codenotary/immudb]] - immudb - immutable database based on zero trust, SQL/Key-Value/Document model, tamperproof, data change history
 - ## [[2021-12-31 Friday]]
-	- [[github.com/c99koder/personal-influxdb]] - Import data from various APIs into InfluxDB #Archived
 	- [[github.com/Heroic-Games-Launcher/HeroicGamesLauncher]] - A games launcher for GOG, Amazon and Epic Games for Linux, Windows and macOS.
 	- [[github.com/markwk/qs_ledger]] - Quantified Self Personal Data Aggregator and Data Analysis
 - ## [[2021-12-27 Monday]]
