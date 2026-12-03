@@ -2,8 +2,12 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/2/2026, 11:58:41 PM
+updateTime:: 12/4/2026, 4:28:28 AM
 
+- ## [[2026-12-03 Thursday]]
+	- [[github.com/Naituw/agent-skills]] - Agent skills I use in my everyday work.
+	- [[github.com/outlmd/outl]] - Local-first outliner. Markdown is the source of truth. Sync that doesn't corrupt your tree when two devices edit offline
+	- [[github.com/software-mansion/argent]] - MCP server for AI agents to control, debug and profile iOS simulators, Android emulators, MacOS apps and TVs. Made by Software Mansion.
 - ## [[2026-12-02 Wednesday]]
 	- [[github.com/danielroe/airspace]] - The database you already have.
 - ## [[2026-12-01 Tuesday]]
@@ -20,10 +24,10 @@ updateTime:: 12/2/2026, 11:58:41 PM
 - ## [[2026-11-29 Sunday]]
 	- [[github.com/integry/propr]] - Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops.
 - ## [[2026-11-28 Saturday]]
-	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 277 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.
+	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 282 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.
 	- [[github.com/phone-harness/phone-harness]] - let your agent control your phone
 	- [[github.com/pithings/unkernel]] - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
-	- [[github.com/thtbee/nectarlink]] - Your Android phone and your PC, working as one. Windows and Linux. Local-first, end-to-end encrypted, no account.
+	- [[github.com/thtbee/nectarlink]] - Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.
 - ## [[2026-11-27 Friday]]
 	- [[github.com/poco-ai/Agentero]] - Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。
 - ## [[2026-11-25 Wednesday]]
@@ -207,7 +211,6 @@ updateTime:: 12/2/2026, 11:58:41 PM
 	- [[github.com/MatrixAges/polywise]] - The open source agentic content system to make your contents alive. Self-hosted on any platform. ◑
 	- [[github.com/MengMengCode/CLICD]] - CLICD is a lightweight LXC/KVM virtualization management panel featuring a web console, batch operations, image management, NAT networking, IPv6 allocation, WebSSH, VNC, resource and bandwidth controls, security monitoring, and delegated user access.
 	- [[github.com/mozillazg/docker-credential-acr-helper]] - A credential helper for the Docker daemon that makes it easier to use Alibaba Cloud Container Registry(ACR).
-	- [[github.com/outlmd/outl]] - Local-first outliner. Markdown is the source of truth. Sync that doesn't corrupt your tree when two devices edit offline
 	- [[github.com/zsio/netsgo]] - Self-hosted tunneling and node management platform / 开箱即用的内网穿透与节点管理平台
 - ## [[2026-09-17 Thursday]]
 	- [[github.com/sabrogden/Ditto]] - Ditto is an extension to the Windows Clipboard. You copy something to the Clipboard and Ditto takes what you copied and stores it in a database to retrieve at a later time.
@@ -339,7 +342,7 @@ updateTime:: 12/2/2026, 11:58:41 PM
 	- [[github.com/kirodotdev/KiroCrew]] - A persistent workspace for development work that self-improves and continues beyond one session.
 	- [[github.com/serjs/socks5-server]] - No Description Yet.
 - ## [[2026-08-05 Wednesday]]
-	- [[github.com/dongyubin/DockerHub]] - 2026年11月更新，目前国内可用Docker镜像源汇总，DockerHub国内镜像加速列表，🚀DockerHub镜像加速器
+	- [[github.com/dongyubin/DockerHub]] - 2026年12月更新，目前国内可用Docker镜像源汇总，DockerHub国内镜像加速列表，🚀DockerHub镜像加速器
 	- [[github.com/Infisical/agent-vault]] - A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more.
 	- [[github.com/mcuadros/ofelia]] - A docker job scheduler (aka. crontab for docker)
 	- [[github.com/moghtech/komodo]] - 🦎 a tool to build and deploy software on many servers 🦎
@@ -386,7 +389,7 @@ updateTime:: 12/2/2026, 11:58:41 PM
 	- [[github.com/ferdinandobons/startup-skill]] - AI agent skills for startup validation, competitive intelligence, and planning
 	- [[github.com/Kappaemme-git/codex-startup-channel-finder]] - No Description Yet.
 	- [[github.com/Kappaemme-git/codex-startup-pricing-lab]] - A Codex skill that recommends evidence-backed startup pricing models, plans, prices, and validation experiments.
-	- [[github.com/mvanhorn/last30days-skill]] - AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary
+	- [[github.com/mvanhorn/last30days-skill]] - The ＃1 agentic social search engine. AI agent skill that researches any topic across Reddit, X, YouTube, TikTok, HN, Polymarket & 15+ sources.
 	- [[github.com/OpenMinis/OpenMinis]] - OpenMinis — The AI Agent app across platforms. Fully free and open source.
 	- [[github.com/phuryn/pm-skills]] - PM Skills Marketplace: 100+ agentic skills, commands, and plugins — from discovery to strategy, execution, launch, and growth.
 	- [[github.com/tw93/Waza]] - 🥷 Engineering habits you already know, turned into skills AI assistants like Claude Code, Codex and Cursor can run.
@@ -678,7 +681,7 @@ updateTime:: 12/2/2026, 11:58:41 PM
 	- [[github.com/AndySkaura/crosssubtitle-ai]] - 给A片加字幕的本地应用
 	- [[github.com/snakers4/silero-vad]] - Silero VAD: pre-trained enterprise-grade Voice Activity Detector
 - ## [[2026-05-05 Tuesday]]
-	- [[github.com/distr-sh/distr]] - The Open Source control plane for self-hosted, BYOC, and on-prem deployments. Everything you need to distribute applications to self-hosted customers out of the box. Supporting Docker Compose, Docker Swarm and Helm based applications.
+	- [[github.com/distr-sh/distr]] - Release, license, deploy, update and debug your app in customer environments: on-prem, BYOC and air-gapped. A built-in OCI registry with granular access control, license keys that verify offline, Docker Compose and Helm controllers, remote logs, metrics and support bundles. Self-hostable, Apache-2.0.
 - ## [[2026-05-03 Sunday]]
 	- [[github.com/Fokkyp/SoftwareCopyright-Skill]] - 中国软件著作权申请材料 生成器 Skills，本 Skills 通过阅读本地项目，自动生成全套 .docx 软著申请材料，全开源，无须再付费购买任何软著申请服务
 	- [[github.com/javinizer/javinizer-go]] - Javinizer written in Go and Svelte. This is a modern replacement for the original Javinizer. (NSFW) Organize your local Japanese Adult Video (JAV) library.
@@ -2048,7 +2051,7 @@ updateTime:: 12/2/2026, 11:58:41 PM
 	- [[github.com/anyproto/anytype-kotlin]] - Official Anytype client for Android
 	- [[github.com/anyproto/anytype-swift]] - Official Anytype client for iOS
 	- [[github.com/element-plus/element-plus]] - 🎉 A Vue.js 3 UI Library made by Element team
-	- [[github.com/GoogleCloudPlatform/kubectl-ai]] - AI powered Kubernetes Assistant
+	- [[github.com/gke-labs/kubectl-ai]] - AI powered Kubernetes Assistant
 	- [[github.com/heroiclabs/nakama]] - Scalable open-source game backend server: multiplayer, matchmaking, leaderboards, chat, and social features for games.
 	- [[github.com/longbridge/gpui-kit]] - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 	- [[github.com/redlib-org/redlib]] - Private front-end for Reddit
@@ -2803,7 +2806,7 @@ updateTime:: 12/2/2026, 11:58:41 PM
 - ## [[2024-09-24 Tuesday]]
 	- [[github.com/reclaim-the-stack/get-started]] - Reclaim the Stack in 15 minutes using this get-started stack
 - ## [[2024-09-23 Monday]]
-	- [[github.com/encoredev/encore]] - The platform where your AI agents build, validate against real infrastructure, and deploy to your own AWS or GCP account.
+	- [[github.com/encoredev/encore]] - Encore lets AI agents ship to production safely, at scale, in your own cloud.
 	- [[github.com/shaka-project/shaka-player]] - JavaScript player library / DASH & HLS client / MSE-EME player
 	- [[github.com/vidstack/player]] - Deprecated in favour of Video.js 10; security fixes only until January 2028. UI components and hooks for building video and audio players on the web.
 - ## [[2024-09-22 Sunday]]
@@ -3054,7 +3057,7 @@ updateTime:: 12/2/2026, 11:58:41 PM
 	- [[github.com/Versent/saml2aws]] - CLI tool which enables you to login and retrieve AWS temporary credentials using a SAML IDP
 	- [[github.com/vishal2376/snaptick]] - Snaptick is an MVVM Jetpack Compose app, offering ad-free task management with a built-in pomodoro timer to help you organize your daily plans
 - ## [[2024-07-05 Friday]]
-	- [[github.com/dotenvx/dotenvx]] - a secure dotenv—from the creator of `dotenv`
+	- [[github.com/dotenvx/dotenvx]] - the secure dotenv—from the creator of `dotenv`
 	- [[github.com/microsoft/graphrag]] - A modular graph-based Retrieval-Augmented Generation (RAG) system
 	- [[github.com/vslavik/diff-pdf]] - A simple tool for visually comparing two PDF files
 - ## [[2024-07-04 Thursday]]
@@ -4056,7 +4059,7 @@ updateTime:: 12/2/2026, 11:58:41 PM
 	- [[github.com/nagadomi/nunif]] - Misc; latest version of waifu2x;  2D video to stereo 3D video conversion
 	- [[github.com/netdata/netdata]] - Full-stack observability · Metrics · Logs · Traces · Flows · Topology · Infrastructure · APM · NPM · DBM · RUM · Synthetics · Cloud · AI SRE · OpenTelemetry · SNMP · NetFlow/IPFIX/sFlow · IPMI · Redfish · 2000+ integrations
 	- [[github.com/pj4533/PokerNowGrabber]] - Save hand histories while you play PokerNow.club
-	- [[github.com/Significant-Gravitas/AutoGPT]] - AutoGPT is the vision of accessible AI for everyone, to use and to build on. Our mission is to provide the tools, so that you can focus on what matters.
+	- [[github.com/Significant-Gravitas/AutoGPT]] - AutoGPT gives you a team of AI experts for research, content, sales, and operations. Use the managed platform or self-host with your own infrastructure and model access.
 - ## [[2023-11-13 Monday]]
 	- [[github.com/ElishaAz/Sayboard]] - An open-source on-device voice IME (keyboard) for Android using the Vosk library.
 	- [[github.com/LukeSmithxyz/emailwiz]] - Script that installs/configures a Dovecot, Postfix, Spam Assassin, OpenDKIM Debian web server
@@ -4380,7 +4383,7 @@ updateTime:: 12/2/2026, 11:58:41 PM
 	- [[github.com/bytescale/bytescale-upload-widget]] - Beautiful JavaScript Upload Widget | Powered by Bytescale
 	- [[github.com/coqui-ai/TTS]] - 🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production
 	- [[github.com/fuergaosi233/apple-health-exporter]] - No Description Yet.
-	- [[github.com/gee1k/uPic]] - 📤uPic is a native, powerful, beautiful and simple picture and file upload tool for macOS.
+	- [[github.com/gee1k/uPic]] - 📤 uPic — Native image & file uploader for macOS, iOS, and iPadOS. Upload directly to your own storage.
 	- [[github.com/HaschekSolutions/pictshare]] - :camera: PictShare is an open source image, mp4, pastebin hosting service with a simple resizing and upload API that you can host yourself. :rice_scene:
 - ## [[2023-09-19 Tuesday]]
 	- [[github.com/chakra-ui/chakra-ui]] - Chakra UI is a component system for building SaaS products with speed ⚡️
@@ -4607,7 +4610,7 @@ updateTime:: 12/2/2026, 11:58:41 PM
 	- [[github.com/imrickysu/logseq-plugin-on-this-day]] - A logseq plugin to show all history journals on this day
 	- [[github.com/leandromoreira/cdn-up-and-running]] - CDN Up and Running - Building a CDN from Scratch to Learn about CDN, Nginx, Lua, Prometheus, Grafana, Load balancing, and Containers.
 	- [[github.com/ory/kratos]] - Headless cloud-native authentication and identity management written in Go. Scales to a billion+ users. Replace Homegrown, Auth0, Okta, Firebase with better UX and DX. Passkeys, Social Sign In, OIDC, Magic Link, Multi-Factor Auth, SMS, SAML, TOTP, and more. Runs everywhere, runs best on Ory Network.
-	- [[github.com/qier222/YesPlayMusic]] - A better-looking desktop music player for local files, media servers, and plugins. For macOS, Windows and Linux.
+	- [[github.com/qier222/YesPlayMusic]] - All your music, in one refined player. An open-source desktop music player for macOS, Windows, and Linux — with plugin support.
 	- [[github.com/runatlantis/atlantis]] - Terraform Pull Request Automation
 	- [[github.com/terramate-io/vscode-terramate]] - Terramate VSCode Extension
 - ## [[2023-08-13 Sunday]]
@@ -4646,7 +4649,7 @@ updateTime:: 12/2/2026, 11:58:41 PM
 	- [[github.com/manticoresoftware/manticoresearch]] - Open-source search database for full-text, vector, and hybrid search with real-time indexing and SQL.
 	- [[github.com/oobabooga/textgen]] - Open-source desktop app for local LLMs. Text, vision, tool-calling, OpenAI/Anthropic-compatible API. 100% private.
 	- [[github.com/redhat-gpte-devopsautomation/reference]] - No Description Yet.
-	- [[github.com/xorbitsai/inference]] - Open-source inference platform for language, vision, embedding, reranking, image, audio, and video models. Deploy with multiple engines across heterogeneous hardware, from a laptop to a distributed cluster. Serve models through OpenAI-compatible APIs.
+	- [[github.com/xorbitsai/inference]] - Open-source inference platform for language, vision, embedding, reranking, image, audio, video, decision, and 3D models. Deploy with multiple engines across heterogeneous hardware, from a laptop to a distributed cluster. Serve models through OpenAI-compatible APIs.
 - ## [[2023-08-07 Monday]]
 	- [[github.com/advplyr/audiobookshelf]] - Self-hosted audiobook and podcast server
 	- [[github.com/meta/zstd]] - Zstandard - Fast real-time compression algorithm
@@ -5085,7 +5088,7 @@ updateTime:: 12/2/2026, 11:58:41 PM
 	- [[github.com/2d-inc/HistoryOfEverything]] - Flutter Launch Timeline Demo
 	- [[github.com/freqtrade/freqtrade]] - Free, open source crypto trading bot
 - ## [[2021-12-21 Tuesday]]
-	- [[github.com/wcandillon/react-native-skia]] - High-performance React Native Graphics using Skia
+	- [[github.com/wcandillon/react-native-skia]] - High performance 2D graphics. Powered by WebGPU.
 - ## [[2021-12-16 Thursday]]
 	- [[github.com/zmkfirmware/zmk]] - ZMK Firmware Repository
 - ## [[2021-12-13 Monday]]
@@ -5358,7 +5361,7 @@ updateTime:: 12/2/2026, 11:58:41 PM
 - ## [[2020-11-16 Monday]]
 	- [[github.com/esphome/home-assistant-addon]] - ESPHome Home Assistant Add-on
 - ## [[2020-11-12 Thursday]]
-	- [[github.com/DO-SAY-GO/tdf]] - 🌱 TDF - Tree Document Format - a universal file format for web collections
+	- [[github.com/DO-SAY-GO/tdf]] - TDF: capture web pages as portable archives for research and evidence
 	- [[github.com/linuxserver/docker-deluge]] - No Description Yet.
 - ## [[2020-11-11 Wednesday]]
 	- [[github.com/AlexxIT/XiaomiGateway3]] - Home Assistant custom component for control Xiaomi Multimode Gateway (aka Gateway 3), Xiaomi Multimode Gateway 2, Aqara Hub E1 on default firmwares over LAN
