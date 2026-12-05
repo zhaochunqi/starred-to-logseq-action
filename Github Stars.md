@@ -2,8 +2,14 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/4/2026, 4:28:28 AM
+updateTime:: 12/5/2026, 10:15:54 AM
 
+- ## [[2026-12-04 Friday]]
+	- [[github.com/agent-infra/sandbox]] - All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.
+	- [[github.com/aonez/Keka]] - The macOS & iOS file archiver
+	- [[github.com/cloudflare/workerd]] - The JavaScript / Wasm runtime that powers Cloudflare Workers
+	- [[github.com/opensandbox-group/OpenSandbox]] - Secure, Fast, and Extensible Sandbox runtime for AI agents.
+	- [[github.com/ranxianglei/billion-context]] - A context-compression plugin for month-long single sessions (billions of tokens)  and small context windows (a 100K context is enough), billion-context is all you need .
 - ## [[2026-12-03 Thursday]]
 	- [[github.com/Naituw/agent-skills]] - Agent skills I use in my everyday work.
 	- [[github.com/outlmd/outl]] - Local-first outliner. Markdown is the source of truth. Sync that doesn't corrupt your tree when two devices edit offline
@@ -24,7 +30,7 @@ updateTime:: 12/4/2026, 4:28:28 AM
 - ## [[2026-11-29 Sunday]]
 	- [[github.com/integry/propr]] - Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops.
 - ## [[2026-11-28 Saturday]]
-	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 282 live works (every link checked) + 164 video demos, each with a GIF preview and creator credit. Updated daily.
+	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 286 live works (every link checked) + 165 video demos, each with a GIF preview and creator credit. Updated daily.
 	- [[github.com/phone-harness/phone-harness]] - let your agent control your phone
 	- [[github.com/pithings/unkernel]] - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 	- [[github.com/thtbee/nectarlink]] - Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.
@@ -53,7 +59,7 @@ updateTime:: 12/4/2026, 4:28:28 AM
 	- [[github.com/dream-num/univer]] - Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
 	- [[github.com/google-labs-code/stitch-skills]] - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 	- [[github.com/GoogleChrome/modern-web-guidance]] - Keep your coding agent up to date with the latest web best practices
-	- [[github.com/libracoder/kiri]] - A small, fast container runtime for macOS, Windows and Linux with free Ngrok alternative
+	- [[github.com/libracoder/kiri]] - Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.
 	- [[github.com/omnigent-ai/omnigent]] - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 	- [[github.com/pinche-team/rules]] - Surge rules
 	- [[github.com/Tencent/LoopForge]] - Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
@@ -110,7 +116,7 @@ updateTime:: 12/4/2026, 4:28:28 AM
 	- [[github.com/OmniNull/OmniWM]] - Free, open-source tiling window manager for Apple Silicon Macs, with Niri-style scrolling containers and Hyprland-style Dwindle BSP.
 - ## [[2026-10-26 Monday]]
 	- [[github.com/aliyun/alibaba-cloud-ops-mcp-server]] - AlibabaCloud CloudOps MCP Server
-	- [[github.com/Ikaleio/lm-detector]] - Model fingerprint detection with a shared Web and Bun CLI reference bank
+	- [[github.com/Ikaleio/dubias]] - Model fingerprint detection with a shared Web and Bun CLI reference bank
 	- [[github.com/JetBrains/thinkrail]] - ThinkRail is the agentic IDE that gets better every time you use it
 - ## [[2026-10-24 Saturday]]
 	- [[github.com/anthropics/sandbox-runtime]] - A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
@@ -147,7 +153,7 @@ updateTime:: 12/4/2026, 4:28:28 AM
 	- [[github.com/zhaochunqi/pi-price-heat]] - pi 扩展：footer 里当前模型按真实价格染成由浅到深的色阶（越贵越深）
 - ## [[2026-10-10 Saturday]]
 	- [[github.com/maxlaverse/terraform-provider-bitwarden]] - Terraform Bitwarden provider to read, create, or update secrets, logins, secure notes, folders, organisation collections in your Bitwarden & Vaultwarden Vaults.
-	- [[github.com/morluto/rea]] - Reverse engineer anything with agents, from app behavior down to native binaries.
+	- [[github.com/morluto/rea]] - Reverse engineer anything, Reimagine everything. RE anything with agents, from app behavior down to native binaries.
 - ## [[2026-10-08 Thursday]]
 	- [[github.com/dcolinmorgan/herdr-remote]] - Monitor and drive your herdr agents from menu bar, phone, or Telegram. Zero config locally. Free tunnel for remote. No Tailscale needed.
 	- [[github.com/Foundry376/Mailspring]] - :love_letter: A beautiful, fast and fully open source mail client for Mac, Windows and Linux.
@@ -780,7 +786,7 @@ updateTime:: 12/4/2026, 4:28:28 AM
 - ## [[2026-04-09 Thursday]]
 	- [[github.com/itzg/docker-minecraft-server]] - Docker image that provides a Minecraft Server for Java Edition that automatically installs/upgrades versions, modloaders, modpacks and more at startup
 	- [[github.com/multica-ai/multica]] - Shared task board where people and AI coding agents work as teammates. Source-available, self-hostable.
-	- [[github.com/thaw-app/Thaw]] - The open source menu bar manager
+	- [[github.com/thaw-app/Thaw]] - The open source menu bar manager. Home of Thaw and Punkto
 - ## [[2026-04-08 Wednesday]]
 	- [[github.com/career-ops-hq/career-ops]] - Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.
 	- [[github.com/helixnow/deep-student]] - An open-source, local-first AI learning workbench
@@ -859,7 +865,7 @@ updateTime:: 12/4/2026, 4:28:28 AM
 - ## [[2026-03-24 Tuesday]]
 	- [[github.com/BlockRunAI/ClawRouter]] - The agent-native LLM router for autonomous agents. Every frontier model behind one wallet, <1ms local routing, USDC payments on Base & Solana via x402.
 	- [[github.com/obra/superpowers]] - An agentic skills framework & software development methodology that works.
-	- [[github.com/onecli/onecli]] - Open-source sandboxed agent harness for teams. Giving every employee a secured personal agent.
+	- [[github.com/onecli/onecli]] - OneCLI is an open-source vault for the keys your AI agents use.
 	- [[github.com/SecureCamera/SecureCameraAndroid]] - The camera app that minds its own business.
 - ## [[2026-03-22 Sunday]]
 	- [[github.com/clawwork-ai/ClawWork]] - Client for OpenClaw — Connect ClawWork to your own OpenClaw and unlock 10x multi-session productivity.
@@ -1364,7 +1370,7 @@ updateTime:: 12/4/2026, 4:28:28 AM
 	- [[github.com/gastownhall/beads]] - Beads - A memory upgrade for your coding agent
 	- [[github.com/IlanCosman/tide]] - 🌊 The ultimate Fish prompt.
 	- [[github.com/mantoni/beads-ui]] - Local UI for Beads — Collaborate on issues with your coding agent.
-	- [[github.com/mattmc3/antidote]] - https://antidote.sh - the cure to slow zsh plugin management
+	- [[github.com/mattmc3/antidote]] - ⚗️ antidote - the cure to slow zsh plugin management (https://antidote.sh)
 	- [[github.com/mercury/nix-your-shell]] - A `nix` and `nix-shell` wrapper for shells other than `bash`
 	- [[github.com/pyproject-nix/uv2nix]] - Uv2nix - Ingest uv workspaces using Nix [maintainer=@adisbladis]
 	- [[github.com/Realiserad/fish-ai]] - Supercharge your command line with LLMs and get shell scripting assistance in Fish. 💪
@@ -2259,7 +2265,7 @@ updateTime:: 12/4/2026, 4:28:28 AM
 - ## [[2025-03-04 Tuesday]]
 	- [[github.com/darkroomengineering/lenis]] - Smooth scroll as it should be
 	- [[github.com/heyjunpenn/aigotools]] - AigoTools can help users quickly create and manage website directory, with built-in site auto-crawling features, and also provides internationalization, SEO, image storage, and other functions. It allows users to quickly deploy their own directory site online.
-	- [[github.com/xxnuo/MTranServer]] - Ultra-fast, lightweight, self-hosted offline translation server supporting NMT & LLM architectures (tailored for Firefox NMT & Hy-MT3 models), driven by a blazing-fast C++ engine and native cross-platform, multi-hardware ONNX acceleration. 极速、低资源占用、私有部署离线翻译服务器，兼容机器翻译与大语言模型双架构（当前专属适配 Firefox 机器翻译与 Hy-MT3 模型），由超高速 C++ 引擎驱动，具备 ONNX 原生跨平台多硬件加速能力。
+	- [[github.com/xxnuo/MTranServer]] - Ultra-fast, lightweight, self-hosted offline translation server supporting NMT & LLM architectures (tailored for Firefox NMT & Hy-MT3 models), driven by a blazing-fast C++ engine and native cross-platform, multi-hardware acceleration. 极速、低资源占用、私有部署离线翻译服务器，兼容机器翻译与大语言模型双架构（当前专属适配 Firefox 机器翻译与 Hy-MT3 模型），由超高速 C++ 引擎驱动，具备原生跨平台多硬件加速能力。
 - ## [[2025-03-03 Monday]]
 	- [[github.com/reproducible-containers/diffoci]] - diff for Docker and OCI container images
 - ## [[2025-03-02 Sunday]]
@@ -2355,7 +2361,7 @@ updateTime:: 12/4/2026, 4:28:28 AM
 - ## [[2025-02-08 Saturday]]
 	- [[github.com/docling-project/docling]] - Get your documents ready for gen AI
 	- [[github.com/OpenHealthForAll/open-health]] - OpenHealth, AI Health Assistant | Powered by Your Data
-	- [[github.com/unslothai/unsloth]] - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen3.8, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+	- [[github.com/unslothai/unsloth]] - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 - ## [[2025-02-07 Friday]]
 	- [[github.com/newsnext/newsnow]] - Elegant reading of real-time and hottest news
 - ## [[2025-02-06 Thursday]]
@@ -2861,7 +2867,7 @@ updateTime:: 12/4/2026, 4:28:28 AM
 	- [[github.com/oleeskild/obsidian-digital-garden]] - No Description Yet.
 - ## [[2024-09-10 Tuesday]]
 	- [[github.com/Cinnamon/kotaemon]] - An open-source RAG-based tool for chatting with your documents.
-	- [[github.com/hanydd/BilibiliSponsorBlock]] - 一款跳过小电视视频中恰饭片段的浏览器插件，移植自 SponsorBlock。A browser extension to skip sponsored segments in videos, ported from the SponsorBlock
+	- [[github.com/hanydd/BilibiliSponsorBlock]] - No Description Yet.
 	- [[github.com/josephburnett/jd]] - JSON diff and patch
 	- [[github.com/Z4nzu/hackingtool]] - ALL IN ONE Hacking Tool For Hackers
 - ## [[2024-09-09 Monday]]
@@ -3504,7 +3510,7 @@ updateTime:: 12/4/2026, 4:28:28 AM
 - ## [[2024-03-17 Sunday]]
 	- [[github.com/dictcp/awesome-git]] - A curated list of amazingly awesome Git tools, resources and shiny things
 	- [[github.com/gleam-lang/gleam]] - ⭐️ A friendly language for building type-safe, scalable systems!
-	- [[github.com/NanmiCoder/MediaCrawler]] - 小红书笔记 | 评论爬虫、抖音视频 | 评论爬虫、快手视频 | 评论爬虫、B 站视频 ｜ 评论爬虫、微博帖子 ｜ 评论爬虫、百度贴吧帖子 ｜ 百度贴吧评论回复爬虫  | 知乎问答文章｜评论爬虫
+	- [[github.com/NanmiCoder/MediaCrawler]] - 该项目已永久停止维护与代码分发，仓库已归档。This repository has been permanently discontinued and archived. #Archived
 	- [[github.com/softprops/action-gh-release]] - 📦 :octocat: GitHub Action for creating GitHub Releases
 	- [[github.com/tailwindlabs/headlessui]] - Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.
 - ## [[2024-03-16 Saturday]]
