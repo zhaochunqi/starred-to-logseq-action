@@ -2,7 +2,7 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/5/2026, 10:15:54 AM
+updateTime:: 12/6/2026, 9:27:33 AM
 
 - ## [[2026-12-04 Friday]]
 	- [[github.com/agent-infra/sandbox]] - All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.
@@ -108,8 +108,8 @@ updateTime:: 12/5/2026, 10:15:54 AM
 	- [[github.com/zeabur-oss/zeabur]] - Deploy apps on your own server from Git, Docker Compose or an app template. Runs on Kubernetes.
 - ## [[2026-10-29 Thursday]]
 	- [[github.com/alvinunreal/oh-my-opencode-slim]] - Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate tasks
-	- [[github.com/devswha/ovis]] - Ovis (formerly herdr web UI): free, open-source browser and phone client for herdr. Chat and live terminal for Claude Code, Codex and every agent pane, remote PCs over SSH, web push alerts
 	- [[github.com/larashero3-dotcom/lieflat-less-ai-tone]] - 一个基于 520 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 5.2-million-character corpus study
+	- [[github.com/ovis-sh/ovis]] - Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them with a tap.
 	- [[github.com/R0b0To/VaultExplorer]] - Flutter Android app for accessing VeraCrypt, BitLocker, LUKS, Cryptomator, gocryptfs, and CryFS encrypted containers.
 - ## [[2026-10-27 Tuesday]]
 	- [[github.com/logseq/og]] - Logseq og (file version)
@@ -153,7 +153,7 @@ updateTime:: 12/5/2026, 10:15:54 AM
 	- [[github.com/zhaochunqi/pi-price-heat]] - pi 扩展：footer 里当前模型按真实价格染成由浅到深的色阶（越贵越深）
 - ## [[2026-10-10 Saturday]]
 	- [[github.com/maxlaverse/terraform-provider-bitwarden]] - Terraform Bitwarden provider to read, create, or update secrets, logins, secure notes, folders, organisation collections in your Bitwarden & Vaultwarden Vaults.
-	- [[github.com/morluto/rea]] - Reverse engineer anything, Reimagine everything. RE anything with agents, from app behavior down to native binaries.
+	- [[github.com/morluto/rea]] - Reverse engineer anything, Reimagine everything. RE anything from app behavior down to native binaries.   Discord:                  https://discord.gg/reatools
 - ## [[2026-10-08 Thursday]]
 	- [[github.com/dcolinmorgan/herdr-remote]] - Monitor and drive your herdr agents from menu bar, phone, or Telegram. Zero config locally. Free tunnel for remote. No Tailscale needed.
 	- [[github.com/Foundry376/Mailspring]] - :love_letter: A beautiful, fast and fully open source mail client for Mac, Windows and Linux.
@@ -2087,7 +2087,7 @@ updateTime:: 12/5/2026, 10:15:54 AM
 	- [[github.com/krillinai/OpenCreator]] - Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
 - ## [[2025-04-29 Tuesday]]
 	- [[github.com/CodeWebChat/CWC]] - Blazing fast AI coding
-	- [[github.com/taskforcesh/bullmq]] - BullMQ - Message Queue and Batch processing for NodeJS, Python, .NET, Elixir, Rust and PHP based on Redis or PostgreSQL
+	- [[github.com/taskforcesh/bullmq]] - BullMQ - Message Queue and Batch processing for NodeJS, Python, .NET, Elixir, Rust, PHP and Golang based on Redis or PostgreSQL
 	- [[github.com/upstash/context7]] - Context7 Platform -- Up-to-date docs for AI agents
 - ## [[2025-04-28 Monday]]
 	- [[github.com/asukaminato0721/telegram-summary-bot]] - Summarize group chat with AI, LLM && query group chat, FREE to deploy your own, support img, link meta info, reply to, auto fold result, jev block ads, 支持中文检索.
@@ -3510,7 +3510,7 @@ updateTime:: 12/5/2026, 10:15:54 AM
 - ## [[2024-03-17 Sunday]]
 	- [[github.com/dictcp/awesome-git]] - A curated list of amazingly awesome Git tools, resources and shiny things
 	- [[github.com/gleam-lang/gleam]] - ⭐️ A friendly language for building type-safe, scalable systems!
-	- [[github.com/NanmiCoder/MediaCrawler]] - 该项目已永久停止维护与代码分发，仓库已归档。This repository has been permanently discontinued and archived. #Archived
+	- [[github.com/NanmiCoder/MediaCrawler]] - 该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted. #Archived
 	- [[github.com/softprops/action-gh-release]] - 📦 :octocat: GitHub Action for creating GitHub Releases
 	- [[github.com/tailwindlabs/headlessui]] - Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.
 - ## [[2024-03-16 Saturday]]
@@ -4263,7 +4263,7 @@ updateTime:: 12/5/2026, 10:15:54 AM
 	- [[github.com/emilk/egui]] - egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native
 	- [[github.com/jellyfin/jellyfin-androidtv]] - Android TV Client for Jellyfin
 - ## [[2023-10-10 Tuesday]]
-	- [[github.com/CyferShepard/Jellystat]] - Jellystat is a free and open source Statistics App for Jellyfin
+	- [[github.com/CyferShepard/Jellystat]] - Jellystat is a free and open source Statistics App for Jellyfin #Archived
 	- [[github.com/HyNetworks/hysteria]] - Hysteria is powerful, lightning-fast, and censorship-resistant open-source proxy software
 - ## [[2023-10-09 Monday]]
 	- [[github.com/azukaar/Cosmos-Server]] - ☁️ The Most Secure and Easy Selfhosted Home Server. Take control of your data and privacy without sacrificing security and stability  (Authentication, anti-DDOS, anti-bot)
@@ -4459,7 +4459,7 @@ updateTime:: 12/5/2026, 10:15:54 AM
 - ## [[2023-09-06 Wednesday]]
 	- [[github.com/baptisteArno/typebot.io]] - 💬 Typebot is a powerful chatbot builder that you can self-host.
 	- [[github.com/cpvalente/ontime]] - Free, open-source time keeping for live events
-	- [[github.com/erxes/erxes]] - Experience Operating System (XOS) that unifies marketing, sales, operations, and support — run your core business seamlessly while replacing HubSpot, Zendesk, Linear, Wix and more.
+	- [[github.com/erxes/erxes]] - erxes is an AI-native, source-available enterprise experience OS (XOS) where people work alongside AI assistants, AI agents, and AI employees.
 	- [[github.com/formbricks/formbricks]] - The Open Source Qualtrics Alternative
 	- [[github.com/forwardemail/email-templates]] - Create, preview (browser/iOS Simulator), and send custom email templates for Node.js.  Made for @forwardemail, @ladjs, @cabinjs, @spamscanner, and @breejs.
 	- [[github.com/GyulyVGC/sniffnet]] - Comfortably monitor your network traffic 🕵️‍♂️
