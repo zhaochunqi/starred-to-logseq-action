@@ -2,7 +2,7 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/6/2026, 9:27:33 AM
+updateTime:: 12/7/2026, 9:43:42 AM
 
 - ## [[2026-12-04 Friday]]
 	- [[github.com/agent-infra/sandbox]] - All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.
@@ -2031,7 +2031,7 @@ updateTime:: 12/6/2026, 9:27:33 AM
 	- [[github.com/ayangweb/BongoCat]] - 🐱 BongoCat — A cross-platform interactive desktop pet that brings fun to your desktop!
 	- [[github.com/Billionmail/BillionMail]] - BillionMail gives you open-source MailServer, NewsLetter,  Email Marketing — fully self-hosted, dev-friendly, and free from monthly fees. Join the discord: https://discord.gg/asfXzBUhZr
 - ## [[2025-05-20 Tuesday]]
-	- [[github.com/ransome1/sleek]] - todo.txt manager for Linux, Windows and Mac, free and open-source (FOSS)
+	- [[github.com/ransome1/sleek]] - todo.txt manager for Linux, Windows and macOS, free and open-source (FOSS)
 	- [[github.com/stagewise-io/stagewise]] - The Open Source Agentic IDE. Create and orchestrate coding agents, show app previews and run git workflows. Use your favorite models across all providers.
 - ## [[2025-05-18 Sunday]]
 	- [[github.com/3b1b/manim]] - Animation engine for explanatory math videos
@@ -4177,7 +4177,7 @@ updateTime:: 12/6/2026, 9:27:33 AM
 - ## [[2023-10-25 Wednesday]]
 	- [[github.com/ajayyy/SponsorBlock]] - Skip YouTube video sponsors (browser extension)
 	- [[github.com/FreeTubeApp/FreeTube]] - An Open Source YouTube app for privacy
-	- [[github.com/grocy/grocy]] - ERP beyond your fridge - Grocy is a web-based self-hosted groceries & household management solution for your home
+	- [[github.com/grocy/grocy]] - ERP Beyond Your Fridge - Grocy is a web-based self-hosted groceries & household management solution for your home
 	- [[github.com/osnsyc/GrocyCompanionCN]] - 条形码商品识别
 	- [[github.com/syncthing/syncthing]] - Open Source Continuous File Synchronization
 	- [[github.com/TeamPiped/Piped]] - An alternative privacy-friendly YouTube frontend which is efficient by design.
