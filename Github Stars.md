@@ -2,10 +2,16 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/8/2026, 2:42:10 PM
+updateTime:: 12/9/2026, 12:33:11 PM
 
+- ## [[2026-12-09 Wednesday]]
+	- [[github.com/Niko1221/Strata]] - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - ## [[2026-12-08 Tuesday]]
 	- [[github.com/microsoft/FreeHand]] - An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.
+	- [[github.com/MODSetter/SurfSense]] - Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9
+	- [[github.com/openartifactsai/open-artifacts]] - Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
+	- [[github.com/xberg-io/xberg]] - The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
+	- [[github.com/XiaoYouChR/Ghost-Downloader-3]] - The only downloader you need. 下载器的集大成者。
 - ## [[2026-12-07 Monday]]
 	- [[github.com/paipiange/uncensored-nsfw-ai-zh]] - 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
 - ## [[2026-12-04 Friday]]
@@ -17,7 +23,7 @@ updateTime:: 12/8/2026, 2:42:10 PM
 - ## [[2026-12-03 Thursday]]
 	- [[github.com/Naituw/agent-skills]] - Agent skills I use in my everyday work.
 	- [[github.com/outlmd/outl]] - Local-first outliner. Markdown is the source of truth. Sync that doesn't corrupt your tree when two devices edit offline
-	- [[github.com/software-mansion/argent]] - MCP server for AI agents to control, debug and profile iOS simulators, Android emulators, MacOS apps and TVs. Made by Software Mansion.
+	- [[github.com/software-mansion/argent]] - AI agent toolkit for developing and testing iOS, Android, web, macOS, and TV apps. Drive UI, run E2E tests, and profile apps on simulators, emulators, and real devices—fast and token-efficient, via MCP or CLI.
 - ## [[2026-12-02 Wednesday]]
 	- [[github.com/danielroe/airspace]] - The database you already have.
 - ## [[2026-12-01 Tuesday]]
@@ -34,7 +40,7 @@ updateTime:: 12/8/2026, 2:42:10 PM
 - ## [[2026-11-29 Sunday]]
 	- [[github.com/integry/propr]] - Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops.
 - ## [[2026-11-28 Saturday]]
-	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 301 live works (every link checked) + 173 video demos, each with a GIF preview and creator credit. Updated daily.
+	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 304 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated daily.
 	- [[github.com/phone-harness/phone-harness]] - let your agent control your phone
 	- [[github.com/pithings/unkernel]] - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 	- [[github.com/thtbee/nectarlink]] - Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.
@@ -71,7 +77,7 @@ updateTime:: 12/8/2026, 2:42:10 PM
 - ## [[2026-11-14 Saturday]]
 	- [[github.com/zhaochunqi/dsh-magpie-route]] - DeepSeek Harness plugin that displays the real upstream provider/model selected by a Magpie routing group in the composer dock.
 - ## [[2026-11-13 Friday]]
-	- [[github.com/jackwener/OpenCLI]] - Make Any Website into CLI & Use your logged-in browser by AI agent.
+	- [[github.com/jackwener/OpenCLI]] - Make Any Website your CLI & automate your logged-in Chrome for AI agents (Claude Code, Cursor, MCP). 170+ built-in site adapters + general browser primitives.
 	- [[github.com/milind-soni/OpenMausBot]] - Open-source Grok Bot alternative with a virtual machine that bots can use
 - ## [[2026-11-12 Thursday]]
 	- [[github.com/ariobarin/which-llm]] - Agent skill for current LLM selection using Artificial Analysis and OpenRouter data: quality, price, speed, context, slugs, and free-tier options. Refreshed daily.
@@ -708,7 +714,7 @@ updateTime:: 12/8/2026, 2:42:10 PM
 	- [[github.com/migueldeicaza/SwiftTerm]] - Xterm/VT100 Terminal emulator library in Swift with AppKit, UIKit, WebAssembly, Web, headless frontends.
 	- [[github.com/nexu-io/open-design]] - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
 - ## [[2026-04-29 Wednesday]]
-	- [[github.com/blueberrycongee/termcanvas]] - An infinite canvas desktop app for visually managing terminals
+	- [[github.com/blueberrycongee/termcanvas]] - An infinite canvas desktop app for visually managing terminals #Archived
 	- [[github.com/walkinglabs/learn-harness-engineering]] - Harness engineering beginner tutorial, from 0 to 1
 	- [[github.com/warpdotdev/warp]] - Warp is an agentic development environment, born out of the terminal.
 - ## [[2026-04-28 Tuesday]]
@@ -794,7 +800,7 @@ updateTime:: 12/8/2026, 2:42:10 PM
 - ## [[2026-04-08 Wednesday]]
 	- [[github.com/career-ops-hq/career-ops]] - Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.
 	- [[github.com/helixnow/deep-student]] - An open-source, local-first AI learning workbench
-	- [[github.com/HKUDS/DeepTutor]] - DeepTutor: Lifelong Personalized Tutoring. https://deeptutor.info/.
+	- [[github.com/HKUDS/DeepTutor]] - DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.
 	- [[github.com/HKUDS/nanobot]] - Your lightweight open-source personal agent.
 	- [[github.com/KKKKhazix/khazix-skills]] - 数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents
 	- [[github.com/lfnovo/open-notebook]] - An Open Source implementation of Notebook LM with more flexibility and features
@@ -1251,7 +1257,7 @@ updateTime:: 12/8/2026, 2:42:10 PM
 	- [[github.com/kotest/kotest]] - Powerful, elegant and flexible test framework for Kotlin with assertions, property testing and data driven tests.
 	- [[github.com/mrgoonie/claudekit-skills]] - All powerful skills of ClaudeKit.cc!
 	- [[github.com/oliexdev/openScale]] - Open-source weight and body metrics tracker, with support for Bluetooth scales
-	- [[github.com/platonai/Browser4]] - Browser4 — one browser agent to drive all browsers, intelligent extraction, and large-scale web automation.
+	- [[github.com/platonai/Browser4]] - Browser4 — One Agent. All Browsers. Intelligent Extraction at Scale. Harness, CLI, swarm, coroutine safe, web mining, X-SQL, persistence, and more.
 	- [[github.com/privacyshield-ai/privacy-firewall]] - A local AI-powered DLP solution
 	- [[github.com/yusufkaraaslan/Skill_Seekers]] - Convert documentation websites, GitHub repositories, and PDFs into Claude AI skills with automatic conflict detection
 - ## [[2026-01-04 Sunday]]
@@ -1917,7 +1923,6 @@ updateTime:: 12/8/2026, 2:42:10 PM
 	- [[github.com/koajs/koa]] - Expressive middleware for node.js using ES2017 async functions
 - ## [[2025-07-06 Sunday]]
 	- [[github.com/google-gemini/gemini-cli]] - An open-source AI agent that brings the power of Gemini directly into your terminal.
-	- [[github.com/GraphiteEditor/Graphite]] - Community-built comprehensive 2D content creation appplication for graphic design, digital art, and interactive real-time motion graphics powered by a node-based procedural graphics engine
 	- [[github.com/psviderski/unregistry]] - Push docker images directly to remote servers without an external registry
 	- [[github.com/rustfs/rustfs]] - RustFS is an open-source, S3-compatible high-performance object storage system supporting migration and coexistence with other S3-compatible platforms such as MinIO and Ceph.
 	- [[github.com/SagerNet/sing-box]] - The universal proxy platform
@@ -2066,8 +2071,6 @@ updateTime:: 12/8/2026, 2:42:10 PM
 	- [[github.com/longbridge/gpui-kit]] - Rust GUI components for building fantastic cross-platform desktop application by using GPUI.
 	- [[github.com/redlib-org/redlib]] - Private front-end for Reddit
 	- [[github.com/sindresorhus/modern-normalize]] - 🐒 Normalize browsers' default style
-- ## [[2025-05-08 Thursday]]
-	- [[github.com/MODSetter/SurfSense]] - Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9
 - ## [[2025-05-06 Tuesday]]
 	- [[github.com/chakra-ui/ark]] - Unstyled, accessible UI components for your design System. Works in React, Vue, Solid, and Svelte.
 	- [[github.com/chakra-ui/park-ui]] - Beautifully designed components built with Ark UI and Panda CSS that work with a variety of JS frameworks.
@@ -2515,7 +2518,7 @@ updateTime:: 12/8/2026, 2:42:10 PM
 	- [[github.com/yaolifeng0629/Awesome-independent-tools]] - 收录独立开发、AI出海领域最新、最实用的工具与资源（Build Faster with Better Tools）
 - ## [[2024-12-29 Sunday]]
 	- [[github.com/134130/intellij-mise]] - mise-en-place JetBrain's IntelliJ platform supports
-	- [[github.com/browser-use/browser-use]] - Browser Use: open source browser agent infrastructure
+	- [[github.com/browser-use/browser-use]] - Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, ＃1 of 7.
 	- [[github.com/ghostty-org/ghostty]] - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
 	- [[github.com/statping-ng/statping-ng]] - An updated drop-in for statping. A Status Page for monitoring your websites and applications with beautiful graphs, analytics, and plugins. Run on any type of environment.
 	- [[github.com/VSCodeVim/Vim]] - :star: Vim for Visual Studio Code
@@ -4147,7 +4150,7 @@ updateTime:: 12/8/2026, 2:42:10 PM
 - ## [[2023-10-30 Monday]]
 	- [[github.com/akinsho/toggleterm.nvim]] - A neovim lua plugin to help easily manage multiple terminal windows
 	- [[github.com/apache/answer]] - A Q&A platform software for teams at any scales. Whether it's a community forum, help center, or knowledge management platform, you can always count on Apache Answer.
-	- [[github.com/dundee/gdu]] - Fast disk usage analyzer with console interface written in Go
+	- [[github.com/dundee/gdu]] - Fast disk usage analyzer with console and web interface written in Go
 	- [[github.com/eza-community/eza]] - A modern alternative to ls
 	- [[github.com/folke/edgy.nvim]] - Easily create and manage predefined window layouts, bringing a new edge to your workflow
 	- [[github.com/goauthentik/authentik]] - The authentication glue you need.
@@ -4678,7 +4681,7 @@ updateTime:: 12/8/2026, 2:42:10 PM
 	- [[github.com/zhaohongxuan/obsidian-weread-plugin]] - Obsidian Weread Plugin is a plugin to sync Weread(微信读书) hightlights and annotations into your Obsidian Vault.
 - ## [[2023-08-04 Friday]]
 	- [[github.com/lm-sys/FastChat]] - An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena.
-	- [[github.com/lollipopkit/flutter_server_box]] - ServerBox - high performance server toolbox app & server written in Flutter & Rust.
+	- [[github.com/lollipopkit/flutter_server_box]] - ServerBox - high performance server toolbox app(on Desktop/Mobile) & server written in Flutter & Rust.
 	- [[github.com/upptime/upptime]] - ⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary
 - ## [[2023-08-03 Thursday]]
 	- [[github.com/bobrofon/easysshfs]] - SSHFS for Android
@@ -5542,7 +5545,7 @@ updateTime:: 12/8/2026, 2:42:10 PM
 	- [[github.com/janeczku/calibre-web]] - :books: Web app for browsing, reading and downloading eBooks stored in a Calibre database
 - ## [[2019-08-14 Wednesday]]
 	- [[github.com/leafac/kill-the-newsletter]] - Convert email newsletters into Atom feeds
-	- [[github.com/mvdctop/Movie_Data_Capture]] - MDC - The AI local media metadata crawler
+	- [[github.com/mvdctop/Movie_Data_Capture]] - AI local media metadata crawler
 - ## [[2019-08-01 Thursday]]
 	- [[github.com/tektoncd/pipeline]] - A cloud-native Pipeline resource.
 - ## [[2019-07-29 Monday]]
