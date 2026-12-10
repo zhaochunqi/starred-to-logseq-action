@@ -2,14 +2,16 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/9/2026, 12:33:11 PM
+updateTime:: 12/10/2026, 4:45:56 PM
 
+- ## [[2026-12-10 Thursday]]
+	- [[github.com/kanidm/kanidm]] - Kanidm: A simple, secure, and fast identity management platform
+	- [[github.com/zed-industries/gpui]] - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 - ## [[2026-12-09 Wednesday]]
 	- [[github.com/Niko1221/Strata]] - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
 - ## [[2026-12-08 Tuesday]]
-	- [[github.com/microsoft/FreeHand]] - An agent harness that leaves the decisions to the model: one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time. Preset workflows help weaker models but hold frontier ones back; with frontier models, Freehand is better, cheaper and faster than mainstream harnesses.
+	- [[github.com/microsoft/FreeHand]] - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.
 	- [[github.com/MODSetter/SurfSense]] - Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9
-	- [[github.com/openartifactsai/open-artifacts]] - Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
 	- [[github.com/xberg-io/xberg]] - The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
 	- [[github.com/XiaoYouChR/Ghost-Downloader-3]] - The only downloader you need. 下载器的集大成者。
 - ## [[2026-12-07 Monday]]
@@ -40,7 +42,7 @@ updateTime:: 12/9/2026, 12:33:11 PM
 - ## [[2026-11-29 Sunday]]
 	- [[github.com/integry/propr]] - Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops.
 - ## [[2026-11-28 Saturday]]
-	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 304 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated daily.
+	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 306 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated daily.
 	- [[github.com/phone-harness/phone-harness]] - let your agent control your phone
 	- [[github.com/pithings/unkernel]] - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 	- [[github.com/thtbee/nectarlink]] - Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.
@@ -476,7 +478,7 @@ updateTime:: 12/9/2026, 12:33:11 PM
 	- [[github.com/SDWebImage/SDWebImage]] - Asynchronous image downloader with cache support as a UIImageView category
 - ## [[2026-07-14 Tuesday]]
 	- [[github.com/JustVugg/colibri]] - A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
-	- [[github.com/komako-workshop/digital-oracle]] - AI agent skill that answers macro questions — housing, gold, BTC, geopolitics — with probability estimates mined from 13 financial data sources (Polymarket, Kalshi, CFTC, SEC & more). For Claude Code / Cursor / Codex / OpenClaw. | 让 AI Agent 从金融数据中挖掘宏观趋势的数字先知
+	- [[github.com/komako-workshop/digital-oracle]] - Don't read news. Read market prices. Open-source AI agent skill that queries 24 live zero-API-key financial data sources (Polymarket, Kalshi, FRED, CFTC, CBOE, NY Fed, Hyperliquid, H100 GPU spot, SEC EDGAR & more) for real-time cross-market forecasting.
 - ## [[2026-07-11 Saturday]]
 	- [[github.com/nextlevelbuilder/ui-ux-pro-max-skill]] - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 	- [[github.com/pbakaus/impeccable]] - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
@@ -802,7 +804,7 @@ updateTime:: 12/9/2026, 12:33:11 PM
 	- [[github.com/helixnow/deep-student]] - An open-source, local-first AI learning workbench
 	- [[github.com/HKUDS/DeepTutor]] - DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.
 	- [[github.com/HKUDS/nanobot]] - Your lightweight open-source personal agent.
-	- [[github.com/KKKKhazix/khazix-skills]] - 数字生命卡兹克开源的 AI Skills 合集 | Agent Skills: leader（帮你定义目标）, neat-freak 洁癖, hv-analysis, khazix-writer & more — Claude Code, Codex & 40+ agents
+	- [[github.com/KKKKhazix/khazix-skills]] - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
 	- [[github.com/lfnovo/open-notebook]] - An Open Source implementation of Notebook LM with more flexibility and features
 	- [[github.com/NousResearch/hermes-agent]] - The agent that grows with you
 	- [[github.com/plastic-labs/honcho]] - Memory library for building stateful agents
@@ -834,7 +836,7 @@ updateTime:: 12/9/2026, 12:33:11 PM
 	- [[github.com/gaauwe/fast-forward]] - A window switcher for macOS built in Rust using the gpui framework
 	- [[github.com/hyperium/hyper]] - An HTTP library for Rust
 	- [[github.com/lemon24/reader]] - A Python feed reader library.
-	- [[github.com/penso/arbor]] - Run agentic coding workflows in a fully native desktop app for Git worktrees, terminals, and diffs.
+	- [[github.com/penso/arbor]] - Closed: Arbor has been replaced by Sheprd.
 	- [[github.com/whoami-wiki/whoami]] - your personal encyclopedia, written by agents
 	- [[github.com/zed-industries/awesome-gpui]] - Awesome projects, built with or for GPUI!
 - ## [[2026-04-02 Thursday]]
@@ -1692,7 +1694,7 @@ updateTime:: 12/9/2026, 12:33:11 PM
 	- [[github.com/ellermister/mybili]] - 哔哩哔哩收藏夹备份程序 ~ アレ 视频不见了哟！
 	- [[github.com/everywall/ladder]] - Selfhosted alternative to 12ft.io. and 1ft.io. Proxy to remove CORS headers and modify HTML
 	- [[github.com/jbranchaud/til]] - :memo: Today I Learned
-	- [[github.com/michael/svedit]] - Editing for Svelte
+	- [[github.com/michael/svedit]] - Full canvas editing for the web
 	- [[github.com/mickael-kerjean/filestash]] - :file_folder: Universal File Management Platform (for humans and agents)
 	- [[github.com/restatedev/restate]] - Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD.
 	- [[github.com/simonw/til]] - Today I Learned
