@@ -2,10 +2,15 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/10/2026, 4:45:56 PM
+updateTime:: 12/11/2026, 6:01:46 PM
 
+- ## [[2026-12-11 Friday]]
+	- [[github.com/gee1k/uPic]] - 📤 uPic — Native image & file uploader for macOS, iOS, and iPadOS. Upload directly to your own storage.
+	- [[github.com/gitkb/meta]] - Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos.
+	- [[github.com/ixiehao/ezNTFS]] - Read and write external NTFS disks on macOS with per-drive auto mount, verified copying, and safe ejection.
 - ## [[2026-12-10 Thursday]]
 	- [[github.com/kanidm/kanidm]] - Kanidm: A simple, secure, and fast identity management platform
+	- [[github.com/tiann/iDroid]] - Open an app. You're in iOS.
 	- [[github.com/zed-industries/gpui]] - A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀
 - ## [[2026-12-09 Wednesday]]
 	- [[github.com/Niko1221/Strata]] - Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.
@@ -42,7 +47,7 @@ updateTime:: 12/10/2026, 4:45:56 PM
 - ## [[2026-11-29 Sunday]]
 	- [[github.com/integry/propr]] - Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops.
 - ## [[2026-11-28 Saturday]]
-	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 306 live works (every link checked) + 175 video demos, each with a GIF preview and creator credit. Updated daily.
+	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 307 live works (every link checked) + 177 video demos, each with a GIF preview and creator credit. Updated daily.
 	- [[github.com/phone-harness/phone-harness]] - let your agent control your phone
 	- [[github.com/pithings/unkernel]] - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 	- [[github.com/thtbee/nectarlink]] - Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.
@@ -122,7 +127,7 @@ updateTime:: 12/10/2026, 4:45:56 PM
 	- [[github.com/alvinunreal/oh-my-opencode-slim]] - Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate tasks
 	- [[github.com/larashero3-dotcom/lieflat-less-ai-tone]] - 一个基于 520 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 5.2-million-character corpus study
 	- [[github.com/ovis-sh/ovis]] - Your coding agents, on desktop, phone and browser. Chat with Claude Code, Codex and other agents running on your computer, and answer them with a tap.
-	- [[github.com/R0b0To/VaultExplorer]] - Flutter Android app for accessing VeraCrypt, BitLocker, LUKS, Cryptomator, gocryptfs, and CryFS encrypted containers.
+	- [[github.com/R0b0To/VaultExplorer]] - Flutter (Android and Desktop) app for accessing VeraCrypt, BitLocker, LUKS, Cryptomator, gocryptfs, and CryFS encrypted containers.
 - ## [[2026-10-27 Tuesday]]
 	- [[github.com/logseq/og]] - Logseq og (file version)
 	- [[github.com/OmniNull/OmniWM]] - Free, open-source tiling window manager for Apple Silicon Macs, with Niri-style scrolling containers and Hyprland-style Dwindle BSP.
@@ -478,7 +483,7 @@ updateTime:: 12/10/2026, 4:45:56 PM
 	- [[github.com/SDWebImage/SDWebImage]] - Asynchronous image downloader with cache support as a UIImageView category
 - ## [[2026-07-14 Tuesday]]
 	- [[github.com/JustVugg/colibri]] - A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
-	- [[github.com/komako-workshop/digital-oracle]] - Don't read news. Read market prices. Open-source AI agent skill that queries 24 live zero-API-key financial data sources (Polymarket, Kalshi, FRED, CFTC, CBOE, NY Fed, Hyperliquid, H100 GPU spot, SEC EDGAR & more) for real-time cross-market forecasting.
+	- [[github.com/komako-workshop/digital-oracle]] - Don't read news. Read market prices. Open-source prediction market & macro forecasting AI agent skill for Claude Code, Cursor & OpenClaw — 24 live zero-API-key financial data sources (Polymarket, Kalshi, FRED, CFTC, CBOE, NY Fed, Hyperliquid, H100 GPU spot & more).
 - ## [[2026-07-11 Saturday]]
 	- [[github.com/nextlevelbuilder/ui-ux-pro-max-skill]] - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 	- [[github.com/pbakaus/impeccable]] - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
@@ -499,7 +504,7 @@ updateTime:: 12/10/2026, 4:45:56 PM
 - ## [[2026-07-06 Monday]]
 	- [[github.com/alexgreensh/token-optimizer]] - Find the ghost tokens. Fix them. Survive compaction. Avoid context quality decay.
 	- [[github.com/beercss/beercss]] - Build material design interfaces in record time... without stress for devs... 🍺💛
-	- [[github.com/Blue-B/WhisperSubTranslate]] - A free, local desktop app to extract subtitles (SRT) from video and translate them into any language — unlimited use, no signup, no cloud.
+	- [[github.com/Blue-B/Cueaxis]] - A free, local desktop app to extract subtitles (SRT) from video and translate them into any language — unlimited use, no signup, no cloud.
 	- [[github.com/flyfish-dev/file-viewer]] - Preview 275+ file formats in the browser: Office, PDF, OFD, CAD, 3D, archives. Pure frontend, no server conversion. Vue / React / Svelte / Web Components.
 	- [[github.com/jiji262/douyin-downloader]] - A practical Douyin downloader for both single-item and profile batch downloads, with progress display, retries, SQLite deduplication, and browser fallback support. 抖音批量下载工具，支持视频、图集、合集、音乐(原声)。
 	- [[github.com/MaxKmet/idea-validation-agents]] - AI agents that act as your personal venture analyst - from startup idea brainstorming to full validation and go-to-market strategy. Built for developers who'd rather validate in 10 minutes than regret in six months. Powered by Claude Code, OpenAI Codex, and Cursor.
@@ -836,7 +841,7 @@ updateTime:: 12/10/2026, 4:45:56 PM
 	- [[github.com/gaauwe/fast-forward]] - A window switcher for macOS built in Rust using the gpui framework
 	- [[github.com/hyperium/hyper]] - An HTTP library for Rust
 	- [[github.com/lemon24/reader]] - A Python feed reader library.
-	- [[github.com/penso/arbor]] - Closed: Arbor has been replaced by Sheprd.
+	- [[github.com/penso/arbor]] - Closed: Arbor has been replaced by Sheprd. #Archived
 	- [[github.com/whoami-wiki/whoami]] - your personal encyclopedia, written by agents
 	- [[github.com/zed-industries/awesome-gpui]] - Awesome projects, built with or for GPUI!
 - ## [[2026-04-02 Thursday]]
@@ -1694,7 +1699,7 @@ updateTime:: 12/10/2026, 4:45:56 PM
 	- [[github.com/ellermister/mybili]] - 哔哩哔哩收藏夹备份程序 ~ アレ 视频不见了哟！
 	- [[github.com/everywall/ladder]] - Selfhosted alternative to 12ft.io. and 1ft.io. Proxy to remove CORS headers and modify HTML
 	- [[github.com/jbranchaud/til]] - :memo: Today I Learned
-	- [[github.com/michael/svedit]] - Full canvas editing for the web
+	- [[github.com/michael/svedit]] - Full page editing for the web
 	- [[github.com/mickael-kerjean/filestash]] - :file_folder: Universal File Management Platform (for humans and agents)
 	- [[github.com/restatedev/restate]] - Restate is the platform for building resilient applications that tolerate all infrastructure faults w/o the need for a PhD.
 	- [[github.com/simonw/til]] - Today I Learned
@@ -1977,7 +1982,7 @@ updateTime:: 12/10/2026, 4:45:56 PM
 	- [[github.com/grafana/alloy]] - OpenTelemetry Collector distribution with programmable pipelines
 	- [[github.com/iib0011/omni-tools]] - Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utilities right from your browser!
 	- [[github.com/run-llama/llama_index]] - LlamaIndex is the document processing platform for AI
-	- [[github.com/topoteretes/cognee]] - Cognee is the open-source AI memory platform for agents. Give your AI agents persistent long-term memory with small models for free
+	- [[github.com/topoteretes/cognee]] - Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free
 - ## [[2025-06-06 Friday]]
 	- [[github.com/HypothesisWorks/hypothesis]] - The property-based testing library for Python
 	- [[github.com/pytest-dev/pytest]] - The pytest framework makes it easy to write small tests, yet scales to support complex functional testing
@@ -4398,7 +4403,6 @@ updateTime:: 12/10/2026, 4:45:56 PM
 	- [[github.com/bytescale/bytescale-upload-widget]] - Beautiful JavaScript Upload Widget | Powered by Bytescale
 	- [[github.com/coqui-ai/TTS]] - 🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production
 	- [[github.com/fuergaosi233/apple-health-exporter]] - No Description Yet.
-	- [[github.com/gee1k/uPic]] - 📤 uPic — Native image & file uploader for macOS, iOS, and iPadOS. Upload directly to your own storage.
 	- [[github.com/HaschekSolutions/pictshare]] - :camera: PictShare is an open source image, mp4, pastebin hosting service with a simple resizing and upload API that you can host yourself. :rice_scene:
 - ## [[2023-09-19 Tuesday]]
 	- [[github.com/chakra-ui/chakra-ui]] - Chakra UI is a component system for building SaaS products with speed ⚡️
@@ -4683,7 +4687,7 @@ updateTime:: 12/10/2026, 4:45:56 PM
 	- [[github.com/zhaohongxuan/obsidian-weread-plugin]] - Obsidian Weread Plugin is a plugin to sync Weread(微信读书) hightlights and annotations into your Obsidian Vault.
 - ## [[2023-08-04 Friday]]
 	- [[github.com/lm-sys/FastChat]] - An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena.
-	- [[github.com/lollipopkit/flutter_server_box]] - ServerBox - high performance server toolbox app(on Desktop/Mobile) & server written in Flutter & Rust.
+	- [[github.com/lollipopkit/flutter_server_box]] - ServerBox — Cross-platform server management app & self-hosted Monitor (browser desktop, metrics, SSH/Mosh, Docker, PVE/BMC & AI Agent) in Flutter & Rust.
 	- [[github.com/upptime/upptime]] - ⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary
 - ## [[2023-08-03 Thursday]]
 	- [[github.com/bobrofon/easysshfs]] - SSHFS for Android
