@@ -2,7 +2,7 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/11/2026, 6:01:46 PM
+updateTime:: 12/12/2026, 6:27:42 PM
 
 - ## [[2026-12-11 Friday]]
 	- [[github.com/gee1k/uPic]] - 📤 uPic — Native image & file uploader for macOS, iOS, and iPadOS. Upload directly to your own storage.
@@ -47,7 +47,7 @@ updateTime:: 12/11/2026, 6:01:46 PM
 - ## [[2026-11-29 Sunday]]
 	- [[github.com/integry/propr]] - Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops.
 - ## [[2026-11-28 Saturday]]
-	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 307 live works (every link checked) + 177 video demos, each with a GIF preview and creator credit. Updated daily.
+	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.
 	- [[github.com/phone-harness/phone-harness]] - let your agent control your phone
 	- [[github.com/pithings/unkernel]] - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
 	- [[github.com/thtbee/nectarlink]] - Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.
@@ -76,7 +76,7 @@ updateTime:: 12/11/2026, 6:01:46 PM
 	- [[github.com/dream-num/univer]] - Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
 	- [[github.com/google-labs-code/stitch-skills]] - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 	- [[github.com/GoogleChrome/modern-web-guidance]] - Keep your coding agent up to date with the latest web best practices
-	- [[github.com/libracoder/kiri]] - Small, fast containers on macOS, Windows and Linux, plus free public links to share what you're running.
+	- [[github.com/libracoder/kiri]] - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers
 	- [[github.com/omnigent-ai/omnigent]] - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 	- [[github.com/pinche-team/rules]] - Surge rules
 	- [[github.com/Tencent/LoopForge]] - Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
@@ -920,7 +920,7 @@ updateTime:: 12/11/2026, 6:01:46 PM
 	- [[github.com/zhnd/lumo]] - Local-first dashboard for observing Claude Code usage, cost, sessions, and time.
 - ## [[2026-03-13 Friday]]
 	- [[github.com/chenhg5/cc-connect]] - Bridge local AI coding agents (Claude Code, Cursor, Gemini CLI, Codex) to messaging platforms (Feishu/Lark, DingTalk, Slack, Telegram, Discord, LINE, WeChat Work). Chat with your AI dev assistant from anywhere — no public IP required for most platforms.
-	- [[github.com/LingyiChen-AI/JadeAI]] - AI-Powered Smart Resume Builder — 50+ professional templates, PDF/image parsing, AI optimization, JD match analysis, multi-format export. Open source & free, one-click Docker deployment.
+	- [[github.com/LingyiChen-AI/JadeAI]] - JadeAI — Free open-source local-first AI Resume Builder & Mock Interviewer (macOS / Windows / Docker). 50+ templates, PDF/image parsing, JD match & ATS scoring, multi-format export, zero paywall.
 - ## [[2026-03-12 Thursday]]
 	- [[github.com/agentscope-ai/AgentTeams]] - An open-source Collaborative Multi-Agent OS for transparent, human-in-the-loop task coordination via Matrix rooms.
 	- [[github.com/norwoodj/helm-docs]] - A tool for automatically generating markdown documentation for helm charts
@@ -1550,7 +1550,7 @@ updateTime:: 12/11/2026, 6:01:46 PM
 - ## [[2025-10-28 Tuesday]]
 	- [[github.com/flaresocialapp/Flare]] - Browse Mastodon, Bluesky, X, Misskey, Nostr, Pixiv, Fanbox and RSS all in one app. One timeline, all your accounts, cross-post everywhere.
 - ## [[2025-10-27 Monday]]
-	- [[github.com/kamadorueda/alejandra]] - The Uncompromising Nix Code Formatter
+	- [[github.com/kamadorueda/alejandra]] - Format and lint your Nix code
 	- [[github.com/Open-Dev-Society/OpenStock]] - OpenStock is an open-source alternative to expensive market platforms. Track real-time prices, set personalized alerts, and explore detailed company insights — built openly, for everyone, forever free.
 	- [[github.com/TNT-Likely/BeeCount]] - Local-first bookkeeping for iOS/Android/Web · Self-hosted cloud + iCloud/WebDAV/S3 sync · AI capture · MCP | 本地优先的跨端记账 · 自建云 + iCloud/WebDAV/S3 同步 · AI 记账 · MCP
 - ## [[2025-10-25 Saturday]]
@@ -1824,7 +1824,7 @@ updateTime:: 12/11/2026, 6:01:46 PM
 	- [[github.com/biomejs/biome]] - A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.
 	- [[github.com/logseq/marketplace]] - A centralized packages manager for Logseq marketplace plugins.
 - ## [[2025-08-19 Tuesday]]
-	- [[github.com/pengx17/vite-plugin-logseq]] - Vite plugin for developing Logseq Plugins
+	- [[github.com/pengx17/vite-plugin-logseq]] - Vite plugin for developing Logseq Plugins #Archived
 	- [[github.com/Pumpkin-MC/Pumpkin]] - Empowering everyone to host fast and efficient Minecraft servers
 - ## [[2025-08-18 Monday]]
 	- [[github.com/ChineseSubFinder/ChineseSubFinder]] - 自动化中文字幕下载。字幕网站支持 shooter、xunlei、arrst、a4k、SubtitleBest 。支持 Emby、Jellyfin、Plex、Sonarr、Radarr、TMM
@@ -2152,7 +2152,7 @@ updateTime:: 12/11/2026, 6:01:46 PM
 	- [[github.com/x1xhlol/system-prompts-and-models-of-ai-tools]] - FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models
 - ## [[2025-04-18 Friday]]
 	- [[github.com/coder/code-marketplace]] - Open source extension marketplace for VS Code.
-	- [[github.com/droidrun/mobilerun]] - Automate your mobile devices with natural language commands - an LLM agnostic mobile Agent 🤖
+	- [[github.com/droidrun/mobilerun]] - Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test apps, run benchmarks, and build LLM-powered mobile-use AI agents. 🤖
 	- [[github.com/fuma-nama/fumadocs]] - The beautiful & flexible React.js docs framework.
 	- [[github.com/react-hook-form/react-hook-form]] - 📋 React Hooks for form state management and validation (Web + React Native)
 	- [[github.com/shuding/shud.in]] - My personal website
@@ -4246,7 +4246,7 @@ updateTime:: 12/11/2026, 6:01:46 PM
 	- [[github.com/imgly/background-removal-js]] - Remove backgrounds from images directly in the browser environment with ease and no additional costs or privacy concerns. Explore an interactive demo.
 	- [[github.com/Infisical/infisical]] - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 	- [[github.com/mattermost-community/focalboard]] - Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.
-	- [[github.com/pengx17/logseq-plugin-template-react]] - Logseq plugin boilerplate for React. Powered by Vite ✨
+	- [[github.com/pengx17/logseq-plugin-template-react]] - Logseq plugin boilerplate for React. Powered by Vite ✨ #Archived
 	- [[github.com/trailofbits/graphtage]] - A semantic diff utility and library for tree-like files such as JSON, JSON5, XML, HTML, YAML, and CSV.
 - ## [[2023-10-18 Wednesday]]
 	- [[github.com/joschi/asdf-vm-bot]] - Post availability of new plugins and new candidate versions for the asdf version manager to Mastodon and Twitter.
@@ -4652,7 +4652,6 @@ updateTime:: 12/11/2026, 6:01:46 PM
 	- [[github.com/tw93/Maple]] - 🍁 Hide the bookmark bar, use Maple Bookmarks to surf smoothly.
 - ## [[2023-08-11 Friday]]
 	- [[github.com/b-inary/wasm-postflop]] - [Development suspended] Advanced open-source Texas Hold'em GTO solver with optimized performance (web browser version)
-	- [[github.com/bupticybee/TexasSolver]] - 🚀 A very efficient Texas Holdem GTO solver :spades::hearts::clubs::diamonds:
 	- [[github.com/pure-admin/vue-pure-admin]] - 全面ESM+Vue3+Vite+Element-Plus+TypeScript编写的一款后台管理系统（兼容移动端）
 	- [[github.com/roboflow/supervision]] - We write your reusable computer vision tools. 💜
 	- [[github.com/rubjo/victor-mono]] - A free programming font with cursive italics and ligatures. Donations welcome ❤️
@@ -5551,7 +5550,7 @@ updateTime:: 12/11/2026, 6:01:46 PM
 	- [[github.com/janeczku/calibre-web]] - :books: Web app for browsing, reading and downloading eBooks stored in a Calibre database
 - ## [[2019-08-14 Wednesday]]
 	- [[github.com/leafac/kill-the-newsletter]] - Convert email newsletters into Atom feeds
-	- [[github.com/mvdctop/Movie_Data_Capture]] - AI local media metadata crawler
+	- [[github.com/mvdctop/Movie_Data_Capture]] - AI movie & TV metadata scraper: fix messy filenames, pull TMDB data, and write NFO + artwork beside your videos for Plex, Emby, Jellyfin and Kodi. Windows/macOS app, Docker for NAS. Keeps originals in place via hardlinks or STRM.
 - ## [[2019-08-01 Thursday]]
 	- [[github.com/tektoncd/pipeline]] - A cloud-native Pipeline resource.
 - ## [[2019-07-29 Monday]]
