@@ -2,7 +2,7 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/12/2026, 6:27:42 PM
+updateTime:: 12/13/2026, 4:24:16 PM
 
 - ## [[2026-12-11 Friday]]
 	- [[github.com/gee1k/uPic]] - 📤 uPic — Native image & file uploader for macOS, iOS, and iPadOS. Upload directly to your own storage.
@@ -17,6 +17,7 @@ updateTime:: 12/12/2026, 6:27:42 PM
 - ## [[2026-12-08 Tuesday]]
 	- [[github.com/microsoft/FreeHand]] - The bitter lesson, applied to agent harnesses: preset workflows help weaker models but hold frontier ones back. Freehand keeps only one bash tool, a ~200-word prompt, a context the model manages itself, and a meter for context, cost and time, and leaves the rest to the model.
 	- [[github.com/MODSetter/SurfSense]] - Air-gapped, private AI for confidential documents. Open-source NotebookLM alternative that runs on your computer. Join our Discord: https://discord.gg/ejRNvftDp9
+	- [[github.com/openartifactsai/open-artifacts]] - Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
 	- [[github.com/xberg-io/xberg]] - The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
 	- [[github.com/XiaoYouChR/Ghost-Downloader-3]] - The only downloader you need. 下载器的集大成者。
 - ## [[2026-12-07 Monday]]
@@ -807,7 +808,7 @@ updateTime:: 12/12/2026, 6:27:42 PM
 - ## [[2026-04-08 Wednesday]]
 	- [[github.com/career-ops-hq/career-ops]] - Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.
 	- [[github.com/helixnow/deep-student]] - An open-source, local-first AI learning workbench
-	- [[github.com/HKUDS/DeepTutor]] - DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info; Product for everyone: https://deeptutor.studio/.
+	- [[github.com/HKUDS/DeepTutor]] - DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info
 	- [[github.com/HKUDS/nanobot]] - Your lightweight open-source personal agent.
 	- [[github.com/KKKKhazix/khazix-skills]] - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
 	- [[github.com/lfnovo/open-notebook]] - An Open Source implementation of Notebook LM with more flexibility and features
@@ -5550,7 +5551,7 @@ updateTime:: 12/12/2026, 6:27:42 PM
 	- [[github.com/janeczku/calibre-web]] - :books: Web app for browsing, reading and downloading eBooks stored in a Calibre database
 - ## [[2019-08-14 Wednesday]]
 	- [[github.com/leafac/kill-the-newsletter]] - Convert email newsletters into Atom feeds
-	- [[github.com/mvdctop/Movie_Data_Capture]] - AI movie & TV metadata scraper: fix messy filenames, pull TMDB data, and write NFO + artwork beside your videos for Plex, Emby, Jellyfin and Kodi. Windows/macOS app, Docker for NAS. Keeps originals in place via hardlinks or STRM.
+	- [[github.com/mvdctop/Movie_Data_Capture]] - Movie & TV metadata scraper: fix messy filenames, pull TMDB data, and write NFO + artwork beside your videos for Plex, Emby, Jellyfin and Kodi. Windows/macOS app, Docker for NAS. Keeps originals in place via hardlinks or STRM.
 - ## [[2019-08-01 Thursday]]
 	- [[github.com/tektoncd/pipeline]] - A cloud-native Pipeline resource.
 - ## [[2019-07-29 Monday]]
@@ -5685,7 +5686,7 @@ updateTime:: 12/12/2026, 6:27:42 PM
 - ## [[2018-09-18 Tuesday]]
 	- [[github.com/semlinker/awesome-typescript]] - A collection of awesome TypeScript resources for client-side and server-side development
 - ## [[2018-09-13 Thursday]]
-	- [[github.com/byoungd/up]] - 人生进阶指南 韩先凯的人生进阶指南 AI时代中英双语终身学习指南：学习 、创业、财富、爱情、人生与AI
+	- [[github.com/byoungd/up]] - 中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。
 	- [[github.com/sharkdp/bat]] - A cat(1) clone with wings.
 - ## [[2018-09-12 Wednesday]]
 	- [[github.com/firebase/firebase-android-sdk]] - Firebase Android SDK
