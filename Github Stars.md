@@ -2,8 +2,16 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/13/2026, 4:24:16 PM
+updateTime:: 12/14/2026, 4:55:19 PM
 
+- ## [[2026-12-14 Monday]]
+	- [[github.com/DozenTwelve/Papermorph]] - An AI skill that turns books into animated, narrated, interactive web experiences
+	- [[github.com/GladysAssistant/Gladys]] - A privacy-first, open-source home assistant
+	- [[github.com/LewisOrton/tailremote]] - 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
+	- [[github.com/nix-community/colmena]] - A simple, stateless NixOS deployment tool [maintainer=@stepbrobd, @NickCao, @zhaofengli]
+	- [[github.com/syhily/euphoria-switch]] - Euphoria HD Nintendo Switch port based on yuris-kernel; game data not included.
+- ## [[2026-12-13 Sunday]]
+	- [[github.com/scrod/nv]] - Notational Velocity: modeless, mouseless Mac OS X note-taking application
 - ## [[2026-12-11 Friday]]
 	- [[github.com/gee1k/uPic]] - 📤 uPic — Native image & file uploader for macOS, iOS, and iPadOS. Upload directly to your own storage.
 	- [[github.com/gitkb/meta]] - Meta makes multi-repo architectures feel like monorepos — without the downsides of monorepos.
@@ -158,7 +166,7 @@ updateTime:: 12/13/2026, 4:24:16 PM
 	- [[github.com/Tencent-Hunyuan/Hy-Memory]] - No Description Yet.
 - ## [[2026-10-16 Friday]]
 	- [[github.com/kiruna-labs/petal]] - Petal: low-latency, multi-window screensharing for macOS and Windows. Every shared window becomes a real native window on every participant's desktop.
-	- [[github.com/MrGeDiao/shuorenhua]] - 说人话｜中文优先的去 AI 味改写 skill：保事实、分场景、改完可直接发。Chinese-first rewrite skill for Codex / Claude Code / Cursor / ChatGPT — removes AI tone, preserves facts.
+	- [[github.com/MrGeDiao/shuorenhua]] - 说人话｜改掉稿子里的 AI 味，留下你的口气。几条笔记也能写成初稿。A writing skill for Chinese and English.
 	- [[github.com/open-pencil/open-pencil]] - AI-native design editor. Open-source Figma alternative.
 	- [[github.com/slskd/slskd]] - A modern client-server application for the Soulseek file sharing network.
 	- [[github.com/stevenjoezhang/hass-state-grid]] - Unofficial Home Assistant integration for State Grid electricity usage
@@ -2153,7 +2161,7 @@ updateTime:: 12/13/2026, 4:24:16 PM
 	- [[github.com/x1xhlol/system-prompts-and-models-of-ai-tools]] - FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models
 - ## [[2025-04-18 Friday]]
 	- [[github.com/coder/code-marketplace]] - Open source extension marketplace for VS Code.
-	- [[github.com/droidrun/mobilerun]] - Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate cloud phone fleets at scale. Automate app workflows, test apps, run benchmarks, and build LLM-powered mobile-use AI agents. 🤖
+	- [[github.com/droidrun/mobilerun]] - Open-source mobile automation framework for Android and iOS. Use Python, the CLI, or MCP to control local devices and emulators or automate workflows across cloud phone fleets. Run mobile tests and phone benchmarks, and let AI agents control phones. 🤖
 	- [[github.com/fuma-nama/fumadocs]] - The beautiful & flexible React.js docs framework.
 	- [[github.com/react-hook-form/react-hook-form]] - 📋 React Hooks for form state management and validation (Web + React Native)
 	- [[github.com/shuding/shud.in]] - My personal website
@@ -3447,7 +3455,6 @@ updateTime:: 12/13/2026, 4:24:16 PM
 	- [[github.com/WhiskeyJack96/logseqlsp]] - A Language Server implimentation for LogSeq
 - ## [[2024-04-06 Saturday]]
 	- [[github.com/dukedaily/solidity-expert]] - 4年打磨-2022年海外一线大厂-以太坊开发教程（a solidity tutorial makes you a dapp expert）WIP
-	- [[github.com/omerxx/tmux-sessionx]] - A Tmux session manager, with preview, fuzzy finding, and MORE
 - ## [[2024-04-05 Friday]]
 	- [[github.com/anacrolix/torrent]] - Full-featured BitTorrent client package and utilities
 	- [[github.com/bradtraversy/50projects50days]] - 50+ mini web projects using HTML, CSS & JS
