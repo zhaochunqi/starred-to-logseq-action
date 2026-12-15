@@ -2,12 +2,20 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/14/2026, 4:55:19 PM
+updateTime:: 12/15/2026, 10:57:41 PM
 
+- ## [[2026-12-15 Tuesday]]
+	- [[github.com/51bodila/all-uncensored-ai]] - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
+	- [[github.com/AdguardTeam/AdGuardHome]] - Network-wide ads & trackers blocking DNS server
+	- [[github.com/foru17/make-x-great-again]] - Make X Great Again — passive ambient browser extension that makes X usable: spam shield, KOL signal score, profile digest, social graph hints. Public-good, open source.
+	- [[github.com/garethgeorge/backrest]] - Backrest is a web UI and orchestrator for restic backup.
+	- [[github.com/heygen-com/hyperframes]] - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+	- [[github.com/kenn-io/agentsview]] - Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents.
+	- [[github.com/RitOnchain/awesome-claude-trading]] - Curated list of awesome Claude trading resources.
 - ## [[2026-12-14 Monday]]
 	- [[github.com/DozenTwelve/Papermorph]] - An AI skill that turns books into animated, narrated, interactive web experiences
 	- [[github.com/GladysAssistant/Gladys]] - A privacy-first, open-source home assistant
-	- [[github.com/LewisOrton/tailremote]] - 0.5 MB native remote desktop (mac+win+linux/omarchy), ultra-low-latency, butter smooth, built on Tailscale.
+	- [[github.com/LewisOrton/tailremote]] - The fastest remote desktop. 0.5 MB native host (macOS · Windows · Omarchy), ultra-low-latency, butter smooth, over Tailscale & LAN.
 	- [[github.com/nix-community/colmena]] - A simple, stateless NixOS deployment tool [maintainer=@stepbrobd, @NickCao, @zhaofengli]
 	- [[github.com/syhily/euphoria-switch]] - Euphoria HD Nintendo Switch port based on yuris-kernel; game data not included.
 - ## [[2026-12-13 Sunday]]
@@ -28,8 +36,6 @@ updateTime:: 12/14/2026, 4:55:19 PM
 	- [[github.com/openartifactsai/open-artifacts]] - Open, agent- and model-agnostic artifacts, all saved locally as plain files — edit, comment on, and export slides, UI designs, design systems, whiteboards, sheets, dashboards, docs, and motion.
 	- [[github.com/xberg-io/xberg]] - The fast, precise document-intelligence engine for every language: text, tables and metadata from 100+ formats, with OCR, transcription and code intelligence.
 	- [[github.com/XiaoYouChR/Ghost-Downloader-3]] - The only downloader you need. 下载器的集大成者。
-- ## [[2026-12-07 Monday]]
-	- [[github.com/paipiange/uncensored-nsfw-ai-zh]] - 无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）
 - ## [[2026-12-04 Friday]]
 	- [[github.com/agent-infra/sandbox]] - All-in-One Sandbox for AI Agents that combines Browser, Shell, File, MCP and VSCode Server in a single Docker container.
 	- [[github.com/aonez/Keka]] - The macOS & iOS file archiver
@@ -540,7 +546,7 @@ updateTime:: 12/14/2026, 4:55:19 PM
 	- [[github.com/Graphify-Labs/graphify]] - Turn any codebase, with its docs, SQL schemas, configs, and PDFs, into a queryable knowledge graph. A /graphify skill for Claude Code, Cursor, Codex, and Gemini CLI: local deterministic AST parsing, every edge explained, no vector store.
 - ## [[2026-06-27 Saturday]]
 	- [[github.com/dataaxiom/ghcr-cleanup-action]] - GitHub Container Registry Cleanup Action
-	- [[github.com/inkeep/open-knowledge]] - Beautiful, AI-native markdown IDE and LLM wiki
+	- [[github.com/inkeep/openknowledge]] - Beautiful, AI-native markdown IDE and LLM wiki
 	- [[github.com/jocmp/capyreader]] - A smallish Android RSS reader
 	- [[github.com/tashfeenahmed/freellmapi]] - 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.
 - ## [[2026-06-26 Friday]]
@@ -559,7 +565,7 @@ updateTime:: 12/14/2026, 4:55:19 PM
 	- [[github.com/z-mio/parse_hub_bot]] - Telegram 多平台聚合解析机器人
 - ## [[2026-06-20 Saturday]]
 	- [[github.com/headroomlabs-ai/headroom]] - Compress tool outputs, logs, files, and RAG chunks before they reach the LLM. 20% fewer tokens for coding agents, 60-95% fewer tokens for JSON, same answers. Library, proxy, MCP server.
-	- [[github.com/simonlin1212/a-stock-data]] - A股全栈数据工具包：行情K线·当日逐笔·研报·信号·资金面·新闻·财务·公告·打板·ETF期权·舆情·宏观利率·期货大宗(含大商所日K)·事件驱动·可转债 | 15层·87端点·34数据源·除iwencai外免Key | A-share data for AI agents: K-lines, ticks, reports, fund flow, news, financials, filings, options, macro, futures, events, convertibles | 15 layers·87 endpoints·34 sources
+	- [[github.com/simonlin1212/a-stock-data]] - A股全栈数据工具包：行情K线(含北交所)·全市场快照·逐笔·研报·信号·资金面·新闻·财务·公告·打板·期权·舆情·宏观(CPI/GDP/M2)·期货大宗·事件驱动·可转债·公募基金 | 16层·106端点·37数据源·除iwencai外免Key | A-share data for AI agents: K-lines, snapshot, reports, fund flow, filings, macro, futures, funds | 16 layers·106 endpoints·37 sources
 - ## [[2026-06-19 Friday]]
 	- [[github.com/SubBoost/subboost]] - Clash/Mihomo subscription conversion, enhancement, and management tool. Clash/Mihomo 订阅转换、增强和管理工具。通过 UI 可视化，一键实现链式代理、精确分流、防 DNS 泄露和多订阅聚合等高级功能。
 	- [[github.com/xcv58/ShortcutCycle]] - Cycle apps by group, instantly.
@@ -572,7 +578,7 @@ updateTime:: 12/14/2026, 4:55:19 PM
 	- [[github.com/marimo-team/marimo]] - A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.
 	- [[github.com/pola-rs/polars]] - Extremely fast Query Engine for DataFrames, written in Rust
 - ## [[2026-06-16 Tuesday]]
-	- [[github.com/AgriciDaniel/claude-seo]] - Universal SEO skill for Claude Code. 29 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 11 optional extensions for live SEO data.
+	- [[github.com/AgriciDaniel/claude-seo]] - Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.
 	- [[github.com/nicolargo/glances]] - Glances an Eye on your system. A top/htop alternative for GNU/Linux, BSD, macOS and Windows operating systems.
 	- [[github.com/obsidianmd/obsidian-clipper]] - Highlight and capture the web in your favorite browser. The official Web Clipper extension for Obsidian.
 - ## [[2026-06-14 Sunday]]
@@ -645,7 +651,7 @@ updateTime:: 12/14/2026, 4:55:19 PM
 - ## [[2026-05-27 Wednesday]]
 	- [[github.com/can1357/oh-my-pi]] - ⌥ Coding agent with the IDE wired in. Built by Stencil Labs.
 	- [[github.com/colbymchenry/codegraph]] - Pre-indexed code knowledge graph, auto syncs on code changes, for Claude Code, Codex, Gemini, Cursor, OpenCode, AntiGravity, Kiro, CoPilot, and Hermes Agent — fewer tokens, fewer tool calls, 100% local
-	- [[github.com/Egonex-AI/Understand-Anything]] - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
+	- [[github.com/KnowifyLab/Understand-Anything]] - Graphs that teach > graphs that impress. Turn any code into an interactive knowledge graph you can explore, search, and ask questions about. Works with Claude Code, Codex, Cursor, Copilot, Gemini CLI, and more.
 	- [[github.com/rohitg00/ai-engineering-from-scratch]] - Learn AI Engineering! Learn it. Build it. Ship it for others.
 - ## [[2026-05-26 Tuesday]]
 	- [[github.com/tantara/openbrief]] - No Description Yet.
@@ -1094,7 +1100,6 @@ updateTime:: 12/14/2026, 4:55:19 PM
 	- [[github.com/slidevjs/slidev]] - Presentation Slides for Developers
 	- [[github.com/tldev/dorso]] - A macOS app that blurs your screen when you slouch.
 	- [[github.com/VoltAgent/awesome-openclaw-skills]] - The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞
-	- [[github.com/zhaochunqi/keys]] - Store pub keys for personal use
 - ## [[2026-02-02 Monday]]
 	- [[github.com/amantus-ai/vibetunnel]] - Turn any browser into your terminal & command your agents on the go.
 	- [[github.com/antfu/skills]] - Anthony Fu's curated collection of agent skills.
@@ -1417,7 +1422,7 @@ updateTime:: 12/14/2026, 4:55:19 PM
 	- [[github.com/MoonTechLab/LunaTV]] - 本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源
 	- [[github.com/oxidecomputer/hubris]] - A lightweight, memory-protected, message-passing kernel for deeply embedded systems.
 - ## [[2025-12-12 Friday]]
-	- [[github.com/commit-check/commit-check]] - Commit policy as code for teams and AI agents: commit messages, branch names, authors, sign-offs, tags, files and AI attribution, checked from one config file.
+	- [[github.com/commit-check/commit-check]] - Catch bad commits, human or AI. Commit policy as code: messages, branch names, authors, sign-offs, tags, files and AI attribution, from one config file.
 	- [[github.com/conventional-branch/conventional-branch]] - A specification for Git branch names — <type>/<description>, human-readable and machine-parseable. Ships a machine-readable spec, JSON Schema, and conformance fixtures.
 	- [[github.com/lucide-icons/lucide]] - Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects.
 	- [[github.com/sharkdp/hyperfine]] - A command-line benchmarking tool
@@ -1789,7 +1794,6 @@ updateTime:: 12/14/2026, 4:55:19 PM
 	- [[github.com/chatboxai/chatbox]] - Powerful AI Client
 	- [[github.com/doufen-org/tofu]] - Chrome 扩展，用于备份豆瓣账号的数据，并支持导出 Excel 文档。
 	- [[github.com/SillyTavern/SillyTavern]] - LLM Frontend for Power Users.
-	- [[github.com/wannabespace/tamery]] - The database client for you and your agents. Postgres, MySQL, MariaDB, MSSQL, ClickHouse and SQLite.
 - ## [[2025-09-01 Monday]]
 	- [[github.com/google/timesketch]] - Collaborative forensic timeline analysis
 	- [[github.com/imhuso/cunzhi]] - 告别AI提前终止烦恼，助力AI更加持久
@@ -2157,7 +2161,7 @@ updateTime:: 12/14/2026, 4:55:19 PM
 	- [[github.com/eslint-stylistic/eslint-stylistic]] - Monorepo for ESLint Stylistic plugins and configs
 	- [[github.com/github/relative-time-element]] - Web component extensions to the standard <time> element.
 - ## [[2025-04-19 Saturday]]
-	- [[github.com/openai/codex]] - Lightweight coding agent that runs in your terminal
+	- [[github.com/openai/codex]] - Coding agent that runs in your terminal
 	- [[github.com/x1xhlol/system-prompts-and-models-of-ai-tools]] - FULL Augment Code, Claude Code, Cluely, CodeBuddy, Comet, Cursor, Devin AI, Junie, Kiro, Leap.new, Lovable, Manus, NotionAI, Orchids.app, Perplexity, Poke, Qoder, Replit, Same.dev, Trae, Traycer AI, VSCode Agent, Warp.dev, Windsurf, Xcode, Z.ai Code, Dia & v0. (And other Open Sourced) System Prompts, Internal Tools & AI Models
 - ## [[2025-04-18 Friday]]
 	- [[github.com/coder/code-marketplace]] - Open source extension marketplace for VS Code.
@@ -2384,7 +2388,7 @@ updateTime:: 12/14/2026, 4:55:19 PM
 - ## [[2025-02-08 Saturday]]
 	- [[github.com/docling-project/docling]] - Get your documents ready for gen AI
 	- [[github.com/OpenHealthForAll/open-health]] - OpenHealth, AI Health Assistant | Powered by Your Data
-	- [[github.com/unslothai/unsloth]] - Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+	- [[github.com/unslothai/unsloth]] - Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
 - ## [[2025-02-07 Friday]]
 	- [[github.com/newsnext/newsnow]] - Elegant reading of real-time and hottest news
 - ## [[2025-02-06 Thursday]]
@@ -2771,7 +2775,7 @@ updateTime:: 12/14/2026, 4:55:19 PM
 	- [[github.com/wagtail/wagtail]] - A Django content management system focused on flexibility and user experience
 - ## [[2024-10-05 Saturday]]
 	- [[github.com/alecthomas/chroma]] - A general purpose syntax highlighter in pure Go
-	- [[github.com/tabler/tabler-icons]] - A set of over 6500 free MIT-licensed high-quality SVG icons for you to use in your web projects.
+	- [[github.com/tabler/tabler-icons]] - A set of over 7000 free MIT-licensed high-quality SVG icons for you to use in your web projects.
 - ## [[2024-10-04 Friday]]
 	- [[github.com/assistant-ui/assistant-ui]] - Typescript/React Library for AI Chat 💬🚀
 	- [[github.com/automerge/automerge-swift]] - Swift language bindings presenting Automerge
@@ -3455,6 +3459,7 @@ updateTime:: 12/14/2026, 4:55:19 PM
 	- [[github.com/WhiskeyJack96/logseqlsp]] - A Language Server implimentation for LogSeq
 - ## [[2024-04-06 Saturday]]
 	- [[github.com/dukedaily/solidity-expert]] - 4年打磨-2022年海外一线大厂-以太坊开发教程（a solidity tutorial makes you a dapp expert）WIP
+	- [[github.com/omerxx/tmux-sessionx]] - A Tmux session manager, with preview, fuzzy finding, and MORE
 - ## [[2024-04-05 Friday]]
 	- [[github.com/anacrolix/torrent]] - Full-featured BitTorrent client package and utilities
 	- [[github.com/bradtraversy/50projects50days]] - 50+ mini web projects using HTML, CSS & JS
@@ -3757,7 +3762,7 @@ updateTime:: 12/14/2026, 4:55:19 PM
 - ## [[2024-01-08 Monday]]
 	- [[github.com/ajv-validator/ajv]] - The fastest JSON schema Validator. Supports JSON Schema draft-04/06/07/2019-09/2020-12 and JSON Type Definition (RFC8927)
 	- [[github.com/colinhacks/zod]] - TypeScript-first schema validation with static type inference
-	- [[github.com/InfinityLoop1308/PipePipe]] - An open-source Android app to let you browse YouTube and other services freely.
+	- [[github.com/InfinityLoop1308/PipePipe]] - An open-source Android streaming client for YouTube, BiliBili, NicoNico and more, with powerful customization, content filtering and plugin support.
 	- [[github.com/rasbt/LLMs-from-scratch]] - Implement a ChatGPT-like LLM in PyTorch from scratch, step by step
 - ## [[2024-01-07 Sunday]]
 	- [[github.com/bytedance/xgplayer]] - A HTML5 video player with a parser that saves traffic
@@ -3943,7 +3948,7 @@ updateTime:: 12/14/2026, 4:55:19 PM
 - ## [[2023-12-10 Sunday]]
 	- [[github.com/apache/beam]] - Apache Beam is a unified programming model for Batch and Streaming data processing.
 	- [[github.com/asdf-vm/asdf-nodejs]] - Node.js plugin for asdf version manager
-	- [[github.com/browserless/browserless]] - Deploy headless browsers in Docker. Run on our cloud or bring your own. Free for non-commercial uses.
+	- [[github.com/browserless/browserless]] - Self-hosted headless browsers in Docker for Puppeteer, Playwright and AI agents. Or use our cloud.
 	- [[github.com/chaseSpace/k8s-tutorial-cn]] - The most(might be) detailed Kubernetes tutorials in Chinese.  全网（可能）最详细的Kubernetes中文教程。
 	- [[github.com/Comfy-Org/ComfyUI]] - The most powerful and modular diffusion model GUI, api and backend with a graph/nodes interface. The fastest local inference engine in the world.
 	- [[github.com/hashicorp/terraform-provider-external]] - Utility provider that exists to provide an interface between Terraform and external programs. Useful for integrating Terraform with a system for which a first-class provider does not exist.
@@ -3984,7 +3989,7 @@ updateTime:: 12/14/2026, 4:55:19 PM
 	- [[github.com/openebs/lvm-localpv]] - Dynamically provision Stateful Persistent Node-Local Volumes & Filesystems for Kubernetes that is integrated with a backend LVM2 data storage stack.
 	- [[github.com/shadcn-ui/ui]] - Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
 	- [[github.com/strapi/strapi]] - 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.
-	- [[github.com/tisfeng/Easydict]] - 一个简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text.
+	- [[github.com/tisfeng/Easydict]] - 一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text.
 	- [[github.com/usebruno/bruno]] - Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
 - ## [[2023-12-03 Sunday]]
 	- [[github.com/clauderic/dnd-kit]] - The modern toolkit for building drag and drop interfaces
