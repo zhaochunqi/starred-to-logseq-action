@@ -2,7 +2,7 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/15/2026, 10:57:41 PM
+updateTime:: 12/16/2026, 5:07:45 PM
 
 - ## [[2026-12-15 Tuesday]]
 	- [[github.com/51bodila/all-uncensored-ai]] - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
@@ -10,6 +10,7 @@ updateTime:: 12/15/2026, 10:57:41 PM
 	- [[github.com/foru17/make-x-great-again]] - Make X Great Again — passive ambient browser extension that makes X usable: spam shield, KOL signal score, profile digest, social graph hints. Public-good, open source.
 	- [[github.com/garethgeorge/backrest]] - Backrest is a web UI and orchestrator for restic backup.
 	- [[github.com/heygen-com/hyperframes]] - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+	- [[github.com/janestreet/agent_skills]] - Agent skills
 	- [[github.com/kenn-io/agentsview]] - Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents.
 	- [[github.com/RitOnchain/awesome-claude-trading]] - Curated list of awesome Claude trading resources.
 - ## [[2026-12-14 Monday]]
@@ -488,7 +489,6 @@ updateTime:: 12/15/2026, 10:57:41 PM
 	- [[github.com/taamarin/box_for_magisk]] - Transparent Proxy for Android(root)
 	- [[github.com/xishang0128/sparkle]] - :electron: Another Mihomo GUI. (🛠building...)
 - ## [[2026-07-15 Wednesday]]
-	- [[github.com/AkimioJR/AutoFilm]] - 一个为Emby、Jellyfin提供生成strm、动漫追番、绘制媒体库海报的小工具
 	- [[github.com/atuinsh/atuin-ai]] - A microharness for your shell
 	- [[github.com/bramble-sh/bramble]] - Local-first password manager with direct device-to-device sync
 	- [[github.com/leandrocp/lumis]] - One highlighter, 8 runtimes. Powered by Tree-sitter and Neovim themes.
@@ -498,7 +498,7 @@ updateTime:: 12/15/2026, 10:57:41 PM
 	- [[github.com/SDWebImage/SDWebImage]] - Asynchronous image downloader with cache support as a UIImageView category
 - ## [[2026-07-14 Tuesday]]
 	- [[github.com/JustVugg/colibri]] - A hierarchical inference engine for frontier MoE models: hot experts on the GPU (CUDA, Vulkan), warm ones in RAM, cold ones streamed from NVMe. Written in C, runs on the hardware you already own.
-	- [[github.com/komako-workshop/digital-oracle]] - Don't read news. Read market prices. Open-source prediction market & macro forecasting AI agent skill for Claude Code, Cursor & OpenClaw — 24 live zero-API-key financial data sources (Polymarket, Kalshi, FRED, CFTC, CBOE, NY Fed, Hyperliquid, H100 GPU spot & more).
+	- [[github.com/komako-workshop/digital-oracle]] - Don't read news. Read market prices. Open-source macro & real-world price atlas + zero-dep MCP server for AI agents — 34 keyless live feeds (Polymarket, Kalshi, FRED, CFTC, GPU & LLM prices, Shanghai gold premium, shipping & more).
 - ## [[2026-07-11 Saturday]]
 	- [[github.com/nextlevelbuilder/ui-ux-pro-max-skill]] - An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.
 	- [[github.com/pbakaus/impeccable]] - The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.
@@ -820,7 +820,7 @@ updateTime:: 12/15/2026, 10:57:41 PM
 	- [[github.com/multica-ai/multica]] - The team workspace for coding agents. Connect Antigravity, Claude Code, Codex, and more to one shared board. Self-hostable.
 	- [[github.com/thaw-app/Thaw]] - The open source menu bar manager. Home of Thaw and Punkto
 - ## [[2026-04-08 Wednesday]]
-	- [[github.com/career-ops-hq/career-ops]] - Open-source AI job search agent and job finder: scan job boards, score each job 1-5 against your CV before you apply, tailor an ATS-friendly resume and cover letter, get interview prep and an application tracker. It helps you fill in each application; you press Submit. Runs locally in Codex, OpenCode and other AI CLIs, or as a Claude Code plugin.
+	- [[github.com/career-ops-hq/career-ops]] - Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.
 	- [[github.com/helixnow/deep-student]] - An open-source, local-first AI learning workbench
 	- [[github.com/HKUDS/DeepTutor]] - DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info
 	- [[github.com/HKUDS/nanobot]] - Your lightweight open-source personal agent.
@@ -2194,7 +2194,7 @@ updateTime:: 12/15/2026, 10:57:41 PM
 	- [[github.com/mark-when/obsidian-plugin]] - Markwhen obsidian plugin
 	- [[github.com/mark-when/timeline]] - Markwhen timeline view
 - ## [[2025-04-08 Tuesday]]
-	- [[github.com/Marker-Inc-Korea/AutoRAG]] - Your Personal Librarian Agent. Ask anything on your computer, organize files, remember important info and files.
+	- [[github.com/Marker-Inc-Korea/AutoRAG]] - Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & MCP server for local semantic file search across PDFs, Office docs, email, chats, and coding sessions. Powers Dazzi (Mac & Windows)
 	- [[github.com/opengovern/opensecurity]] - opensecurity: open-source security and compliance. See and secure your cloud, containers, code, networks, deployments, devices. Define your rules, get precise checks, fix gaps fast. Streamlined audits. No fluff.
 - ## [[2025-04-07 Monday]]
 	- [[github.com/openstack/swift]] - OpenStack Storage (Swift). Mirror of code maintained at opendev.org.
@@ -3270,7 +3270,7 @@ updateTime:: 12/15/2026, 10:57:41 PM
 	- [[github.com/harshavardhana/s3www]] - Serve static files from any S3 compatible object storage services (Let's Encrypt ready)
 	- [[github.com/piqoni/hn-text]] - A text-first HN client.
 - ## [[2024-06-04 Tuesday]]
-	- [[github.com/0x2E/fusion]] - A lightweight, self-hosted friendly RSS reader
+	- [[github.com/0x2E/fusion]] - Clean, distraction-free RSS reader you can self-host in seconds
 	- [[github.com/caddyserver/certmagic]] - Automatic HTTPS for any Go program: fully-managed TLS certificate issuance and renewal
 	- [[github.com/ceph/ceph]] - Ceph is a distributed object, block, and file storage platform
 	- [[github.com/charmbracelet/gum]] - A tool for glamorous shell scripts 🎀
@@ -3724,7 +3724,7 @@ updateTime:: 12/15/2026, 10:57:41 PM
 - ## [[2024-01-20 Saturday]]
 	- [[github.com/abahmed/kwatch]] - kwatch runs inside your Kubernetes cluster, traces every failure to its root cause, and sends one message: what broke, why, who changed it and what to do next.
 	- [[github.com/abhisheknaiidu/awesome-github-profile-readme]] - 😎 A curated list of awesome GitHub Profile which updates in real time
-	- [[github.com/AChep/keyguard-app]] - A password manager that supports Bitwarden platform and KeePass (KDBX) files. It autofills your logins, supports passkeys, works offline, and runs a Watchtower that finds leaked and reused passwords and other issues.
+	- [[github.com/AChep/keyguard-app]] - Autofill passwords, sign in with passkeys, authenticate over SSH, and sign Git commits. Works with Bitwarden and KeePass.
 	- [[github.com/awesome-foss/awesome-sysadmin]] - A curated list of amazingly awesome open-source sysadmin resources.
 	- [[github.com/cloudflare/cloudflared]] - Cloudflare Tunnel client
 	- [[github.com/docker/awesome-compose]] - Awesome Docker Compose samples
