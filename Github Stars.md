@@ -2,8 +2,10 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/16/2026, 5:07:45 PM
+updateTime:: 12/17/2026, 9:18:44 AM
 
+- ## [[2026-12-16 Wednesday]]
+	- [[github.com/AlephTX/aleph-tx]] - Perpetual futures trading software by AlphaWink: multi-venue order book capture, arrival-ordered replay and supervised execution in Rust and Go.
 - ## [[2026-12-15 Tuesday]]
 	- [[github.com/51bodila/all-uncensored-ai]] - Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs and tunes it in Ollama. Free, offline, private.
 	- [[github.com/AdguardTeam/AdGuardHome]] - Network-wide ads & trackers blocking DNS server
@@ -306,7 +308,7 @@ updateTime:: 12/16/2026, 5:07:45 PM
 	- [[github.com/kserve/kserve]] - Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes
 - ## [[2026-08-26 Wednesday]]
 	- [[github.com/foqos-community/foqos]] - Foqos allows you to lock apps behind the tap of a NFC tag or scan of a QR code. Free and open source alternative to Brick, Opal, ScreenZen, Unpluq, Scrolly, Blok and more!
-	- [[github.com/getkern/kern]] - a fast, rootless container runtime and sandbox, no daemon
+	- [[github.com/getkern/kern]] - Rootless, daemonless runtime for containers, AI agent sandboxes, and isolated browsers.
 	- [[github.com/typecho/typecho]] - A PHP Blogging Platform. Simple and Powerful.
 - ## [[2026-08-25 Tuesday]]
 	- [[github.com/fayazara/Screendrop]] - A beautiful screenshot + screen recording + Loom alternative - all native, self hostable and free.
@@ -422,7 +424,7 @@ updateTime:: 12/16/2026, 5:07:45 PM
 - ## [[2026-07-28 Tuesday]]
 	- [[github.com/kaitranntt/ccs]] - Switch between Claude accounts, Gemini, Copilot, OpenRouter (300+ models) via CLIProxyAPI OAuth proxy. Visual dashboard, remote proxy support, WebSearch fallback. Zero-config to production-ready.
 - ## [[2026-07-27 Monday]]
-	- [[github.com/superfly/litefs]] - FUSE-based file system for replicating SQLite databases across a cluster of machines
+	- [[github.com/superfly/litefs]] - FUSE-based file system for replicating SQLite databases across a cluster of machines #Archived
 - ## [[2026-07-26 Sunday]]
 	- [[github.com/coreyhaines31/marketingskills]] - Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 	- [[github.com/ferdinandobons/startup-skill]] - AI agent skills for startup validation, competitive intelligence, and planning
@@ -1736,7 +1738,7 @@ updateTime:: 12/16/2026, 5:07:45 PM
 	- [[github.com/haileyydev/maildrop]] - ✉️ A simple self hostable email service
 	- [[github.com/nickclyde/duckduckgo-mcp-server]] - A Model Context Protocol (MCP) server that provides web search capabilities through DuckDuckGo, with additional features for content fetching and parsing.
 - ## [[2025-09-16 Tuesday]]
-	- [[github.com/agno-agi/agno]] - The self-managing agent platform
+	- [[github.com/agno-agi/agno]] - The proactive agent platform
 	- [[github.com/ashishpatel26/500-AI-Agents-Projects]] - The 500 AI Agents Projects is a curated collection of AI agent use cases across various industries. It showcases practical applications and provides links to open-source projects for implementation, illustrating how AI agents are transforming sectors such as healthcare, finance, education, retail, and more.
 	- [[github.com/vicinaehq/vicinae]] - A focused launcher for your desktop - native, fast, extensible
 - ## [[2025-09-15 Monday]]
@@ -2388,7 +2390,7 @@ updateTime:: 12/16/2026, 5:07:45 PM
 - ## [[2025-02-08 Saturday]]
 	- [[github.com/docling-project/docling]] - Get your documents ready for gen AI
 	- [[github.com/OpenHealthForAll/open-health]] - OpenHealth, AI Health Assistant | Powered by Your Data
-	- [[github.com/unslothai/unsloth]] - Local UI to run and train LLMs and diffusion models fast. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.
+	- [[github.com/unslothai/unsloth]] - Run and train LLMs and diffusion models locally. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, Gemma 4, FLUX and more.
 - ## [[2025-02-07 Friday]]
 	- [[github.com/newsnext/newsnow]] - Elegant reading of real-time and hottest news
 - ## [[2025-02-06 Thursday]]
@@ -4456,7 +4458,7 @@ updateTime:: 12/16/2026, 5:07:45 PM
 	- [[github.com/supabase/auth]] - A JWT based API for managing users and issuing JWT tokens
 - ## [[2023-09-10 Sunday]]
 	- [[github.com/aigc-apps/sd-webui-EasyPhoto]] - 📷 EasyPhoto | Your Smart AI Photo Generator.
-	- [[github.com/dapr/dapr]] - Dapr is a portable runtime for building distributed applications across cloud and edge, combining event-driven architecture with workflow orchestration.
+	- [[github.com/dapr/dapr]] - Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.
 	- [[github.com/mylxsw/aidea-server]] - AIdea 是一款支持 GPT  以及国产大语言模型通义千问、文心一言等，支持 Stable Diffusion 文生图、图生图、 SDXL1.0、超分辨率、图片上色的全能型 APP。
 	- [[github.com/owncast/owncast]] - Take control over your live stream video by running it yourself.  Streaming + chat out of the box.
 	- [[github.com/premieroctet/photoshot]] - An open-source AI avatar generator web app - https://photoshot.app
@@ -4699,7 +4701,7 @@ updateTime:: 12/16/2026, 5:07:45 PM
 	- [[github.com/zhaohongxuan/obsidian-weread-plugin]] - Obsidian Weread Plugin is a plugin to sync Weread(微信读书) hightlights and annotations into your Obsidian Vault.
 - ## [[2023-08-04 Friday]]
 	- [[github.com/lm-sys/FastChat]] - An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena.
-	- [[github.com/lollipopkit/flutter_server_box]] - ServerBox — Cross-platform server management app & self-hosted Monitor (browser desktop, metrics, SSH/Mosh, Docker, PVE/BMC & AI Agent) in Flutter & Rust.
+	- [[github.com/lollipopkit/ServerBox]] - ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.
 	- [[github.com/upptime/upptime]] - ⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary
 - ## [[2023-08-03 Thursday]]
 	- [[github.com/bobrofon/easysshfs]] - SSHFS for Android
@@ -4866,7 +4868,7 @@ updateTime:: 12/16/2026, 5:07:45 PM
 	- [[github.com/stuartleeks/wsl-notify-send]] - WSL replacement for notify-send
 	- [[github.com/zudochkin/awesome-newsletters]] - A list of amazing Newsletters
 - ## [[2023-01-08 Sunday]]
-	- [[github.com/dandavison/delta]] - A syntax-highlighting interface for git, diff, blame, and grep/ripgrep
+	- [[github.com/dandavison/delta]] - An interface for git, diff, blame, grep/ripgrep, and local code review
 - ## [[2023-01-06 Friday]]
 	- [[github.com/rockerBOO/awesome-neovim]] - Collections of awesome neovim plugins.
 	- [[github.com/wezterm/wezterm]] - A GPU-accelerated cross-platform terminal emulator and multiplexer written by @wez and implemented in Rust
