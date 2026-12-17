@@ -2,8 +2,18 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/17/2026, 9:18:44 AM
+updateTime:: 12/18/2026, 7:22:06 AM
 
+- ## [[2026-12-18 Friday]]
+	- [[github.com/gokcehan/lf]] - Terminal file manager
+- ## [[2026-12-17 Thursday]]
+	- [[github.com/ccch1mneyyy/dsh-Go]] - dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
+	- [[github.com/DayuanJiang/next-ai-draw-io]] - Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
+	- [[github.com/Fei-Craft/DS-Bot]] - A team of long-lived bots for DeepSeek Harness, with main bots, bot-to-bot messages and group chats.
+	- [[github.com/KDE/plasma-workspace-wallpapers]] - Wallpapers for Plasma Workspaces
+	- [[github.com/liguobao/ds-harness-remote]] - 基于 DeepSeek Harness 插件机制构建的远程访问方案，通过低延迟、端到端加密的 P2P 网络，支持使用 PC、移动端 和 Web 随时访问本地设备上的DSH 、CodeX、Cursor、Claude Code等工作区。 (Built on DeepSeek Harness plugins, this low-latency, end-to-end encrypted P2P solution lets PC, mobile, and web clients access local DSH, Codex, Cursor, and Claude Code workspaces.)
+	- [[github.com/saadkamal/opensky]] - The best open-source alternative to OpenAI Skydive for macOS, Windows and Linux. Control your desktop by voice or text with ChatGPT or Gemini Live, or run offline with Ollama and Whisper.
+	- [[github.com/Tencent/WeKnora]] - Open-source LLM knowledge platform: turn raw documents into a queryable RAG, an autonomous reasoning agent, and a self-maintaining Wiki.
 - ## [[2026-12-16 Wednesday]]
 	- [[github.com/AlephTX/aleph-tx]] - Perpetual futures trading software by AlphaWink: multi-venue order book capture, arrival-ordered replay and supervised execution in Rust and Go.
 - ## [[2026-12-15 Tuesday]]
@@ -423,8 +433,6 @@ updateTime:: 12/17/2026, 9:18:44 AM
 	- [[github.com/sparkle-project/Sparkle]] - A software update framework for macOS
 - ## [[2026-07-28 Tuesday]]
 	- [[github.com/kaitranntt/ccs]] - Switch between Claude accounts, Gemini, Copilot, OpenRouter (300+ models) via CLIProxyAPI OAuth proxy. Visual dashboard, remote proxy support, WebSearch fallback. Zero-config to production-ready.
-- ## [[2026-07-27 Monday]]
-	- [[github.com/superfly/litefs]] - FUSE-based file system for replicating SQLite databases across a cluster of machines #Archived
 - ## [[2026-07-26 Sunday]]
 	- [[github.com/coreyhaines31/marketingskills]] - Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.
 	- [[github.com/ferdinandobons/startup-skill]] - AI agent skills for startup validation, competitive intelligence, and planning
@@ -738,7 +746,6 @@ updateTime:: 12/17/2026, 9:18:44 AM
 	- [[github.com/migueldeicaza/SwiftTerm]] - Xterm/VT100 Terminal emulator library in Swift with AppKit, UIKit, WebAssembly, Web, headless frontends.
 	- [[github.com/nexu-io/open-design]] - The 1st Collaborative AI Design Agent Workspace. Local-first and open source. Create motion, prototypes, websites, apps, dashboards, presentations, images, and videos with your team and AI agents. Share work, exchange feedback, and iterate together in one workspace.
 - ## [[2026-04-29 Wednesday]]
-	- [[github.com/blueberrycongee/termcanvas]] - An infinite canvas desktop app for visually managing terminals #Archived
 	- [[github.com/walkinglabs/learn-harness-engineering]] - Harness engineering beginner tutorial, from 0 to 1
 	- [[github.com/warpdotdev/warp]] - Warp is an agentic development environment, born out of the terminal.
 - ## [[2026-04-28 Tuesday]]
@@ -749,7 +756,6 @@ updateTime:: 12/17/2026, 9:18:44 AM
 	- [[github.com/github/squad]] - Squad: AI agent teams for any project
 	- [[github.com/Paidax01/math-curve-loaders]] - A lightweight gallery of mathematical curve based loading animations with modal previews, formulas, and copyable code snippets.
 	- [[github.com/PolyArch/humanize]] - From Automated Idea Factory to Realization
-	- [[github.com/RightNow-AI/openfang]] - Open-source Agent Operating System #Archived
 	- [[github.com/shobhit99/SuperIsland]] - Dynamic Island for MacOS — with Extensions
 	- [[github.com/toon-format/toon-rust]] - 🦀 Community-driven Rust implementation of TOON
 	- [[github.com/tw93/Kami]] - 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
@@ -996,7 +1002,7 @@ updateTime:: 12/17/2026, 9:18:44 AM
 	- [[github.com/getwud/wud]] - Keep your containers up-to-date!
 	- [[github.com/LunarBar-app/LunarBar]] - A compact lunar calendar for your macOS menu bar.
 	- [[github.com/manaflow-ai/cmux]] - Open source Ghostty-based macOS terminal with vertical tabs and notifications for AI coding agents. Built for multitasking, organization, and programmability.
-	- [[github.com/metaspartan/mactop]] - mactop - Apple Silicon Monitor Top
+	- [[github.com/metaspartan/mactop]] - mactop - Apple Silicon Monitor Top (M1-M6 supported)
 	- [[github.com/pocket-id/pocket-id]] - The most user-friendly OpenID Connect Certified™ and OAuth 2.0 provider that lets users sign in to your applications with passkeys.
 	- [[github.com/renovatebot/github-action]] - GitHub Action to run Renovate self-hosted
 	- [[github.com/zerobrewhq/zerobrew]] - An up to 10x faster Homebrew client
@@ -1839,7 +1845,6 @@ updateTime:: 12/17/2026, 9:18:44 AM
 	- [[github.com/biomejs/biome]] - A toolchain for web projects, aimed to provide functionalities to maintain them. Biome offers formatter and linter, usable via CLI and LSP.
 	- [[github.com/logseq/marketplace]] - A centralized packages manager for Logseq marketplace plugins.
 - ## [[2025-08-19 Tuesday]]
-	- [[github.com/pengx17/vite-plugin-logseq]] - Vite plugin for developing Logseq Plugins #Archived
 	- [[github.com/Pumpkin-MC/Pumpkin]] - Empowering everyone to host fast and efficient Minecraft servers
 - ## [[2025-08-18 Monday]]
 	- [[github.com/ChineseSubFinder/ChineseSubFinder]] - 自动化中文字幕下载。字幕网站支持 shooter、xunlei、arrst、a4k、SubtitleBest 。支持 Emby、Jellyfin、Plex、Sonarr、Radarr、TMM
@@ -1848,7 +1853,7 @@ updateTime:: 12/17/2026, 9:18:44 AM
 - ## [[2025-08-17 Sunday]]
 	- [[github.com/beancount/beangulp]] - Importers framework for Beancount
 	- [[github.com/beancount/beanquery]] - A customizable lightweight SQL query tool that works on tabular data, including Beancount.
-	- [[github.com/cachix/cachix]] - Command line client for Nix binary cache hosting:
+	- [[github.com/cachix/cachix]] - Command line client for Cachix
 	- [[github.com/coleam00/Archon]] - The first open-source harness builder for AI coding. Make AI coding deterministic and repeatable.
 	- [[github.com/emcie-co/parlant]] - Parlant lets you build and operate reliable CX and support agents from your own AI coding agents.
 	- [[github.com/fastrepl/anarlog]] - Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.
@@ -2546,7 +2551,6 @@ updateTime:: 12/17/2026, 9:18:44 AM
 	- [[github.com/VSCodeVim/Vim]] - :star: Vim for Visual Studio Code
 - ## [[2024-12-28 Saturday]]
 	- [[github.com/addyosmani/squish]] - Squish - Batch Browser-based Image Compression
-	- [[github.com/git-up/GitUp]] - The Git interface you've been missing all your life has finally arrived.
 	- [[github.com/JellyBookOrg/JellyBook]] - A nice way to read books and comics from Jellyfin
 	- [[github.com/lichess-org/mobile]] - Lichess mobile app
 	- [[github.com/Livinglist/Hacki]] - A highly customizable, open-source Hacker News client.
@@ -3709,7 +3713,6 @@ updateTime:: 12/17/2026, 9:18:44 AM
 	- [[github.com/Wanxp/obsidian-douban]] - an obsidian plugin that can pull data from douban to your markdown file
 - ## [[2024-01-29 Monday]]
 	- [[github.com/databus23/helm-diff]] - A helm plugin that shows a diff explaining what a helm upgrade would change
-	- [[github.com/huggingface/distil-whisper]] - Distilled variant of Whisper for speech recognition. 6x faster, 50% smaller, within 1% word error rate.
 	- [[github.com/kubernetes-sigs/metrics-server]] - Scalable and efficient source of container resource metrics for Kubernetes built-in autoscaling pipelines.
 	- [[github.com/lensapp/lens]] - Lens - The way the world runs Kubernetes
 	- [[github.com/NginxProxyManager/nginx-proxy-manager]] - Docker container for managing Nginx proxy hosts with a simple, powerful interface
@@ -4292,7 +4295,6 @@ updateTime:: 12/17/2026, 9:18:44 AM
 	- [[github.com/emilk/egui]] - egui: an easy-to-use immediate mode GUI in Rust that runs on both web and native
 	- [[github.com/jellyfin/jellyfin-androidtv]] - Android TV Client for Jellyfin
 - ## [[2023-10-10 Tuesday]]
-	- [[github.com/CyferShepard/Jellystat]] - Jellystat is a free and open source Statistics App for Jellyfin #Archived
 	- [[github.com/HyNetworks/hysteria]] - Hysteria is powerful, lightning-fast, and censorship-resistant open-source proxy software
 - ## [[2023-10-09 Monday]]
 	- [[github.com/azukaar/Cosmos-Server]] - ☁️ The Most Secure and Easy Selfhosted Home Server. Take control of your data and privacy without sacrificing security and stability  (Authentication, anti-DDOS, anti-bot)
@@ -4787,7 +4789,7 @@ updateTime:: 12/17/2026, 9:18:44 AM
 - ## [[2023-05-02 Tuesday]]
 	- [[github.com/fastify/fastify]] - Fast and low overhead web framework, for Node.js
 - ## [[2023-04-28 Friday]]
-	- [[github.com/rockbenben/ChatGPT-Shortcut]] - Stop writing prompts from scratch — a searchable prompt library for ChatGPT, Claude, Gemini and Cursor · Русский 한국어 العربية हिन्दी ไทย ｜ 别再从头写提示词：现成的拿来就用，好用的收进自己的库
+	- [[github.com/rockbenben/ChatGPT-Shortcut]] - Stop writing prompts from scratch — find, customize and reuse prompts for ChatGPT, Claude, Gemini and Cursor. ｜ 别再从头写提示词，现成的拿来就用，好用的收进自己的提示词库。
 	- [[github.com/xtekky/gpt4free]] - The official gpt4free repository | various collection of powerful language models | opus 4.6 gpt 5.3 kimi 2.5 deepseek v3.2 gemini 3
 - ## [[2023-04-17 Monday]]
 	- [[github.com/j0ru/kickoff]] - Minimalistic program launcher
@@ -5245,7 +5247,6 @@ updateTime:: 12/17/2026, 9:18:44 AM
 - ## [[2021-08-25 Wednesday]]
 	- [[github.com/UltimaHoarder/UltimaScraper]] - Datascraper that is currently adult focused (OnlyFans, etc)- Updated regularly
 - ## [[2021-08-24 Tuesday]]
-	- [[github.com/eastlakeside/awesome-productivity-cn]] - 绝妙的个人生产力（Awesome Productivity - Chinese version）
 	- [[github.com/graviraja/MLOps-Basics]] - No Description Yet.
 - ## [[2021-07-27 Tuesday]]
 	- [[github.com/tonsky/datascript]] - Immutable database and Datalog query engine for Clojure, ClojureScript and JS
@@ -5700,7 +5701,7 @@ updateTime:: 12/17/2026, 9:18:44 AM
 - ## [[2018-09-18 Tuesday]]
 	- [[github.com/semlinker/awesome-typescript]] - A collection of awesome TypeScript resources for client-side and server-side development
 - ## [[2018-09-13 Thursday]]
-	- [[github.com/byoungd/up]] - 中英双语终身学习指南：英语学习、AI 协作、真实项目与成长证据。
+	- [[github.com/byoungd/up]] - 人生指南 人生进阶指南 韩先凯的人生进阶指南 中英双语终身学习指南：AI、真实项目与成长证据。
 	- [[github.com/sharkdp/bat]] - A cat(1) clone with wings.
 - ## [[2018-09-12 Wednesday]]
 	- [[github.com/firebase/firebase-android-sdk]] - Firebase Android SDK
@@ -5821,7 +5822,6 @@ updateTime:: 12/17/2026, 9:18:44 AM
 - ## [[2017-10-27 Friday]]
 	- [[github.com/aws/aws-sam-cli]] - CLI tool to build, test, debug, and deploy Serverless applications using AWS SAM
 - ## [[2017-10-24 Tuesday]]
-	- [[github.com/electron/apps]] - A collection of apps built on Electron #Archived
 	- [[github.com/volodymyrprokopyuk/kotlin-sdp]] - Software Design Patterns in Kotlin
 - ## [[2017-10-20 Friday]]
 	- [[github.com/veggiemonk/awesome-docker]] - :whale: A curated list of Docker resources and projects
@@ -6166,7 +6166,7 @@ updateTime:: 12/17/2026, 9:18:44 AM
 	- [[github.com/bitshadow/iconate]] - Transform your icons with trendy animations.
 	- [[github.com/getify/You-Dont-Know-JS]] - A book series (2 published editions) on the JS language.
 - ## [[2015-05-29 Friday]]
-	- [[github.com/IonicaBizau/github-contributions]] - :octocat: A tool that generates a repository which being pushed into your GitHub account creates a nice contributions calendar.
+	- [[github.com/IonicaBizau/github-contributions]] - 🐙 Generate a repo to get a nice contributions calendar.
 - ## [[2015-05-28 Thursday]]
 	- [[github.com/jnv/lists]] - The definitive list of lists (of lists) curated on GitHub and elsewhere
 - ## [[2015-05-26 Tuesday]]
