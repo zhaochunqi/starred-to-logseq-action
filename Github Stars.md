@@ -2,10 +2,16 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/18/2026, 7:22:06 AM
+updateTime:: 12/19/2026, 7:20:11 AM
 
 - ## [[2026-12-18 Friday]]
+	- [[github.com/alkalim/Knopo]] - A native macOS outliner for structured thinking, local-first notes, and Markdown-based knowledge management.
 	- [[github.com/gokcehan/lf]] - Terminal file manager
+	- [[github.com/jfolcini/agaric]] - Agaric — local-first, block-based note-taking app inspired by Org-mode and Logseq. Tauri 2 + React 19 + Rust.
+	- [[github.com/n0-computer/iroh]] - IP addresses break, dial keys instead. A library that adds QUIC + NAT Traversal to your apps.
+	- [[github.com/s1dashu/quiet-md]] - Quiet — beautiful, lightweight, high-performance local notes, built in Rust. Made for people and agents to work together. Native Rust + GPUI for macOS, Windows and Linux; your notes are plain files you own, with optional self-hostable sync.
+	- [[github.com/sheprd-labs/sheprd]] - Native client for Herdr on macOS, Linux, and Windows, built with Rust and GPUI. View terminal sessions, workspaces, Git worktrees, and agent activity through your local Herdr daemon.
+	- [[github.com/vicanso/zedis]] - Zedis: A blazing-fast, native Redis GUI built with Rust and GPUI.
 - ## [[2026-12-17 Thursday]]
 	- [[github.com/ccch1mneyyy/dsh-Go]] - dsh-go — DeepSeek Harness 装进口袋：手机本机运行，也能遥控你的电脑。
 	- [[github.com/DayuanJiang/next-ai-draw-io]] - Draw and edit draw.io diagrams by chatting with an AI. Web app, desktop app, and an MCP server for Claude Code, Cursor, Codex and VS Code.
@@ -252,7 +258,7 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/syabro/neat-annotations]] - Hand-drawn CSS annotations for inline content
 	- [[github.com/tamaratran/fast-jev-compaction]] - Claude Code plugin that replaces the compaction summary with Jev decisions: every tool call and result is scored in one fast request, stale ones are dropped or truncated, everything kept stays verbatim.
 - ## [[2026-09-18 Friday]]
-	- [[github.com/Agents365-ai/drawio-skill]] - Agent skill that turns natural language, code, Terraform/K8s, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL sources into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift diff, CI architecture tests, whiteboard derasterize, interactive HTML/PPTX/Mermaid exports.
+	- [[github.com/Agents365-ai/drawio-skill]] - Agent skill that turns natural language, code, Terraform/K8s, Docker Compose, CI pipelines, SQL, OpenAPI, AsyncAPI, Protobuf and GraphQL into editable, tested draw.io architecture diagrams: incremental sync, multi-view projection, drift and PR diffs, CI architecture tests, git-history timelapse, whiteboard derasterize, HTML/PPTX/Mermaid exports.
 	- [[github.com/cloudflare/vinext]] - Vite plugin that reimplements the Next.js API surface — deploy anywhere
 	- [[github.com/deusyu/harness-engineering]] - Harness Engineering（驭缰工程）中文学习档案：概念笔记、一手翻译与实践记录 · Chinese study archive
 	- [[github.com/Ender-Wang/Swifka]] - A native macOS Kafka monitor. Read-only by design.
@@ -308,7 +314,7 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/davatron5000/microlighter]] - A zero-dep syntax highlighter that uses the CSS Highlights API
 	- [[github.com/oomol-lab/open-connector]] - Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.
 - ## [[2026-08-29 Saturday]]
-	- [[github.com/iwe-org/iwe]] - Markdown knowledge graph — LSP for your editor, CLI + MCP memory for your AI agents
+	- [[github.com/iwe-org/iwe]] - Markdown knowledge graph — persistent memory for your AI agents
 	- [[github.com/zosmaai/pi-llm-wiki]] - Self-maintaining, Obsidian-compatible knowledge base for pi — turn raw sources into an interlinked wiki that compounds. Native Open Knowledge Format (OKF) v0.2.
 - ## [[2026-08-28 Friday]]
 	- [[github.com/HEJustinSun/my-girlfriend-jingtian-latex]] - No Description Yet.
@@ -864,7 +870,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/gaauwe/fast-forward]] - A window switcher for macOS built in Rust using the gpui framework
 	- [[github.com/hyperium/hyper]] - An HTTP library for Rust
 	- [[github.com/lemon24/reader]] - A Python feed reader library.
-	- [[github.com/penso/arbor]] - Closed: Arbor has been replaced by Sheprd. #Archived
 	- [[github.com/whoami-wiki/whoami]] - your personal encyclopedia, written by agents
 	- [[github.com/zed-industries/awesome-gpui]] - Awesome projects, built with or for GPUI!
 - ## [[2026-04-02 Thursday]]
@@ -1027,7 +1032,7 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/Ilshidur/action-discord]] - 🚀 GitHub Action that sends a Discord message.
 	- [[github.com/netbirdio/netbird]] - NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
 	- [[github.com/restic/restic]] - Fast, secure, efficient backup program
-	- [[github.com/tabler/tabler]] - Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 6,500+ icons, dark mode, RTL.
+	- [[github.com/tabler/tabler]] - Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 7000+ icons, dark mode, RTL.
 	- [[github.com/tt-rss/tt-rss]] - A free, flexible, open-source, web-based news feed (RSS/Atom/other) reader and aggregator.
 - ## [[2026-02-21 Saturday]]
 	- [[github.com/Done-0/value-realization]] - Analyze whether end users will discover clear value in product ideas.
@@ -1915,7 +1920,7 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/rootfont/rootfont]] - The native font manager for designers and programmers on macOS.
 - ## [[2025-07-24 Thursday]]
 	- [[github.com/cloudposse/terraform-aws-ssm-parameter-store]] - Terraform module to populate AWS Systems Manager (SSM) Parameter Store with values from Terraform. Works great with Chamber.
-	- [[github.com/QwenLM/qwen-code]] - An open-source AI coding agent that lives in your terminal.
+	- [[github.com/QwenLM/qwen-code]] - Open-source AI coding agent for terminal, IDE, desktop, browser & chat — MCP, subagents, skills, multi-model (OpenAI/Anthropic/Gemini/Qwen) & SDK.
 - ## [[2025-07-22 Tuesday]]
 	- [[github.com/memodb-io/memobase]] - User Profile-Based Long-Term Memory for AI Chatbot Applications.
 	- [[github.com/mphin/proxy_tools]] - 自用Loon插件备份仓库配置文件，Clash自用分流规则集，非规则集碎片，ACL4SSR规则全分组多模式
@@ -2201,7 +2206,7 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/mark-when/obsidian-plugin]] - Markwhen obsidian plugin
 	- [[github.com/mark-when/timeline]] - Markwhen timeline view
 - ## [[2025-04-08 Tuesday]]
-	- [[github.com/Marker-Inc-Korea/AutoRAG]] - Open-source (Apache-2.0) local-first, no-Docker Personal Librarian agent, CLI & MCP server for local semantic file search across PDFs, Office docs, email, chats, and coding sessions. Powers Dazzi (Mac & Windows)
+	- [[github.com/Marker-Inc-Korea/AutoRAG]] - Give your AI agent eyes for your files, emails & chats. Search PDFs, PPTs, Word, audio, gmail, Slack, Discord, coding sessions, etc... - locally, no Docker.
 	- [[github.com/opengovern/opensecurity]] - opensecurity: open-source security and compliance. See and secure your cloud, containers, code, networks, deployments, devices. Define your rules, get precise checks, fix gaps fast. Streamlined audits. No fluff.
 - ## [[2025-04-07 Monday]]
 	- [[github.com/openstack/swift]] - OpenStack Storage (Swift). Mirror of code maintained at opendev.org.
@@ -2945,7 +2950,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/Thinkmill/keystatic]] - First class CMS experience, TypeScript API, Markdown & YAML/JSON based, no DB
 - ## [[2024-09-01 Sunday]]
 	- [[github.com/be5invis/Sarasa-Gothic]] - Sarasa Gothic / 更纱黑体 / 更紗黑體 / 更紗ゴシック / 사라사 고딕
-	- [[github.com/CharlesPikachu/DecryptLogin]] - DecryptLogin: APIs for loginning some websites by using requests.
 	- [[github.com/dataabc/weibo-crawler]] - 新浪微博爬虫，用python爬取新浪微博数据，并下载微博图片和微博视频
 	- [[github.com/dataabc/weiboSpider]] - 新浪微博爬虫，用python爬取新浪微博数据
 	- [[github.com/KevinCFechtel/FluxNews]] - A simple Newsreader for the miniflux backend (https://miniflux.app).
@@ -3235,7 +3239,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 - ## [[2024-06-14 Friday]]
 	- [[github.com/astral-sh/ruff-pre-commit]] - A pre-commit hook for Ruff.
 - ## [[2024-06-13 Thursday]]
-	- [[github.com/andrewyng/translation-agent]] - No Description Yet.
 	- [[github.com/appleboy/ssh-action]] - GitHub Actions for executing remote ssh commands.
 	- [[github.com/go-git/go-git]] - A highly extensible Git implementation in pure Go.
 	- [[github.com/houseabsolute/ubi]] - The Universal Binary Installer
@@ -3543,7 +3546,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 - ## [[2024-03-17 Sunday]]
 	- [[github.com/dictcp/awesome-git]] - A curated list of amazingly awesome Git tools, resources and shiny things
 	- [[github.com/gleam-lang/gleam]] - ⭐️ A friendly language for building type-safe, scalable systems!
-	- [[github.com/NanmiCoder/MediaCrawler]] - 该项目已永久停止维护，所有历史代码已彻底删除。This project is permanently discontinued and all source code has been deleted. #Archived
 	- [[github.com/softprops/action-gh-release]] - 📦 :octocat: GitHub Action for creating GitHub Releases
 	- [[github.com/tailwindlabs/headlessui]] - Completely unstyled, fully accessible UI components, designed to integrate beautifully with Tailwind CSS.
 - ## [[2024-03-16 Saturday]]
@@ -3908,13 +3910,11 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/fujiapple852/trippy]] - A network diagnostic tool
 	- [[github.com/JoeanAmier/XHS-Downloader]] - 小红书（XiaoHongShu、RedNote）链接提取/作品采集工具
 	- [[github.com/loco-rs/loco]] - 🚂 🦀 The one-person framework for Rust for side-projects and startups
-	- [[github.com/lqzhgood/wechat-need-web]] - 让微信网页版可用 / Allow the use of WeChat via webpage access
 	- [[github.com/oxc-project/oxc]] - ⚓ A collection of high-performance JavaScript tools.
 	- [[github.com/supabase/supabase]] - The Postgres development platform. Supabase gives you a dedicated Postgres database to build your web, mobile, and AI applications.
 - ## [[2023-12-16 Saturday]]
 	- [[github.com/KHwang9883/MobileModels]] - 手机品牌型号汇总 | Mobile Models | This repository is licensed under CC BY-NC-SA 4.0
 	- [[github.com/microsoft/Mastering-GitHub-Copilot-for-Paired-Programming]] - A multi-module course teaching everything you need to know about using GitHub Copilot as an AI Peer Programming resource.
-	- [[github.com/TankCool/logseq-quick-capture]] - Quick capture your ideas to journal or specify page.
 - ## [[2023-12-14 Thursday]]
 	- [[github.com/jihchi/mermaid.ink]] - An open-source service that generates image URLs for diagrams based on the provided Mermaid code.
 	- [[github.com/mangerlahn/Latest]] - A small utility app for macOS that makes sure you know about all the latest updates to the apps you use.
@@ -4224,7 +4224,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/ciromattia/kcc]] - KCC (a.k.a. Kindle Comic Converter) is a comic and manga converter for ebook readers.
 	- [[github.com/dair-ai/Prompt-Engineering-Guide]] - 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
 	- [[github.com/Effect-TS/effect]] - Build production-ready applications in TypeScript
-	- [[github.com/hyrijk/logseq-plugin-block-to-page]] - No Description Yet.
 	- [[github.com/jonschoning/espial]] - Espial is an open-source, web-based bookmarking server.
 	- [[github.com/kopia/kopia]] - Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included.
 	- [[github.com/nextauthjs/next-auth]] - Authentication for the Web.
@@ -4420,7 +4419,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/bytescale/bytescale-upload-widget]] - Beautiful JavaScript Upload Widget | Powered by Bytescale
 	- [[github.com/coqui-ai/TTS]] - 🐸💬 - a deep learning toolkit for Text-to-Speech, battle-tested in research and production
 	- [[github.com/fuergaosi233/apple-health-exporter]] - No Description Yet.
-	- [[github.com/HaschekSolutions/pictshare]] - :camera: PictShare is an open source image, mp4, pastebin hosting service with a simple resizing and upload API that you can host yourself. :rice_scene:
 - ## [[2023-09-19 Tuesday]]
 	- [[github.com/chakra-ui/chakra-ui]] - Chakra UI is a component system for building SaaS products with speed ⚡️
 	- [[github.com/myoung34/docker-github-actions-runner]] - This will run the new self-hosted github actions runners with docker-in-docker
@@ -4524,7 +4522,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/rust-cli/book]] - Documentation on how to use the Rust Programming Language to develop commandline applications
 	- [[github.com/toeverything/AFFiNE]] - There can be more than Notion and Miro. AFFiNE(pronounced [ə‘fain]) is a next-gen knowledge base that brings planning, sorting and creating all together. Privacy first, open-source, customizable and ready to use.
 	- [[github.com/vale-cli/vale]] - :pencil: A markup-aware linter for prose built with speed and extensibility in mind.
-	- [[github.com/wenda-LLM/wenda]] - 闻达：一个LLM调用平台。目标为针对特定环境的高效内容生成，同时考虑个人和中小企业的计算资源局限性，以及知识安全和私密性问题
 - ## [[2023-09-03 Sunday]]
 	- [[github.com/lucaslorentz/caddy-docker-proxy]] - Caddy as a reverse proxy for Docker
 	- [[github.com/mtotschnig/MyExpenses]] - GPL licenced Android Expense Tracking App
@@ -4561,7 +4558,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/mingrammer/diagrams]] - :art: Diagram as Code for prototyping cloud system architectures
 	- [[github.com/nlpxucan/WizardLM]] - LLMs build upon Evol Insturct: WizardLM, WizardCoder, WizardMath
 	- [[github.com/qax-os/excelize]] - Go language library for reading and writing Microsoft Excel™ (XLAM / XLSM / XLSX / XLTM / XLTX) spreadsheets
-	- [[github.com/reminiflux/reminiflux]] - Alternative web frontend for miniflux. http://reminiflux.github.io
 	- [[github.com/Sharparam/dotfiles]] - Collection of my dotfiles
 	- [[github.com/TrionesType/zhuque]] - 朱雀仿宋/朱雀宋朝/Zhuque Fangsong: An open-source Fangsong typeface project
 	- [[github.com/xNul/code-llama-for-vscode]] - Use Code Llama with Visual Studio Code and the Continue extension. A local LLM alternative to GitHub Copilot.
@@ -5212,7 +5208,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/mithi/react-philosophies]] - 🧘  Things I think about when I write React code 🧘
 - ## [[2021-10-01 Friday]]
 	- [[github.com/TooTallNate/Java-WebSocket]] - A barebones WebSocket client and server implementation written in 100% Java.
-	- [[github.com/trimstray/the-book-of-secret-knowledge]] - A collection of inspiring lists, manuals, cheatsheets, blogs, hacks, one-liners, cli/web tools and more.
 - ## [[2021-09-22 Wednesday]]
 	- [[github.com/juanfont/headscale]] - An open source, self-hosted implementation of the Tailscale control server
 - ## [[2021-09-21 Tuesday]]
@@ -5686,8 +5681,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/Genymobile/scrcpy]] - Display and control your Android device
 - ## [[2018-10-04 Thursday]]
 	- [[github.com/redis/lettuce]] - Redis Java client
-- ## [[2018-10-01 Monday]]
-	- [[github.com/cfenollosa/os-tutorial]] - How to create an OS from scratch
 - ## [[2018-09-27 Thursday]]
 	- [[github.com/Chalarangelo/30-seconds-of-code]] - Coding articles to level up your development skills
 	- [[github.com/protobufjs/protobuf.js]] - High-performance Protocol Buffers for JavaScript and TypeScript. Conformant through Edition 2026, and unusually versatile. No protoc required.
@@ -5853,8 +5846,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 	- [[github.com/ruby-china/How-To-Ask-Questions-The-Smart-Way]] - 本文原文由知名Hacker Eric S. Raymond 所撰寫，教你如何正確的提出技術問題並獲得你滿意的答案。
 - ## [[2017-09-26 Tuesday]]
 	- [[github.com/greenrobot/EventBus]] - Event bus for Android and Java that simplifies communication between Activities, Fragments, Threads, Services, etc. Less code, better quality.
-- ## [[2017-09-16 Saturday]]
-	- [[github.com/SteveLTN/https-portal]] - A fully automated HTTPS server powered by Nginx, Let's Encrypt and Docker.
 - ## [[2017-09-13 Wednesday]]
 	- [[github.com/zsh-users/zsh-autosuggestions]] - Fish-like autosuggestions for zsh
 - ## [[2017-09-11 Monday]]
@@ -6190,8 +6181,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 - ## [[2015-03-11 Wednesday]]
 	- [[github.com/no13bus/redispapa]] - another redis monitor by using flask, react, vite, socket.io
 	- [[github.com/telegramdesktop/tdesktop]] - Telegram Desktop messaging app
-- ## [[2015-03-10 Tuesday]]
-	- [[github.com/tennc/webshell]] - This is a webshell open source project
 - ## [[2015-03-04 Wednesday]]
 	- [[github.com/nate-parrott/Flashlight]] - The missing Spotlight plugin system
 - ## [[2015-03-02 Monday]]
@@ -6202,7 +6191,6 @@ updateTime:: 12/18/2026, 7:22:06 AM
 - ## [[2015-02-26 Thursday]]
 	- [[github.com/apache/echarts]] - Apache ECharts is a powerful, interactive charting and data visualization library for browser
 - ## [[2015-01-23 Friday]]
-	- [[github.com/h5bp/Front-end-Developer-Interview-Questions]] - A list of helpful front-end related questions you can use to interview potential candidates, test yourself or completely ignore.
 	- [[github.com/zanshin/dotfiles]] - My dotfiles.
 - ## [[2014-12-24 Wednesday]]
 	- [[github.com/mermaid-js/mermaid]] - Generation of diagrams like flowcharts or sequence diagrams from text in a similar manner as markdown
