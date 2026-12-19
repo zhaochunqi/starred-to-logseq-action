@@ -2,7 +2,7 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/19/2026, 7:20:11 AM
+updateTime:: 12/20/2026, 6:45:30 AM
 
 - ## [[2026-12-18 Friday]]
 	- [[github.com/alkalim/Knopo]] - A native macOS outliner for structured thinking, local-first notes, and Markdown-based knowledge management.
@@ -106,7 +106,7 @@ updateTime:: 12/19/2026, 7:20:11 AM
 	- [[github.com/openai/tart]] - macOS and Linux VMs on Apple Silicon to use in CI and other automations
 	- [[github.com/webcoyote/clodpod]] - Run AI agents isolated inside an macOS virtual machine. Configured to run Claude Code, OpenAI Codex, Cursor Agent, Google Gemini.
 - ## [[2026-11-16 Monday]]
-	- [[github.com/backnotprop/plannotator]] - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents with one click.
+	- [[github.com/backnotprop/plannotator]] - The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review, decision inbox, share with team, and send all feedback to agents with one click.
 	- [[github.com/dream-num/univer]] - Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
 	- [[github.com/google-labs-code/stitch-skills]] - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 	- [[github.com/GoogleChrome/modern-web-guidance]] - Keep your coding agent up to date with the latest web best practices
@@ -152,7 +152,7 @@ updateTime:: 12/19/2026, 7:20:11 AM
 	- [[github.com/awslabs/cli-agent-orchestrator]] - Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions
 	- [[github.com/Droid-Deck/DroidDeck]] - DroidDeck brings the SteamOS experience to Android
 - ## [[2026-10-31 Saturday]]
-	- [[github.com/chris124567/cfsolve]] - Cloudflare turnstile and challenge page solver in Rust (full reverse, request based)
+	- [[github.com/chris124567/cfsolve]] - Cloudflare turnstile and challenge page solver in Rust (full reverse, request based) (currently broken, Cloudflare released major update)
 	- [[github.com/ospfranco/sol]] - MacOS launcher & command palette
 	- [[github.com/vercel-labs/agent-desktop]] - Computer use CLI for AI agents
 - ## [[2026-10-30 Friday]]
@@ -1733,7 +1733,7 @@ updateTime:: 12/19/2026, 7:20:11 AM
 - ## [[2025-09-20 Saturday]]
 	- [[github.com/ag-ui-protocol/ag-ui]] - AG-UI: the Agent-User Interaction Protocol. Bring Agents into Frontend Applications.
 	- [[github.com/Alibaba-NLP/DeepResearch]] - Tongyi Deep Research, the Leading Open-source Deep Research Agent
-	- [[github.com/ArvinLovegood/go-stock]] - 🦄🦄🦄AI赋能股票分析：AI加持的股票分析/选股工具。股票行情获取，AI热点资讯分析，AI资金/财务分析，涨跌报警推送。支持A股，港股，美股。支持市场整体/个股情绪分析，AI辅助选股等。数据全部保留在本地。支持DeepSeek，OpenAI， Ollama，LMStudio，AnythingLLM，硅基流动，火山方舟，阿里云百炼等平台或模型。
+	- [[github.com/ArvinLovegood/go-stock]] - 🦄 基于大语言模型的桌面智能分析工作台：A股/港股/美股/ETF/合约行情与专业 K 线分析，AI 智能体深度研究、每日复盘与盘前策略、15 路买卖点信号监控与预警推送、提示词回测，本地 REST + MCP 接入，数据全部保留在本地。支持 DeepSeek、Gemini、GLM、Kimi、Ollama 等主流模型与平台。
 	- [[github.com/Mathieu2301/TickWire]] - Open-source market data toolkit for TypeScript: official data sources, local indicators and backtests.
 	- [[github.com/myhhub/stock]] - stock股票.获取股票数据,计算股票指标,筹码分布,识别股票形态,综合选股,选股策略,股票验证回测,股票自动交易,支持PC及移动设备。
 	- [[github.com/shashankvemuri/Finance]] - Python toolkit for quantitative finance: stock analysis, technical indicators, strategy backtesting, portfolio optimization, and financial modeling.
@@ -1943,7 +1943,7 @@ updateTime:: 12/19/2026, 7:20:11 AM
 	- [[github.com/bknd-io/bknd]] - Lightweight Firebase/Supabase alternative built to run anywhere — incl. Next.js, React Router, Astro, Cloudflare, Bun, Node, AWS Lambda & more.
 	- [[github.com/BloopAI/vibe-kanban]] - Get 10X more out of Claude Code, Codex or any coding agent
 	- [[github.com/browseros-ai/BrowserOS]] - 🌐 The browser built for your agents!
-	- [[github.com/cactus-compute/engine]] - 2bit quants, kernels and runtime for consumer devices.
+	- [[github.com/cactus-compute/jacobi]] - ML framework for Rust via XLA/PJRT for all backends.
 	- [[github.com/JefferyHcool/BiliNote]] - AI 视频笔记生成工具 让 AI 为你的视频做笔记
 	- [[github.com/meilisearch/meilisearch]] - A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.
 	- [[github.com/MrLesk/Backlog.md]] - Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem
