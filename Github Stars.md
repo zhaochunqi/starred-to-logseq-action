@@ -2,8 +2,15 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/20/2026, 6:45:30 AM
+updateTime:: 12/21/2026, 7:03:28 AM
 
+- ## [[2026-12-21 Monday]]
+	- [[github.com/anomalyco/darkline]] - Darkline: a free, native PDF reader and editor
+	- [[github.com/bilibili/GPT-SoVITS]] - 1 min voice data can also be used to train a good TTS model! (few shot voice cloning)
+	- [[github.com/stencil-hq/tern]] - ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+- ## [[2026-12-20 Sunday]]
+	- [[github.com/Blinue/Magpie]] - A general-purpose window upscaler for Windows 10/11.
+	- [[github.com/GoldenPotato137/PotatoVN]] - 一款Visual Novel管理软件
 - ## [[2026-12-18 Friday]]
 	- [[github.com/alkalim/Knopo]] - A native macOS outliner for structured thinking, local-first notes, and Markdown-based knowledge management.
 	- [[github.com/gokcehan/lf]] - Terminal file manager
@@ -314,7 +321,7 @@ updateTime:: 12/20/2026, 6:45:30 AM
 	- [[github.com/davatron5000/microlighter]] - A zero-dep syntax highlighter that uses the CSS Highlights API
 	- [[github.com/oomol-lab/open-connector]] - Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.
 - ## [[2026-08-29 Saturday]]
-	- [[github.com/iwe-org/iwe]] - Markdown knowledge graph — persistent memory for your AI agents
+	- [[github.com/iwe-org/iwe]] - Markdown knowledge graph — persistent memory for you and your AI agents
 	- [[github.com/zosmaai/pi-llm-wiki]] - Self-maintaining, Obsidian-compatible knowledge base for pi — turn raw sources into an interlinked wiki that compounds. Native Open Knowledge Format (OKF) v0.2.
 - ## [[2026-08-28 Friday]]
 	- [[github.com/HEJustinSun/my-girlfriend-jingtian-latex]] - No Description Yet.
@@ -324,7 +331,7 @@ updateTime:: 12/20/2026, 6:45:30 AM
 	- [[github.com/kserve/kserve]] - Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes
 - ## [[2026-08-26 Wednesday]]
 	- [[github.com/foqos-community/foqos]] - Foqos allows you to lock apps behind the tap of a NFC tag or scan of a QR code. Free and open source alternative to Brick, Opal, ScreenZen, Unpluq, Scrolly, Blok and more!
-	- [[github.com/getkern/kern]] - Rootless, daemonless runtime for containers, AI agent sandboxes, and isolated browsers.
+	- [[github.com/getkern/kern]] - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows.
 	- [[github.com/typecho/typecho]] - A PHP Blogging Platform. Simple and Powerful.
 - ## [[2026-08-25 Tuesday]]
 	- [[github.com/fayazara/Screendrop]] - A beautiful screenshot + screen recording + Loom alternative - all native, self hostable and free.
@@ -1232,7 +1239,7 @@ updateTime:: 12/20/2026, 6:45:30 AM
 	- [[github.com/Finsys/dockhand]] - Dockhand - Docker management you will like.
 	- [[github.com/harshit181/RSSPub]] - Turn your RSS feeds and Read later articles into a personal daily newspaper for your e-reader.
 	- [[github.com/hhftechnology/Dock-Dploy]] - A  web-based tool for building, managing, and converting Docker Compose files, configuration files, and schedulers.
-	- [[github.com/javedh-dev/tracktor]] - Vehicle Tracking Management System
+	- [[github.com/javedh-dev/tracktor]] - Self-hosted vehicle management: fuel logs, maintenance, insurance, pollution certificates and reminders. SvelteKit + SQLite.
 	- [[github.com/nicotsx/zerobyte]] - Backup automation for self-hosters. Built on top of restic
 	- [[github.com/obsidianmd/obsidian-skills]] - Teach your agent to use Obsidian and open formats including Markdown, Bases, JSON Canvas.
 	- [[github.com/rossmacarthur/sheldon]] - :bowtie: Fast, configurable, shell plugin manager
@@ -2321,7 +2328,7 @@ updateTime:: 12/20/2026, 6:45:30 AM
 - ## [[2025-02-27 Thursday]]
 	- [[github.com/browserslist/browserslist]] - 🦔 Share target browsers between different front-end tools, like Autoprefixer, Stylelint and babel-preset-env
 	- [[github.com/chanhx/crabviz]] - Generate interactive call graphs for various languages
-	- [[github.com/ldlywt/IdeaMemo]] - A Beautiful Memo App written with Jetpack Compose.        开源Android闪念笔记App。
+	- [[github.com/ldlywt/IdeaMemo]] - A Beautiful Memo App written with Jetpack Compose.        开源Android闪念笔记App。https://workbuddy.link/p/FhIkJvWNrQ8TEsw5YEBl5A
 - ## [[2025-02-26 Wednesday]]
 	- [[github.com/ad-m/github-push-action]] - GitHub actions to push back to repository eg. updated code
 	- [[github.com/josephschmitt/zide]] - Group of configuration files and scripts to create an IDE-like experience in zellij
@@ -2373,7 +2380,6 @@ updateTime:: 12/20/2026, 6:45:30 AM
 	- [[github.com/huggingface/agents-course]] - This repository contains the Hugging Face Agents Course.
 	- [[github.com/tonquer/JMComic-qt]] - 禁漫天堂，18comic，使用qt实现的PC客户端，支持Windows，Linux，MacOS
 - ## [[2025-02-12 Wednesday]]
-	- [[github.com/bilibili/GPT-SoVITS]] - 1 min voice data can also be used to train a good TTS model! (few shot voice cloning)
 	- [[github.com/EndlessCheng/codeforces-go]] - 算法竞赛模板库 by 灵茶山艾府 💭💡🎈
 	- [[github.com/fishaudio/fish-speech]] - SOTA Open Source TTS
 	- [[github.com/PlasmoHQ/plasmo]] - 🧩 The Browser Extension Framework
@@ -3200,7 +3206,7 @@ updateTime:: 12/20/2026, 6:45:30 AM
 	- [[github.com/google/deps.dev]] - Resources for the deps.dev API
 	- [[github.com/krisk/Fuse]] - Lightweight fuzzy-search, in JavaScript
 	- [[github.com/niedev/RTranslator]] - Open source real-time translation app for Android that runs locally
-	- [[github.com/openRin/Rin]] - 🌸Publish faster with an edge-native blog powered by Cloudflare Workers, D1, and R2
+	- [[github.com/openRin/Rin]] - 🌸A fast, modular open-source blogging platform built on Cloudflare's free tier.
 	- [[github.com/talkgo/night]] - Weekly Go Online Meetup via Bilibili｜Go 夜读｜通过 bilibili 在线直播的方式分享 Go 相关的技术话题，每天大家在微信/telegram/Slack 上及时沟通交流编程技术话题。
 	- [[github.com/yangwenmai/github-trending-backup]] - Github trending backup by everyday.
 	- [[github.com/zk-org/zk]] - A plain text note-taking assistant
@@ -3312,7 +3318,7 @@ updateTime:: 12/20/2026, 6:45:30 AM
 	- [[github.com/andydunstall/piko]] - An open-source alternative to Ngrok, designed to serve production traffic and be simple to host (particularly on Kubernetes)
 	- [[github.com/be5invis/Iosevka]] - Versatile typeface for code, from code.
 	- [[github.com/gruntwork-io/terragrunt-action]] - A GitHub Action for installing and running Terragrunt
-	- [[github.com/khoj-ai/khoj]] - Your AI second brain. Self-hostable. Get answers from the web or your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal, autonomous AI (gpt, claude, gemini, llama, qwen, mistral). Get started - free.
+	- [[github.com/khoj-ai/khoj]] - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)
 	- [[github.com/naklecha/llama3-from-scratch]] - llama3 implementation one matrix multiplication at a time
 	- [[github.com/opentofu/opentofu]] - OpenTofu lets you declaratively manage your cloud infrastructure.
 	- [[github.com/qodo-ai/qodo-cover]] - Qodo-Cover: An AI-Powered Tool for Automated Test Generation and Code Coverage Enhancement! 💻🤖🧪🐞
@@ -3488,7 +3494,6 @@ updateTime:: 12/20/2026, 6:45:30 AM
 	- [[github.com/githubdulong/Script]] - QuantumultX｜Surge｜Loon
 	- [[github.com/NobyDa/Script]] - This project is based on the scripting capabilities of several excellent iOS proxy tools (e.g. Surge, Quantumult X)
 	- [[github.com/NSRingo/iRingo]] - 解锁完整的 Apple功能和集成服务
-	- [[github.com/PandaBearLab/prompt-tutorial]] - chatGPT、prompt、LLM
 	- [[github.com/simonw/datasette]] - An open source multi-tool for exploring and publishing data
 	- [[github.com/VirgilClyne/GetSomeFries]] - 个人独立作品或公共组件库
 - ## [[2024-03-31 Sunday]]
@@ -4591,7 +4596,6 @@ updateTime:: 12/20/2026, 6:45:30 AM
 	- [[github.com/nikoksr/notify]] - A dead simple Go library for sending notifications to various messaging services.
 	- [[github.com/Stirling-Tools/Stirling-PDF]] - ＃1 PDF Application on GitHub that lets you edit PDFs on any device anywhere
 	- [[github.com/ubicloud/ubicloud]] - Open source alternative to AWS. Elastic compute, block storage (non replicated), firewall and load balancer, managed Postgres, K8s, AI inference, and IAM services.
-	- [[github.com/xitanggg/open-resume]] - OpenResume is a powerful open-source resume builder and resume parser. https://open-resume.com/
 - ## [[2023-08-21 Monday]]
 	- [[github.com/ansible/awx]] - AWX provides a web-based user interface, REST API, and task engine built on top of Ansible. It is one of the upstream projects for Red Hat Ansible Automation Platform.
 - ## [[2023-08-20 Sunday]]
