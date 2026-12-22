@@ -2,12 +2,15 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/21/2026, 7:03:28 AM
+updateTime:: 12/22/2026, 10:02:10 AM
 
 - ## [[2026-12-21 Monday]]
 	- [[github.com/anomalyco/darkline]] - Darkline: a free, native PDF reader and editor
 	- [[github.com/bilibili/GPT-SoVITS]] - 1 min voice data can also be used to train a good TTS model! (few shot voice cloning)
+	- [[github.com/lxl66566/GalgameManager]] - Modern Galgame launcher with cloud sync, plugin system, and playtime tracking.
+	- [[github.com/morilove37/KoiPage]] - 恋页 KoiPage · Windows Galgame / 视觉小说管理器。整理本地游戏库、自动匹配资料、查看攻略与关联作品，记录游玩时长与月度回顾。
 	- [[github.com/stencil-hq/tern]] - ⌥ Terminal with the workspace wired in. Built by Stencil Labs.
+	- [[github.com/TKasperczyk/thunderbird-mcp]] - MCP server for Thunderbird - enables AI assistants to access email, contacts, and calendars
 - ## [[2026-12-20 Sunday]]
 	- [[github.com/Blinue/Magpie]] - A general-purpose window upscaler for Windows 10/11.
 	- [[github.com/GoldenPotato137/PotatoVN]] - 一款Visual Novel管理软件
@@ -34,7 +37,7 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/AdguardTeam/AdGuardHome]] - Network-wide ads & trackers blocking DNS server
 	- [[github.com/foru17/make-x-great-again]] - Make X Great Again — passive ambient browser extension that makes X usable: spam shield, KOL signal score, profile digest, social graph hints. Public-good, open source.
 	- [[github.com/garethgeorge/backrest]] - Backrest is a web UI and orchestrator for restic backup.
-	- [[github.com/heygen-com/hyperframes]] - Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.
+	- [[github.com/heygen-com/hyperframes]] - Open-source AI video editor: edit your footage, create and remake any video with Claude Code, Codex or HyperFrames Studio app. Write HTML, render MP4. By HeyGen.
 	- [[github.com/janestreet/agent_skills]] - Agent skills
 	- [[github.com/kenn-io/agentsview]] - Local-first session search, analytics, insights, and token use statistics for coding agents, supporting Claude Code, Codex, and more than 50 other agents.
 	- [[github.com/RitOnchain/awesome-claude-trading]] - Curated list of awesome Claude trading resources.
@@ -470,7 +473,7 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/mrosnerr/open-zk-kb]] - Shared, persistent memory for AI assistants, built on the Zettelkasten method
 	- [[github.com/SummerSec/SumSec-Skills]] - SummerSec 个人自定义Skill仓库
 - ## [[2026-07-22 Wednesday]]
-	- [[github.com/cpamp-hq/cpamp]] - A self-hosted CPA / CLIProxyAPI management panel and AI gateway observability dashboard for requests, usage, cost, quota, failures, and account health.
+	- [[github.com/cpamp-hq/cpamp]] - Self-hosted AI gateway observability, token cost analytics, and operations control plane for CPA / CLIProxyAPI v8 — SQLite request tracing, redacted diagnosis, and zero prompt capture.
 	- [[github.com/dedene/zentty]] - A native macOS terminal for agent-driven development, built on Ghostty.
 	- [[github.com/FlareSolverr/FlareSolverr]] - Proxy server to bypass Cloudflare protection
 	- [[github.com/looplj/axonhub]] - ⚡️ Open-source AI Gateway — Use any SDK to call 100+ LLMs. Built-in failover, load balancing, cost control & end-to-end tracing.
@@ -598,7 +601,7 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/meow-rs/meow-rs]] - A high-performance Rust implementation of the mihomo (Clash Meta) proxy kernel.
 - ## [[2026-06-17 Wednesday]]
 	- [[github.com/jupytext/jupytext]] - Jupyter Notebooks as Markdown Documents, Julia, Python or R scripts
-	- [[github.com/marimo-team/marimo]] - A reactive notebook for Python — run reproducible experiments, query with SQL, execute as a script, deploy as an app, and version with git. Stored as pure Python. All in a modern, AI-native editor.
+	- [[github.com/marimo-team/marimo]] - The reactive Python notebook: pair program with agents, execute as a script, share as an app, and version with Git.
 	- [[github.com/pola-rs/polars]] - Extremely fast Query Engine for DataFrames, written in Rust
 - ## [[2026-06-16 Tuesday]]
 	- [[github.com/AgriciDaniel/claude-seo]] - Universal SEO skill for Claude Code. 30 sub-skills + 20 sub-agents covering technical SEO, E-E-A-T, schema, GEO/AEO, agent readiness (Lighthouse Agentic Browsing, WebMCP, llms.txt), backlinks, local SEO, e-commerce, international SEO, Google APIs, and PDF/HTML/Excel reporting. 8 optional extensions for live SEO data.
@@ -1119,7 +1122,7 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/poco-ai/poco-claw]] - A more beautiful and easier-to-use alternative to OpenClaw. It features a nicer Web UI, built-in IM support, a sandboxed runtime and channel-based team collaboration. Under the hood, it is powered by a Claude Code–based agent.
 	- [[github.com/slidevjs/slidev]] - Presentation Slides for Developers
 	- [[github.com/tldev/dorso]] - A macOS app that blurs your screen when you slouch.
-	- [[github.com/VoltAgent/awesome-openclaw-skills]] - The awesome collection of OpenClaw skills. 5,400+ skills filtered and categorized from the official OpenClaw Skills Registry.🦞
+	- [[github.com/VoltAgent/awesome-openclaw-skills]] - A collection of OpenClaw skills selected from 6,000+ entries in ClawHub, the official OpenClaw skills registry, and organized by category. 🦞
 - ## [[2026-02-02 Monday]]
 	- [[github.com/amantus-ai/vibetunnel]] - Turn any browser into your terminal & command your agents on the go.
 	- [[github.com/antfu/skills]] - Anthony Fu's curated collection of agent skills.
@@ -2213,7 +2216,7 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/mark-when/obsidian-plugin]] - Markwhen obsidian plugin
 	- [[github.com/mark-when/timeline]] - Markwhen timeline view
 - ## [[2025-04-08 Tuesday]]
-	- [[github.com/Marker-Inc-Korea/AutoRAG]] - Give your AI agent eyes for your files, emails & chats. Search PDFs, PPTs, Word, audio, gmail, Slack, Discord, coding sessions, etc... - locally, no Docker.
+	- [[github.com/Marker-Inc-Korea/AutoRAG]] - Local RAG that overfits to your files, emails & chats via on-device small-model fine-tuning (LTR + Query-LoRA). Search PDFs, Office/HWP, audio, Slack, Discord & coding sessions — no Docker.
 	- [[github.com/opengovern/opensecurity]] - opensecurity: open-source security and compliance. See and secure your cloud, containers, code, networks, deployments, devices. Define your rules, get precise checks, fix gaps fast. Streamlined audits. No fluff.
 - ## [[2025-04-07 Monday]]
 	- [[github.com/openstack/swift]] - OpenStack Storage (Swift). Mirror of code maintained at opendev.org.
@@ -3092,7 +3095,6 @@ updateTime:: 12/21/2026, 7:03:28 AM
 - ## [[2024-07-08 Monday]]
 	- [[github.com/Ceelog/DictionaryByGPT4]] - 一本 GPT4 生成的单词书📚，超过 8000 个单词分析，涵盖了词义、例句、词根词缀、变形、文化背景、记忆技巧和小故事
 	- [[github.com/tinyplex/tinybase]] - A reactive data store & sync engine.
-	- [[github.com/tinyplex/tinyhub]] - A local-first GitHub client, built in public.
 - ## [[2024-07-07 Sunday]]
 	- [[github.com/insidegui/VirtualBuddy]] - Virtualize macOS 12 and later on Apple Silicon, VirtualBuddy is a virtual machine GUI for macOS M1, M2, M3, M4
 - ## [[2024-07-06 Saturday]]
@@ -3241,7 +3243,6 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/midrender/revideo]] - Create Videos with Code
 	- [[github.com/quii/learn-go-with-tests]] - Learn Go with test-driven development
 	- [[github.com/trishume/syntect]] - Rust library for syntax highlighting using Sublime Text syntax definitions.
-	- [[github.com/xenova/whisper-web]] - ML-powered speech recognition directly in your browser
 - ## [[2024-06-14 Friday]]
 	- [[github.com/astral-sh/ruff-pre-commit]] - A pre-commit hook for Ruff.
 - ## [[2024-06-13 Thursday]]
@@ -3462,7 +3463,7 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/linuxserver/docker-baseimage-kasmvnc]] - Base Images for remote web based Linux desktops using KasmVNC for many popular distros.
 - ## [[2024-04-12 Friday]]
 	- [[github.com/drawdb-io/drawdb]] - Free, simple, and intuitive online database diagram editor and SQL generator.
-	- [[github.com/google/zx]] - A tool for writing better scripts
+	- [[github.com/google/zx]] - A tool for writing better scripts #Archived
 	- [[github.com/liguodongiot/llm-action]] - 本项目旨在分享大模型相关技术原理以及实战经验（大模型工程化、大模型应用落地）
 	- [[github.com/miurla/morphic]] - An AI-powered search engine with a generative UI
 - ## [[2024-04-11 Thursday]]
@@ -3843,10 +3844,10 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/kuchin/awesome-cto]] - A curated and opinionated list of resources for Chief Technology Officers, with the emphasis on startups
 	- [[github.com/Lakr233/BBackupp]] - Automated iOS Backup Robot
 	- [[github.com/microg/GmsCore]] - Free implementation of Play Services
-	- [[github.com/OthersideAI/self-operating-computer]] - A framework to enable a multimodal model to operate a computer.
+	- [[github.com/OthersideAI/self-operating-computer]] - An open-source computer-use AI agent framework. Multimodal language models autonomously control a desktop through screenshots, mouse clicks and keyboard inputs. Released November 2023.
 	- [[github.com/raviqqe/muffet]] - Fast website link checker in Go
 	- [[github.com/tfutils/tfenv]] - Terraform version manager
-	- [[github.com/viliusle/miniPaint]] - online image editor
+	- [[github.com/viliusle/miniPaint]] - miniPaint - Free Online Photo & Image Editor with Layers, PSD, AI
 	- [[github.com/VueTorrent/VueTorrent]] - The sleekest looking WEBUI for qBittorrent made with Vuejs!
 	- [[github.com/zclzone/vue-naive-admin]] - ⚡️基于 Vue3 + Vite + Pinia + Unocss + Naive UI 的轻量级后台管理模板。
 - ## [[2023-12-28 Thursday]]
@@ -3966,7 +3967,6 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/microsoft/AI-For-Beginners]] - 12 Weeks, 24 Lessons, AI for All!
 	- [[github.com/ReactiveX/RxSwift]] - Reactive Programming in Swift
 	- [[github.com/rubickCenter/rubick]] - 🔧  Electron based open source toolbox, free integration of rich plug-ins. 基于 electron 的开源工具箱，自由集成丰富插件。
-	- [[github.com/songquanpeng/one-api]] - LLM API 管理 & 分发系统，支持 OpenAI、Azure、Anthropic Claude、Google Gemini、DeepSeek、字节豆包、ChatGLM、文心一言、讯飞星火、通义千问、360 智脑、腾讯混元等主流模型，统一 API 适配，可用于 key 管理与二次分发。单可执行文件，提供 Docker 镜像，一键部署，开箱即用。LLM API management & key redistribution system, unifying multiple providers under a single API. Single binary, Docker-ready, with an English UI.
 	- [[github.com/udlbook/udlbook]] - Understanding Deep Learning - Simon J.D. Prince
 	- [[github.com/wailsapp/wails]] - Create beautiful applications using Go
 - ## [[2023-12-09 Saturday]]
@@ -3999,7 +3999,7 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/openebs/lvm-localpv]] - Dynamically provision Stateful Persistent Node-Local Volumes & Filesystems for Kubernetes that is integrated with a backend LVM2 data storage stack.
 	- [[github.com/shadcn-ui/ui]] - Composable, accessible components with thoughtful defaults. Build your own component library with code you can customize, extend, and make your own.
 	- [[github.com/strapi/strapi]] - 🚀 Strapi is the leading open-source headless CMS. It’s 100% JavaScript/TypeScript, fully customizable, and developer-first.
-	- [[github.com/tisfeng/Easydict]] - 一款简洁优雅的词典翻译 macOS App。开箱即用，支持离线 OCR 识别，支持有道词典，🍎 苹果系统词典，🍎 苹果系统翻译，OpenAI，Gemini，DeepL，Google，Bing，腾讯，百度，阿里，小牛，彩云和火山翻译。A concise and elegant Dictionary and Translator macOS App for looking up words and translating text.
+	- [[github.com/tisfeng/Easydict]] - 一款简洁优雅、免费开源的 macOS 词典与翻译应用。开箱即用，支持划词翻译、离线 OCR、系统词典、MDict、DeepL、Google、OpenAI、Gemini、DeepSeek、Ollama、Codex 等 20+ 服务。A free and open-source dictionary and translator for macOS with OCR, AI translation and local LLM support.
 	- [[github.com/usebruno/bruno]] - Opensource IDE For Exploring and Testing API's (lightweight alternative to Postman/Insomnia)
 - ## [[2023-12-03 Sunday]]
 	- [[github.com/clauderic/dnd-kit]] - The modern toolkit for building drag and drop interfaces
@@ -4022,7 +4022,6 @@ updateTime:: 12/21/2026, 7:03:28 AM
 - ## [[2023-11-30 Thursday]]
 	- [[github.com/aistra0528/Hail]] - Disable / Hide / Suspend / Uninstall Android apps without root.
 	- [[github.com/asottile/pyupgrade]] - A tool (and pre-commit hook) to automatically upgrade syntax for newer versions of the language.
-	- [[github.com/linexjlin/GPTs]] - leaked prompts of GPTs
 	- [[github.com/MrGlockenspiel/activate-linux]] - The "Activate Windows" watermark ported to Linux
 	- [[github.com/muzei/muzei]] - Muzei Live Wallpaper for Android
 	- [[github.com/P3TERX/GeoLite.mmdb]] - MaxMind's GeoIP2 GeoLite2 Country, City, and ASN databases
@@ -4055,7 +4054,6 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/dataelement/bisheng]] - BISHENG is an open-source enterprise Agent platform for building, deploying, and managing AI applications. It combines AI agents, workflows, RAG and knowledge management, desktop agent integration, and vibecoding app hosting with unified model management, evaluation, observability, access control, and enterprise administration.
 	- [[github.com/deepseek-ai/DeepSeek-Coder]] - DeepSeek Coder: Let the Code Write Itself
 	- [[github.com/di-sukharev/opencommit]] - top ＃1 and most feature rich GPT wrapper for git — generate commit messages with an LLM in 1 sec — works with Claude, GPT and every other provider, supports local Ollama models too
-	- [[github.com/ex3ndr/llama-coder]] - Replace Copilot local AI
 	- [[github.com/f/prompts.chat]] - f.k.a. Awesome ChatGPT Prompts. Share, discover, and collect prompts from the community. Free and open source — self-host for your organization with complete privacy.
 	- [[github.com/git-town/git-town]] - Git branches made easy
 	- [[github.com/Infrasys-AI/AISystem]] - AISystem 主要是指AI系统，包括AI芯片、AI编译器、AI推理和训练框架等AI全栈底层技术
@@ -4268,7 +4266,6 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/imgly/background-removal-js]] - Remove backgrounds from images directly in the browser environment with ease and no additional costs or privacy concerns. Explore an interactive demo.
 	- [[github.com/Infisical/infisical]] - Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.
 	- [[github.com/mattermost-community/focalboard]] - Focalboard is an open source, self-hosted alternative to Trello, Notion, and Asana.
-	- [[github.com/pengx17/logseq-plugin-template-react]] - Logseq plugin boilerplate for React. Powered by Vite ✨ #Archived
 	- [[github.com/trailofbits/graphtage]] - A semantic diff utility and library for tree-like files such as JSON, JSON5, XML, HTML, YAML, and CSV.
 - ## [[2023-10-18 Wednesday]]
 	- [[github.com/joschi/asdf-vm-bot]] - Post availability of new plugins and new candidate versions for the asdf version manager to Mastodon and Twitter.
@@ -4344,7 +4341,6 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/chromium/hstspreload.org]] - :lock: Chromium's HSTS preload list submission website.
 	- [[github.com/ckolderup/postmarks]] - a single-user bookmarking website designed to live on the Fediverse
 	- [[github.com/etcd-io/bbolt]] - An embedded key/value database for Go.
-	- [[github.com/Glooory/logseq-git-diff-since]] - A Logseq plugin to show git diff messages for a time duration.
 	- [[github.com/hoppscotch/hoppscotch]] - Open-Source API Development Ecosystem • https://hoppscotch.io • Offline, On-Prem & Cloud • Web, Desktop & CLI • Open-Source Alternative to Postman, Insomnia
 	- [[github.com/microsoft/clarity]] - A behavioral analytics library that uses dom mutations and user interactions to generate aggregated insights.
 	- [[github.com/origin-brain/deepops]] - Observe any stack, any service and any data,  using any UI components you prefer, never missing any X factors and resolve them before they become real problems.
@@ -4462,7 +4458,6 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/ProjektGopher/whisky]] - Whisky is the simplest, framework agnostic, CLI tool for managing and enforcing a php project's git hooks across an entire team.
 	- [[github.com/supabase/auth]] - A JWT based API for managing users and issuing JWT tokens
 - ## [[2023-09-10 Sunday]]
-	- [[github.com/aigc-apps/sd-webui-EasyPhoto]] - 📷 EasyPhoto | Your Smart AI Photo Generator.
 	- [[github.com/dapr/dapr]] - Dapr is a portable runtime for microservices architecture and agentic AI. It gives any language APIs for workflow orchestration, pub/sub, state management, actors and service invocation, with resiliency built in. A CNCF graduated project that runs on Kubernetes or self-hosted.
 	- [[github.com/mylxsw/aidea-server]] - AIdea 是一款支持 GPT  以及国产大语言模型通义千问、文心一言等，支持 Stable Diffusion 文生图、图生图、 SDXL1.0、超分辨率、图片上色的全能型 APP。
 	- [[github.com/owncast/owncast]] - Take control over your live stream video by running it yourself.  Streaming + chat out of the box.
@@ -4669,6 +4664,7 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/tw93/Maple]] - 🍁 Hide the bookmark bar, use Maple Bookmarks to surf smoothly.
 - ## [[2023-08-11 Friday]]
 	- [[github.com/b-inary/wasm-postflop]] - [Development suspended] Advanced open-source Texas Hold'em GTO solver with optimized performance (web browser version)
+	- [[github.com/bupticybee/TexasSolver]] - 🚀 A very efficient Texas Holdem GTO solver :spades::hearts::clubs::diamonds:
 	- [[github.com/pure-admin/vue-pure-admin]] - 全面ESM+Vue3+Vite+Element-Plus+TypeScript编写的一款后台管理系统（兼容移动端）
 	- [[github.com/roboflow/supervision]] - We write your reusable computer vision tools. 💜
 	- [[github.com/rubjo/victor-mono]] - A free programming font with cursive italics and ligatures. Donations welcome ❤️
@@ -5096,7 +5092,6 @@ updateTime:: 12/21/2026, 7:03:28 AM
 - ## [[2022-01-11 Tuesday]]
 	- [[github.com/200ok-ch/organice]] - An implementation of Org mode without the dependency of Emacs - built for mobile and desktop browsers
 - ## [[2022-01-10 Monday]]
-	- [[github.com/AlexPl292/IdeaVim-EasyMotion]] - EasyMotion emulation plugin for IdeaVim
 	- [[github.com/skylot/jadx]] - Dex to Java decompiler
 - ## [[2022-01-06 Thursday]]
 	- [[github.com/DioxusLabs/dioxus]] - Fullstack app framework for web, desktop, and mobile.
@@ -5148,7 +5143,6 @@ updateTime:: 12/21/2026, 7:03:28 AM
 	- [[github.com/runcat-dev/RunCat365]] - A cute running cat animation on your windows taskbar.
 	- [[github.com/swc-project/swc]] - Rust-based platform for the Web
 - ## [[2021-11-14 Sunday]]
-	- [[github.com/njmbuilds/jog]] - Simple script to print the last 10 commands you ran in the current directory
 	- [[github.com/zfl9/chinadns-ng]] - chinadns 重构增强版，支持域名分流、ipset/nftset、UDP/TCP/DoT
 - ## [[2021-11-13 Saturday]]
 	- [[github.com/commaai/openpilot]] - openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.
@@ -5229,14 +5223,11 @@ updateTime:: 12/21/2026, 7:03:28 AM
 - ## [[2021-09-10 Friday]]
 	- [[github.com/rclone/rclone]] - "rsync for cloud storage" - Google Drive, S3, Dropbox, Backblaze B2, One Drive, Swift, Hubic, Wasabi, Google Cloud Storage, Azure Blob, Azure Files, Yandex Files
 - ## [[2021-09-07 Tuesday]]
-	- [[github.com/fabrizioschiavi/pragmatapro]] - PragmataPro font is designed to help pros to work better
 	- [[github.com/JoosepAlviste/dotfiles]] - My dotfiles for Neovim, Kitty terminal, Zsh, and a few other things.
 	- [[github.com/kmonad/kmonad]] - An advanced keyboard manager
 	- [[github.com/react/react]] - The library for web and native user interfaces.
 - ## [[2021-09-05 Sunday]]
 	- [[github.com/pulumi/pulumi]] - Pulumi - Infrastructure as Code in any programming language 🚀
-- ## [[2021-08-31 Tuesday]]
-	- [[github.com/QingdaoU/OnlineJudge]] - Open source online judge based on Vue, Django and Docker. | 青岛大学开源 Online Judge | QQ群 496710125 | admin@qduoj.com
 - ## [[2021-08-30 Monday]]
 	- [[github.com/lhr0909/mcd-order-bot]] - A Siri Bot that can order food for you. 可以点外卖的Siri聊天机器人。
 - ## [[2021-08-29 Sunday]]
@@ -5753,7 +5744,6 @@ updateTime:: 12/21/2026, 7:03:28 AM
 - ## [[2018-04-13 Friday]]
 	- [[github.com/binarywang/WxJava]] - 微信开发 Java SDK ，支持包括微信支付，开放平台，小程序，企业微信，视频号，公众号等的后端开发
 - ## [[2018-04-12 Thursday]]
-	- [[github.com/ityouknow/awesome-spring-boot]] - Spring Boot Resources
 	- [[github.com/lenve/vhr]] - 微人事是一个前后端分离的人力资源管理系统，项目采用SpringBoot+Vue开发。
 - ## [[2018-04-07 Saturday]]
 	- [[github.com/google/styleguide]] - Style guides for Google-originated open-source projects
@@ -5933,11 +5923,9 @@ updateTime:: 12/21/2026, 7:03:28 AM
 - ## [[2017-05-17 Wednesday]]
 	- [[github.com/cbeust/kobalt]] - A Kotlin-based build system for the JVM.
 - ## [[2017-05-16 Tuesday]]
-	- [[github.com/crazycodeboy/RNStudyNotes]] - React Native 研究与实践
 	- [[github.com/H-Viewer-Sites/Index]] - All sites for H-Viewer
 	- [[github.com/ihsanbal/LoggingInterceptor]] - An OkHttp interceptor which has pretty logger for request and response. +Mock support
 	- [[github.com/jacoco/jacoco]] - :microscope: Java Code Coverage Library
-	- [[github.com/poria-cat/RNBook]] - 《React Native small book》
 	- [[github.com/react-navigation/react-navigation]] - Routing and navigation for React Native and Web apps
 - ## [[2017-05-13 Saturday]]
 	- [[github.com/JoaquimLey/avenging]] - MVP pattern example on Android: no Dagger or RxJava example
