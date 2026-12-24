@@ -2,8 +2,11 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/24/2026, 8:00:09 AM
+updateTime:: 12/25/2026, 7:56:28 AM
 
+- ## [[2026-12-24 Thursday]]
+	- [[github.com/reorx/vibench]] - Superchange your agentic coding workflow.
+	- [[github.com/vibe-cafe/vibe-usage]] - Token 使用量统计工具（CLI）
 - ## [[2026-12-22 Tuesday]]
 	- [[github.com/Skyearn/BLEUnlock]] - Lock/unlock your Mac with your iPhone, Apple Watch, or any other Bluetooth LE devices
 - ## [[2026-12-21 Monday]]
@@ -109,7 +112,7 @@ updateTime:: 12/24/2026, 8:00:09 AM
 - ## [[2026-11-18 Wednesday]]
 	- [[github.com/EEliberto/SurgeRelay-macOS]] - 在 Mac 上管理、转换、编辑或分发 Surge 模块，通过固定订阅地址让 iPhone、iPad、Apple TV 和 Mac 等多款设备保持同步。
 	- [[github.com/hzeller/timg]] - A terminal image and video viewer.
-	- [[github.com/Zleap-AI/SAG-Wiki]] - A lightweight knowledge base for people and agents, with ultra fast indexing and most precise retrieval.
+	- [[github.com/Zleap-AI/SAG-Wiki]] - A free, open-source platform for managing knowledge locally
 - ## [[2026-11-17 Tuesday]]
 	- [[github.com/arcboxlabs/arcbox]] - Run AI agents on real and isolated machines — own kernel, filesystem, and network — with <100ms boot. Local first, OCI compatible, pure Rust.
 	- [[github.com/groundwater/GhostVM]] - No Description Yet.
@@ -292,7 +295,7 @@ updateTime:: 12/24/2026, 8:00:09 AM
 - ## [[2026-09-11 Friday]]
 	- [[github.com/OtoDock/oto-dock]] - The self-hosted platform for your company's AI agents. Your team builds them on Claude Code, Codex or local models, and they work in chats, on schedules, on the phone and on your own machines.
 - ## [[2026-09-10 Thursday]]
-	- [[github.com/open-free-llm-api/awesome-freellm-apis]] - 134+ free LLM APIs & AI API keys from 40+ providers. Google Gemini, NVIDIA NIM, Groq, OpenRouter & more. One-click setup for Claude Code, Cursor and Codex.
+	- [[github.com/open-free-llm-api/awesome-freellm-apis]] - 296+ free LLM APIs & free API keys from 21 providers — synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM, Groq, OpenRouter. One-click setup for Claude Code, Cursor, Codex & OpenCode.
 - ## [[2026-09-09 Wednesday]]
 	- [[github.com/omacom/try-omarchy]] - Run Omarchy on MacOS without any setup.
 - ## [[2026-09-08 Tuesday]]
@@ -794,7 +797,7 @@ updateTime:: 12/24/2026, 8:00:09 AM
 	- [[github.com/lzhgus/Capso]] - Open-source screenshot and screen recording for macOS. The free, native alternative to CleanShot X. Built with Swift 6.0 and SwiftUI.
 	- [[github.com/mitsuhiko/agent-stuff]] - These are commands I use with agents, mostly Claude
 	- [[github.com/paperclipai/paperclip]] - The open-source app everyone uses to manage agents at work
-	- [[github.com/TableProApp/TablePro]] - Free, open-source native database client for macOS, Linux, iPhone and iPad.
+	- [[github.com/TableProApp/TablePro]] - Free, open-source native database client for macOS, Windows, Linux, iPhone and iPad.
 - ## [[2026-04-20 Monday]]
 	- [[github.com/gordonmurray/firnflow]] - The cost efficiency of S3 with the speed of local RAM. A multi-tenant vector and full-text search engine featuring a tiered RAM -> NVMe -> S3 architecture for microsecond latency on   top of object storage
 - ## [[2026-04-19 Sunday]]
@@ -839,7 +842,7 @@ updateTime:: 12/24/2026, 8:00:09 AM
 - ## [[2026-04-08 Wednesday]]
 	- [[github.com/career-ops-hq/career-ops]] - Open-source AI job search agent and job finder with a shared map of who's hiring: millions of job postings from tens of thousands of companies. Scores each job 1-5 against your CV, tailors an ATS-friendly resume and cover letter, preps interviews and tracks applications. You press Submit. Runs locally in Claude Code, Codex and other AI CLIs.
 	- [[github.com/helixnow/deep-student]] - An open-source, local-first AI learning workbench
-	- [[github.com/HKUDS/DeepTutor]] - DeepTutor: Lifelong Personalized Tutoring. Open-Source Docs: https://deeptutor.info
+	- [[github.com/HKUDS/DeepTutor]] - DeepTutor: Lifelong Personalized Tutoring. Open-Source Home: https://deeptutor.info
 	- [[github.com/HKUDS/nanobot]] - Your lightweight open-source personal agent.
 	- [[github.com/KKKKhazix/khazix-skills]] - 数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents
 	- [[github.com/lfnovo/open-notebook]] - An Open Source implementation of Notebook LM with more flexibility and features
@@ -1188,7 +1191,7 @@ updateTime:: 12/24/2026, 8:00:09 AM
 	- [[github.com/MemTensor/MemOS]] - Self-evolving memory OS for LLM & AI Agents: ultra-persistent memory, hybrid-retrieval, and cross-task skill reuse, with 35.24% token savings and DeepSeek Harness support.
 	- [[github.com/soto-project/soto]] - Swift SDK for AWS that works on Linux, macOS and iOS
 - ## [[2026-01-20 Tuesday]]
-	- [[github.com/different-ai/openwork]] - The open-source alternative to Claude Cowork (powered by opencode)
+	- [[github.com/different-ai/openwork]] - The open-source alternative to Anthropic Work Suite (Claude Cowork, Duet, Claude Tag)
 	- [[github.com/nostacks/ekphos]] - A lightweight, fast, terminal-based markdown research tool inspired by Obsidian
 	- [[github.com/vercel-labs/just-bash]] - Bash for Agents
 - ## [[2026-01-19 Monday]]
@@ -1243,7 +1246,7 @@ updateTime:: 12/24/2026, 8:00:09 AM
 	- [[github.com/astubenbord/paperless-mobile]] - An (almost) fully fledged mobile paperless client.
 	- [[github.com/charmbracelet/crush]] - Glamourous agentic coding for all 💘
 	- [[github.com/GodKratos/temporary-containers]] - Firefox Add-on that lets you open automatically managed disposable containers
-	- [[github.com/wshobson/agents]] - Plugins, agents, skills, and commands for Claude Code, Codex CLI, Cursor, OpenCode, Antigravity CLI, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
+	- [[github.com/wshobson/agents]] - Marketplace of plugins, agents, skills, and commands for Claude Code, Codex, Cursor, OpenCode, Antigravity, GitHub Copilot, and Pi, written once in Markdown and adapted to each tool by generators with validation and evals.
 - ## [[2026-01-10 Saturday]]
 	- [[github.com/MiroMindAI/MiroThinker]] - MiroThinker is a deep research agent optimized for complex research and prediction tasks. Our latest models, MiroThinker-1.7, achieves 74.0 and 75.3 on the BrowseComp and BrowseComp Zh, respectively.
 - ## [[2026-01-09 Friday]]
@@ -2002,7 +2005,7 @@ updateTime:: 12/24/2026, 8:00:09 AM
 	- [[github.com/grafana/alloy]] - OpenTelemetry Collector distribution with programmable pipelines
 	- [[github.com/iib0011/omni-tools]] - Self-hosted collection of powerful web-based tools for everyday tasks. No ads, no tracking, just fast, accessible utilities right from your browser!
 	- [[github.com/run-llama/llama_index]] - LlamaIndex is the document processing platform for AI
-	- [[github.com/topoteretes/cognee]] - Cognee is the open-source agent memory SDK. Give your AI agents persistent long-term for free
+	- [[github.com/topoteretes/cognee]] - Cognee: AI Memory for Agents
 - ## [[2025-06-06 Friday]]
 	- [[github.com/HypothesisWorks/hypothesis]] - The property-based testing library for Python
 	- [[github.com/pytest-dev/pytest]] - The pytest framework makes it easy to write small tests, yet scales to support complex functional testing
@@ -2120,7 +2123,7 @@ updateTime:: 12/24/2026, 8:00:09 AM
 - ## [[2025-04-30 Wednesday]]
 	- [[github.com/krillinai/OpenCreator]] - Formerly KrillinAI, VideoTranslation and Dubbing Tool for 120+ Languages. Open-source AI workspace for creators, powered by Codex. Video downloader, video translation, create videos, images, audios, and edits with Agents in one place. For your Social Media like YouTube, TikTok, Instagram, etc.
 - ## [[2025-04-29 Tuesday]]
-	- [[github.com/CodeWebChat/CWC]] - Blazing fast AI coding
+	- [[github.com/CodeWebChat/CWC]] - Blazing fast coder
 	- [[github.com/taskforcesh/bullmq]] - BullMQ - Message Queue and Batch processing for NodeJS, Python, .NET, Elixir, Rust, PHP and Golang based on Redis or PostgreSQL
 	- [[github.com/upstash/context7]] - Context7 Platform -- Up-to-date docs for AI agents
 - ## [[2025-04-28 Monday]]
@@ -2354,7 +2357,7 @@ updateTime:: 12/24/2026, 8:00:09 AM
 - ## [[2025-02-17 Monday]]
 	- [[github.com/zhaochunqi/markdown-to-outline]] - Converts Markdown content to an outline format.
 - ## [[2025-02-16 Sunday]]
-	- [[github.com/CherryHQ/cherry-studio]] - Your AI workspace for models, agents, and productivity.
+	- [[github.com/CherryHQ/cherry-studio]] - Open-source AI workspace for multi-model chat and workflow automation. Build AI agents with Skills, MCP, and computer use.
 	- [[github.com/v2fly/v2ray-core]] - A platform for building proxies to bypass network restrictions.
 - ## [[2025-02-14 Friday]]
 	- [[github.com/atlassian/pragmatic-drag-and-drop]] - Fast drag and drop for any experience on any tech stack
@@ -2572,7 +2575,7 @@ updateTime:: 12/24/2026, 8:00:09 AM
 	- [[github.com/Nutlope/logocreator]] - A free + OSS logo generator powered by Flux on Together AI
 	- [[github.com/RaJiska/terraform-aws-fck-nat]] - Terraform module for fck-nat
 - ## [[2024-12-23 Monday]]
-	- [[github.com/getumbrel/umbrel]] - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 300 apps in the Umbrel App Store.
+	- [[github.com/getumbrel/umbrel]] - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store.
 	- [[github.com/NilsIrl/dockerc]] - container image to single executable compiler
 	- [[github.com/NixOS/nixfmt]] - The official formatter for Nix code
 - ## [[2024-12-22 Sunday]]
@@ -3631,7 +3634,7 @@ updateTime:: 12/24/2026, 8:00:09 AM
 	- [[github.com/webserver-llc/angie]] - Angie - drop-in replacement for nginx
 - ## [[2024-02-16 Friday]]
 	- [[github.com/anchore/grype]] - A vulnerability scanner for container images and filesystems
-	- [[github.com/litestar-org/litestar]] - Light, flexible and extensible ASGI framework | Built to scale
+	- [[github.com/litestar-org/litestar]] - the light, flexible, and extensible ASGI framework built to scale
 	- [[github.com/psf/black]] - The uncompromising Python code formatter
 	- [[github.com/refinedev/refine]] - A React Framework for building  internal tools, admin panels, dashboards & B2B apps with unmatched flexibility.
 - ## [[2024-02-15 Thursday]]
@@ -4658,7 +4661,7 @@ updateTime:: 12/24/2026, 8:00:09 AM
 	- [[github.com/zhaohongxuan/obsidian-weread-plugin]] - Obsidian Weread Plugin is a plugin to sync Weread(微信读书) hightlights and annotations into your Obsidian Vault.
 - ## [[2023-08-04 Friday]]
 	- [[github.com/lm-sys/FastChat]] - An open platform for training, serving, and evaluating large language models. Release repo for Vicuna and Chatbot Arena.
-	- [[github.com/lollipopkit/ServerBox]] - ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.
+	- [[github.com/lollipopkit/ServerBox]] - 💚 ServerBox — Cross-platform server monitor & management app (SSH/Mosh, SFTP, Docker/Podman, Proxmox VE, BMC, AI Agent, and more) with self-hosted web Monitor, in Flutter & Rust.
 	- [[github.com/upptime/upptime]] - ⬆️ GitHub Actions uptime monitor & status page by @AnandChowdhary
 - ## [[2023-08-03 Thursday]]
 	- [[github.com/bobrofon/easysshfs]] - SSHFS for Android
