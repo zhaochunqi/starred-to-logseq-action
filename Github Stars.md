@@ -2,7 +2,7 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/23/2026, 8:09:57 AM
+updateTime:: 12/24/2026, 8:00:09 AM
 
 - ## [[2026-12-22 Tuesday]]
 	- [[github.com/Skyearn/BLEUnlock]] - Lock/unlock your Mac with your iPhone, Apple Watch, or any other Bluetooth LE devices
@@ -120,7 +120,7 @@ updateTime:: 12/23/2026, 8:09:57 AM
 	- [[github.com/dream-num/univer]] - Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
 	- [[github.com/google-labs-code/stitch-skills]] - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 	- [[github.com/GoogleChrome/modern-web-guidance]] - Keep your coding agent up to date with the latest web best practices
-	- [[github.com/libracoder/kiri]] - Small, fast containers on macOS, Windows and Linux, plus free public links to share what your containers
+	- [[github.com/libracoder/kiri]] - Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers
 	- [[github.com/omnigent-ai/omnigent]] - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 	- [[github.com/pinche-team/rules]] - Surge rules
 	- [[github.com/Tencent/LoopForge]] - Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
@@ -619,7 +619,7 @@ updateTime:: 12/23/2026, 8:09:57 AM
 	- [[github.com/altcha-org/altcha]] - GDPR, WCAG 2.2 AA, and EAA compliant, self-hosted CAPTCHA alternative with PoW mechanism.
 	- [[github.com/BerriAI/terraform-provider-litellm]] - litellm terraform provider
 	- [[github.com/CompassMB/MBCompass]] - Modern FOSS Compass and Navigation app without Ads, IAP or Tracking
-	- [[github.com/open-gsd/gsd-core]] - Git. Ship. Done - Core
+	- [[github.com/open-gsd/gsd-core]] - Spec-driven workflow that takes AI coding agents from plan to verified ship. Claude Code and other runtimes.
 	- [[github.com/vorpus/performativeUI]] - No Description Yet.
 - ## [[2026-06-11 Thursday]]
 	- [[github.com/hindsightai/hindsight]] - Hindsight: Agent Memory That Learns
@@ -1433,7 +1433,7 @@ updateTime:: 12/23/2026, 8:09:57 AM
 	- [[github.com/MoonTechLab/LunaTV]] - 本项目采用 CC BY-NC-SA 协议，禁止任何商业化行为，任何衍生项目必须保留本项目地址并以相同协议开源
 	- [[github.com/oxidecomputer/hubris]] - A lightweight, memory-protected, message-passing kernel for deeply embedded systems.
 - ## [[2025-12-12 Friday]]
-	- [[github.com/commit-check/commit-check]] - Catch bad commits, human or AI. Commit policy as code: messages, branch names, authors, sign-offs, tags, files and AI attribution, from one config file.
+	- [[github.com/commit-check/commit-check]] - Linter for commit messages, branch names, authors and AI attribution. Runs as a pre-commit hook, in GitHub Actions, GitLab CI and Bitbucket Pipelines.
 	- [[github.com/conventional-branch/conventional-branch]] - A specification for Git branch names — <type>/<description>, human-readable and machine-parseable. Ships a machine-readable spec, JSON Schema, and conformance fixtures.
 	- [[github.com/lucide-icons/lucide]] - Beautiful & consistent icon toolkit made by the community. Lucide is an open-source icon library that provides 2000+ vector (svg) files for displaying icons and symbols in digital and non-digital projects.
 	- [[github.com/sharkdp/hyperfine]] - A command-line benchmarking tool
@@ -3034,7 +3034,7 @@ updateTime:: 12/23/2026, 8:09:57 AM
 - ## [[2024-07-22 Monday]]
 	- [[github.com/ateliertriay/bricolage]] - Bricolage Grotesque is an expressive variable font with weight, width and optical size axis
 - ## [[2024-07-21 Sunday]]
-	- [[github.com/siderolabs/talos]] - Talos Linux is a modern Linux distribution built for Kubernetes.
+	- [[github.com/siderolabs/talos]] - Talos Linux is a secure, immutable, minimal OS for Kubernetes, virtual machines, and containers.
 - ## [[2024-07-20 Saturday]]
 	- [[github.com/appvia/terranetes-controller]] - The terranetes controller manages the lifecycle of an OpenTofu or Terraform resource, allowing developers to self-serve dependencies in a controlled manner.
 	- [[github.com/CorrectRoadH/logseq-gallery]] - a Logseq plugin offering gallery view for result of page query.
@@ -4641,7 +4641,7 @@ updateTime:: 12/23/2026, 8:09:57 AM
 	- [[github.com/redhat-gpte-devopsautomation/reference]] - No Description Yet.
 	- [[github.com/xorbitsai/inference]] - Open-source inference platform for language, vision, embedding, reranking, image, audio, video, decision, and 3D models. Deploy with multiple engines across heterogeneous hardware, from a laptop to a distributed cluster. Serve models through OpenAI-compatible APIs.
 - ## [[2023-08-07 Monday]]
-	- [[github.com/advplyr/audiobookshelf]] - Self-hosted audiobook and podcast server
+	- [[github.com/audiobookshelf/audiobookshelf]] - Self-hosted audiobook and podcast server
 	- [[github.com/meta/zstd]] - Zstandard - Fast real-time compression algorithm
 - ## [[2023-08-06 Sunday]]
 	- [[github.com/aws/karpenter-provider-aws]] - Karpenter is a Kubernetes Node Autoscaler built for flexibility, performance, and simplicity.
