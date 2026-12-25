@@ -2,8 +2,13 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/25/2026, 7:56:28 AM
+updateTime:: 12/26/2026, 7:43:49 AM
 
+- ## [[2026-12-25 Friday]]
+	- [[github.com/blue-idea/linkit]] - AI bookmark manager for desktop — local-first, offline, read-it-later and PKM tool with AI summaries, semantic search, knowledge graph, and free self-hosted sync. 100% free, no paywalls, no ads.
+	- [[github.com/chuspeeism/dashi-taskboard]] - 现代化可灵活嵌入的任务面板，支持 Codex、DeepSeek Harness
+	- [[github.com/jazzenchen/agent-hud-open]] - A HUD for Claude Code, Codex and 25 more coding agents. Know your quotas, tokens and sessions at a glance, answer requests and jump back in one click. On Mac, Windows and Linux, your phone and your watch.
+	- [[github.com/yetone/alma]] - AI agent harness and the GUI client for herdr on macOS, Windows, Linux, iPhone and Android
 - ## [[2026-12-24 Thursday]]
 	- [[github.com/reorx/vibench]] - Superchange your agentic coding workflow.
 	- [[github.com/vibe-cafe/vibe-usage]] - Token 使用量统计工具（CLI）
@@ -169,7 +174,7 @@ updateTime:: 12/25/2026, 7:56:28 AM
 	- [[github.com/ospfranco/sol]] - MacOS launcher & command palette
 	- [[github.com/vercel-labs/agent-desktop]] - Computer use CLI for AI agents
 - ## [[2026-10-30 Friday]]
-	- [[github.com/zeabur-oss/zeabur]] - Deploy apps on your own server from Git, Docker Compose or an app template. Runs on Kubernetes.
+	- [[github.com/zeabur-oss/zeabur]] - Let AI deploy to your own servers, no DevOps team required. See what changed, find out why a service fails, and roll back.
 - ## [[2026-10-29 Thursday]]
 	- [[github.com/alvinunreal/oh-my-opencode-slim]] - Lean, fine tuned Opencode multi agent suite · Mix any models · Auto delegate tasks
 	- [[github.com/larashero3-dotcom/lieflat-less-ai-tone]] - 一个基于 520 万字语料统计的去 AI 味 skill · An AI-tone removal skill grounded in a 5.2-million-character corpus study
@@ -336,7 +341,7 @@ updateTime:: 12/25/2026, 7:56:28 AM
 	- [[github.com/kserve/kserve]] - Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes
 - ## [[2026-08-26 Wednesday]]
 	- [[github.com/foqos-community/foqos]] - Foqos allows you to lock apps behind the tap of a NFC tag or scan of a QR code. Free and open source alternative to Brick, Opal, ScreenZen, Unpluq, Scrolly, Blok and more!
-	- [[github.com/getkern/kern]] - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows.
+	- [[github.com/getkern/kern]] - Rootless, daemonless runtime for containers, AI agent sandboxes and isolated browsers. Kern Browser: talk or type, and the AI you choose works in a sandboxed browser. Linux, macOS, Windows. Cloud: https://kern.run
 	- [[github.com/typecho/typecho]] - A PHP Blogging Platform. Simple and Powerful.
 - ## [[2026-08-25 Tuesday]]
 	- [[github.com/fayazara/Screendrop]] - A beautiful screenshot + screen recording + Loom alternative - all native, self hostable and free.
@@ -2317,7 +2322,7 @@ updateTime:: 12/25/2026, 7:56:28 AM
 - ## [[2025-02-27 Thursday]]
 	- [[github.com/browserslist/browserslist]] - 🦔 Share target browsers between different front-end tools, like Autoprefixer, Stylelint and babel-preset-env
 	- [[github.com/chanhx/crabviz]] - Generate interactive call graphs for various languages
-	- [[github.com/ldlywt/IdeaMemo]] - A Beautiful Memo App written with Jetpack Compose.        开源Android闪念笔记App。https://workbuddy.link/p/FhIkJvWNrQ8TEsw5YEBl5A
+	- [[github.com/ldlywt/IdeaMemo]] - A Beautiful Memo App written with Jetpack Compose.        开源Android闪念笔记App。https://ldlywt.github.io/
 - ## [[2025-02-26 Wednesday]]
 	- [[github.com/ad-m/github-push-action]] - GitHub actions to push back to repository eg. updated code
 	- [[github.com/josephschmitt/zide]] - Group of configuration files and scripts to create an IDE-like experience in zellij
@@ -2544,7 +2549,7 @@ updateTime:: 12/25/2026, 7:56:28 AM
 	- [[github.com/yaolifeng0629/Awesome-independent-tools]] - 收录独立开发、AI出海领域最新、最实用的工具与资源（Build Faster with Better Tools）
 - ## [[2024-12-29 Sunday]]
 	- [[github.com/134130/intellij-mise]] - mise-en-place JetBrain's IntelliJ platform supports
-	- [[github.com/browser-use/browser-use]] - Stealth browser infrastructure for AI agents. 90.5% through bot walls on Stealth Bench V2, ＃1 of 7.
+	- [[github.com/browser-use/browser-use]] - Stealth browser infrastructure for AI agents.
 	- [[github.com/ghostty-org/ghostty]] - 👻 Ghostty is a fast, feature-rich, and cross-platform terminal emulator that uses platform-native UI and GPU acceleration.
 	- [[github.com/statping-ng/statping-ng]] - An updated drop-in for statping. A Status Page for monitoring your websites and applications with beautiful graphs, analytics, and plugins. Run on any type of environment.
 	- [[github.com/VSCodeVim/Vim]] - :star: Vim for Visual Studio Code
@@ -3144,7 +3149,7 @@ updateTime:: 12/25/2026, 7:56:28 AM
 	- [[github.com/insidegui/WWDC]] - The unofficial WWDC app for macOS
 	- [[github.com/marmot-z/baicizhan-helper]] - baicizhan chromium browser extension
 	- [[github.com/neomutt/neomutt]] - ✉️ Teaching an Old Dog New Tricks -- IRC: ＃neomutt on irc.libera.chat
-	- [[github.com/renmu123/biliLive-tools]] - 直播一站式处理工具，支持直播录制&视频处理&弹幕处理&录播姬自动上传
+	- [[github.com/renmu123/biliLive-tools]] - 直播一站式处理工具，支持直播录制&视频处理&弹幕处理&录播姬自动上传 #Archived
 	- [[github.com/serhii-londar/open-source-mac-os-apps]] - 🚀 Awesome list of open source applications for macOS. https://serhii-londar.github.io/open-source-mac-os-apps https://t.me/s/opensourcemacosapps
 	- [[github.com/theowenyoung/markdownload]] - A Firefox and Google Chrome extension to clip websites and download them into a readable markdown file.
 	- [[github.com/twikoojs/twikoo]] - 💬 一个简洁、安全、免费的静态网站评论系统 | A simple, safe, free comment system.
@@ -3610,7 +3615,7 @@ updateTime:: 12/25/2026, 7:56:28 AM
 	- [[github.com/wasp-lang/wasp]] - The batteries-included full-stack framework for the AI era. Develop JS/TS web apps (React, Node.js, and Prisma) using declarative code that abstracts away complex full-stack features like auth, background jobs, RPC, email sending, end-to-end type safety, single-command deployment, and more.
 	- [[github.com/withastro/starlight]] - 🌟 Build beautiful, accessible, high-performance documentation websites with Astro
 - ## [[2024-02-24 Saturday]]
-	- [[github.com/spider-rs/spider]] - Web crawler and scraper in Rust. The engine behind Spider Cloud.
+	- [[github.com/spider-rs/spider]] - Web crawler and scraper in Rust.
 - ## [[2024-02-22 Thursday]]
 	- [[github.com/wasp-lang/open-saas]] - A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.
 	- [[github.com/weijunext/indie-hacker-tools]] - 收录独立开发者出海技术栈和工具
@@ -3917,7 +3922,7 @@ updateTime:: 12/25/2026, 7:56:28 AM
 	- [[github.com/youzan/vant]] - A lightweight, customizable Vue UI library for mobile web apps.
 - ## [[2023-12-12 Tuesday]]
 	- [[github.com/awesome-assistants/awesome-assistants]] - A curated list of awesome AI assistants. Example Telegram bot with all these assistants can be tested on the link below.
-	- [[github.com/databendlabs/databend]] - Data Agent Ready Warehouse : One for  Analytics, Search, AI, Python Sandbox.  — rebuilt from scratch. Unified architecture on your S3.
+	- [[github.com/databendlabs/databend]] - Data Agent Ready Warehouse : One for  Analytics, Search, Agent.  — rebuilt from scratch. Unified architecture on your S3.
 	- [[github.com/Leantime/leantime]] - Leantime is a goals focused project management system for non-project managers. Building with ADHD, Autism, and dyslexia in mind.
 	- [[github.com/m3db/m3]] - M3 monorepo - Distributed TSDB, Aggregator and Query Engine, Prometheus Sidecar, Graphite Compatible, Metrics Platform
 	- [[github.com/Mintplex-Labs/anything-llm]] - Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience
@@ -4325,7 +4330,7 @@ updateTime:: 12/25/2026, 7:56:28 AM
 	- [[github.com/meta/docusaurus]] - Easy to maintain open source documentation websites.
 	- [[github.com/mvdan/sh]] - A shell parser, formatter, and interpreter with bash and zsh support; includes shfmt
 	- [[github.com/namjaejeon/ksmbd]] - ksmbd kernel server(SMB/CIFS server)
-	- [[github.com/paperless-ngx/paperless-ngx]] - A community-supported supercharged document management system: scan, index and archive all your documents
+	- [[github.com/paperless-ngx/paperless-ngx]] - A community-supported open-source document management system: scan, index and archive all your documents
 	- [[github.com/zotero/zotero-connectors]] - Chrome, Firefox, Edge, and Safari extensions for Zotero
 - ## [[2023-10-02 Monday]]
 	- [[github.com/leptos-rs/leptos]] - Build fast web applications with Rust.
