@@ -2,8 +2,16 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/26/2026, 7:43:49 AM
+updateTime:: 12/27/2026, 7:20:10 AM
 
+- ## [[2026-12-27 Sunday]]
+	- [[github.com/dbachelder/pi-btw]] - No Description Yet.
+	- [[github.com/karinushka/paneru]] - A sliding, tiling window manager for MacOS.
+	- [[github.com/tmandry/glide]] - A tiling window manager for macOS
+- ## [[2026-12-26 Saturday]]
+	- [[github.com/ihor-sokoliuk/mcp-searxng]] - Private web search for AI assistants via SearXNG — supports Claude, Cursor, and any MCP client
+	- [[github.com/johnste/finicky]] - A macOS app for customizing which browser to start
+	- [[github.com/max-sixty/worktrunk]] - Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows
 - ## [[2026-12-25 Friday]]
 	- [[github.com/blue-idea/linkit]] - AI bookmark manager for desktop — local-first, offline, read-it-later and PKM tool with AI summaries, semantic search, knowledge graph, and free self-hosted sync. 100% free, no paywalls, no ads.
 	- [[github.com/chuspeeism/dashi-taskboard]] - 现代化可灵活嵌入的任务面板，支持 Codex、DeepSeek Harness
@@ -128,7 +136,7 @@ updateTime:: 12/26/2026, 7:43:49 AM
 	- [[github.com/dream-num/univer]] - Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
 	- [[github.com/google-labs-code/stitch-skills]] - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 	- [[github.com/GoogleChrome/modern-web-guidance]] - Keep your coding agent up to date with the latest web best practices
-	- [[github.com/libracoder/kiri]] - Small, fast containers on macOS, Windows and Linux, plus free public links to share your containers
+	- [[github.com/libracoder/kiri]] - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
 	- [[github.com/omnigent-ai/omnigent]] - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 	- [[github.com/pinche-team/rules]] - Surge rules
 	- [[github.com/Tencent/LoopForge]] - Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
@@ -523,7 +531,7 @@ updateTime:: 12/26/2026, 7:43:49 AM
 - ## [[2026-07-15 Wednesday]]
 	- [[github.com/atuinsh/atuin-ai]] - A microharness for your shell
 	- [[github.com/bramble-sh/bramble]] - Local-first password manager with direct device-to-device sync
-	- [[github.com/leandrocp/lumis]] - One highlighter, 8 runtimes. Powered by Tree-sitter and Neovim themes.
+	- [[github.com/leandrocp/lumis]] - One syntax highlighter, 8 runtimes. Powered by Tree-sitter and Neovim themes.
 	- [[github.com/mactools-app/MacTools]] - A free and open-source collection of native macOS menu bar tools.
 	- [[github.com/maimemo/SSP-MMC]] - A Stochastic Shortest Path Algorithm for Optimizing Spaced Repetition Scheduling
 	- [[github.com/ReScienceLab/opc-skills]] - Agent Skills for Solopreneurs
@@ -1328,7 +1336,6 @@ updateTime:: 12/26/2026, 7:43:49 AM
 	- [[github.com/SideCloudGroup/BetterForward]] - Designed for better message forwarding in Telegram.
 - ## [[2026-01-01 Thursday]]
 	- [[github.com/github/git-sizer]] - Compute various size metrics for a Git repository, flagging those that might cause problems
-	- [[github.com/max-sixty/worktrunk]] - Worktrunk is a CLI for Git worktree management, designed for parallel AI agent workflows
 - ## [[2025-12-31 Wednesday]]
 	- [[github.com/FreeU-group/FreeTodo]] - Auto-Manage Your Personal Task Context with AI.
 	- [[github.com/jnsahaj/lumen]] - Beautiful git diff viewer, generate commits with AI, get summary of changes, all from the CLI
@@ -2322,7 +2329,7 @@ updateTime:: 12/26/2026, 7:43:49 AM
 - ## [[2025-02-27 Thursday]]
 	- [[github.com/browserslist/browserslist]] - 🦔 Share target browsers between different front-end tools, like Autoprefixer, Stylelint and babel-preset-env
 	- [[github.com/chanhx/crabviz]] - Generate interactive call graphs for various languages
-	- [[github.com/ldlywt/IdeaMemo]] - A Beautiful Memo App written with Jetpack Compose.        开源Android闪念笔记App。https://ldlywt.github.io/
+	- [[github.com/ldlywt/IdeaMemo]] - A privacy-first, lightweight card-notes app — organize thoughts with ＃tags, mix text, images, voice and Markdown, and keep your data on your own device.
 - ## [[2025-02-26 Wednesday]]
 	- [[github.com/ad-m/github-push-action]] - GitHub actions to push back to repository eg. updated code
 	- [[github.com/josephschmitt/zide]] - Group of configuration files and scripts to create an IDE-like experience in zellij
@@ -2540,7 +2547,7 @@ updateTime:: 12/26/2026, 7:43:49 AM
 - ## [[2024-12-31 Tuesday]]
 	- [[github.com/anhao/duckduckgo-ai]] - Deploy free DuckDuckGO AI in Cloudflare Worker.
 	- [[github.com/ARC-MX/sgcc_electricity_new]] - HomeAssistant 国家电网电费查询
-	- [[github.com/Hammerspoon/hammerspoon]] - Staggeringly powerful macOS desktop automation with Lua
+	- [[github.com/Hammerspoon/hammerspoon]] - Staggeringly powerful macOS desktop automation with Lua #Archived
 	- [[github.com/vitodeploy/vito]] - Free and Self-Hosted  Server Management Tool
 	- [[github.com/zarf-dev/zarf]] - The Airgap Native Package Manager for Kubernetes
 - ## [[2024-12-30 Monday]]
@@ -2690,7 +2697,7 @@ updateTime:: 12/26/2026, 7:43:49 AM
 	- [[github.com/subnova/aws-codepipeline-ccxml]] - CCTray XML Feed for AWS CodePipeline
 - ## [[2024-11-13 Wednesday]]
 	- [[github.com/cococonscious/koji]] - 🦊 An interactive CLI for creating conventional commits.
-	- [[github.com/jsdom/jsdom]] - A JavaScript implementation of various web standards, for use with Node.js
+	- [[github.com/jsdom/jsdom]] - A JavaScript implementation of many parts of a web browser engine, for use with Node.js
 - ## [[2024-11-12 Tuesday]]
 	- [[github.com/vercel/chatbot]] - A full-featured, hackable Next.js AI chatbot built by Vercel
 - ## [[2024-11-11 Monday]]
@@ -3239,7 +3246,7 @@ updateTime:: 12/26/2026, 7:43:49 AM
 - ## [[2024-06-11 Tuesday]]
 	- [[github.com/deezertidal/Surge_Module]] - Surge模块 脚本 module sgmodule 面板 规则 分流 破解 解锁
 	- [[github.com/glushchenko/fsnotes]] - Fast Markdown note-taking app for Mac and iPhone
-	- [[github.com/Gogh-Co/Gogh]] - Gogh is a collection of color schemes for various terminal emulators, including Gnome Terminal, Pantheon Terminal, Tilix, and XFCE4 Terminal also compatible with iTerm on macOS. (https://gogh-co.github.io/Gogh/)
+	- [[github.com/Gogh-Co/Gogh]] - Color schemes for terminal emulators on Linux and macOS, including GNOME Terminal, Konsole, Alacritty, kitty, Ghostty, WezTerm and iTerm2. Browse them at https://gogh.website/
 	- [[github.com/jupyterlite/jupyterlite]] - Wasm powered Jupyter running in the browser 💡
 	- [[github.com/karakeep-app/karakeep]] - A self-hostable bookmark-everything app (links, notes and images) with AI-based automatic tagging and full text search
 	- [[github.com/prasathmani/tinyfilemanager]] - Single-file PHP file manager, browser and manage your files efficiently and easily with tinyfilemanager
@@ -4072,7 +4079,7 @@ updateTime:: 12/26/2026, 7:43:49 AM
 	- [[github.com/AppFlowy-IO/AppFlowy]] - Bring projects, wikis, and teams together with AI. AppFlowy is the AI collaborative workspace where you achieve more without losing control of your data. The leading open source Notion alternative.
 	- [[github.com/BurntSushi/ripgrep]] - ripgrep recursively searches directories for a regex pattern while respecting your gitignore
 	- [[github.com/freeCodeCamp/freeCodeCamp]] - freeCodeCamp.org's open-source codebase and curriculum. Learn math, programming, and computer science for free.
-	- [[github.com/gotenberg/gotenberg]] - A developer-friendly API for converting many document formats into PDF files, and more!
+	- [[github.com/gotenberg/gotenberg]] - A Docker-based API for PDF: convert documents, HTML and web pages, then merge, sign and archive.
 	- [[github.com/jesseduffield/lazygit]] - simple terminal UI for git commands
 	- [[github.com/Loyalsoldier/surge-rules]] - 🦄 🎃 👻 Surge 规则集(DOMAIN-SET 和 RULE-SET)，适用于 Surge for iOS 和 Surge for Mac 客户端。
 	- [[github.com/nagadomi/nunif]] - Misc; latest version of waifu2x;  2D video to stereo 3D video conversion
@@ -4202,7 +4209,7 @@ updateTime:: 12/26/2026, 7:43:49 AM
 	- [[github.com/android/architecture-samples]] - A collection of samples to discuss and showcase different architectural tools and patterns for Android apps.
 	- [[github.com/ciromattia/kcc]] - KCC (a.k.a. Kindle Comic Converter) is a comic and manga converter for ebook readers.
 	- [[github.com/dair-ai/Prompt-Engineering-Guide]] - 🐙 Guides, papers, lessons, notebooks and resources for prompt engineering, context engineering, RAG, and AI Agents.
-	- [[github.com/Effect-TS/effect]] - Build production-ready applications in TypeScript
+	- [[github.com/Effect-TS/effect]] - Production-ready TypeScript for the AI era.
 	- [[github.com/jonschoning/espial]] - Espial is an open-source, web-based bookmarking server.
 	- [[github.com/kopia/kopia]] - Cross-platform backup tool for Windows, macOS & Linux with fast, incremental backups, client-side end-to-end encryption, compression and data deduplication. CLI and GUI included.
 	- [[github.com/nextauthjs/next-auth]] - Authentication for the Web.
@@ -4247,7 +4254,7 @@ updateTime:: 12/26/2026, 7:43:49 AM
 	- [[github.com/joschi/asdf-vm-bot]] - Post availability of new plugins and new candidate versions for the asdf version manager to Mastodon and Twitter.
 	- [[github.com/mjl-/mox]] - modern full-featured open source secure mail server for low-maintenance self-hosted email
 - ## [[2023-10-16 Monday]]
-	- [[github.com/ad-aures/castopod]] - Castopod is an open-source hosting platform made for podcasters who want engage and interact with their audience. Synchronized read-only mirror of https://code.castopod.org/adaures/castopod
+	- [[github.com/ad-aures/castopod]] - Castopod is an open-source hosting platform made for podcasters who want engage and interact with their audience. SYNCHRONIZED READ-ONLY MIRROR OF https://codeberg.org/adaures/castopod
 	- [[github.com/ananthakumaran/paisa]] - Paisa – Personal Finance Manager. https://paisa.fyi demo: https://demo.paisa.fyi
 	- [[github.com/d2l-ai/d2l-zh]] - 《动手学深度学习》：面向中文读者、能运行、可讨论。中英文版被70多个国家的500多所大学用于教学。
 	- [[github.com/denisidoro/navi]] - An interactive cheatsheet tool for the command-line
@@ -5432,7 +5439,7 @@ updateTime:: 12/26/2026, 7:43:49 AM
 - ## [[2020-04-08 Wednesday]]
 	- [[github.com/pivovarit/throwing-function]] - Checked Exceptions-enabled Java 8+ functional interfaces + adapters
 - ## [[2020-04-01 Wednesday]]
-	- [[github.com/pymumu/smartdns]] - A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH, DoQ. 一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验，支持DoH，DoT，DoQ。
+	- [[github.com/smartdns/smartdns]] - A local DNS server to obtain the fastest website IP for the best Internet experience, support DoT, DoH, DoQ. 一个本地DNS服务器，获取最快的网站IP，获得最佳上网体验，支持DoH，DoT，DoQ。
 	- [[github.com/SukkaW/nali-cli]] - :anchor: Parse geoinfo of IP Address without leaving your terminal
 - ## [[2020-03-25 Wednesday]]
 	- [[github.com/nekocode/resty-limit-docker]] - An openresty/nginx based api gateway that can limit max count of connected IPs and traffic speed of network.
@@ -5948,7 +5955,7 @@ updateTime:: 12/26/2026, 7:43:49 AM
 	- [[github.com/sinatra/sinatra]] - Classy web-development dressed in a DSL (official / canonical repo)
 	- [[github.com/vdurmont/emoji-java]] - The missing emoji library for Java :heart:
 - ## [[2017-03-02 Thursday]]
-	- [[github.com/wechaty/wechaty]] - Conversational RPA SDK for Chatbot Makers. Join our Discord: https://discord.gg/7q8NBZbQzt
+	- [[github.com/wechaty/wechaty]] - Conversational RPA SDK
 - ## [[2017-02-28 Tuesday]]
 	- [[github.com/nolimits4web/swiper]] - Most modern mobile touch slider with hardware accelerated transitions
 	- [[github.com/w7corp/easywechat]] - 📦 一个 PHP 微信 SDK
