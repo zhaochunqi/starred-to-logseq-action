@@ -2,10 +2,13 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/27/2026, 7:20:10 AM
+updateTime:: 12/28/2026, 7:29:22 AM
 
+- ## [[2026-12-28 Monday]]
+	- [[github.com/netbirdio/netbird]] - NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
 - ## [[2026-12-27 Sunday]]
 	- [[github.com/dbachelder/pi-btw]] - No Description Yet.
+	- [[github.com/erkamyaman/sleepytoken]] - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
 	- [[github.com/karinushka/paneru]] - A sliding, tiling window manager for MacOS.
 	- [[github.com/tmandry/glide]] - A tiling window manager for macOS
 - ## [[2026-12-26 Saturday]]
@@ -308,7 +311,7 @@ updateTime:: 12/27/2026, 7:20:10 AM
 - ## [[2026-09-11 Friday]]
 	- [[github.com/OtoDock/oto-dock]] - The self-hosted platform for your company's AI agents. Your team builds them on Claude Code, Codex or local models, and they work in chats, on schedules, on the phone and on your own machines.
 - ## [[2026-09-10 Thursday]]
-	- [[github.com/open-free-llm-api/awesome-freellm-apis]] - 296+ free LLM APIs & free API keys from 21 providers — synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM, Groq, OpenRouter. One-click setup for Claude Code, Cursor, Codex & OpenCode.
+	- [[github.com/open-free-llm-api/awesome-freellm-apis]] - 250+ free LLM APIs & free API keys from 21 providers — synced daily, probed every 3 days, manually reviewed. Real rate limits, credit-card status & OpenAI-compatible endpoints for Gemini, NVIDIA NIM, Groq, OpenRouter. One-click setup for Claude Code, Cursor, Codex & OpenCode.
 - ## [[2026-09-09 Wednesday]]
 	- [[github.com/omacom/try-omarchy]] - Run Omarchy on MacOS without any setup.
 - ## [[2026-09-08 Tuesday]]
@@ -483,7 +486,7 @@ updateTime:: 12/27/2026, 7:20:10 AM
 	- [[github.com/hanshuaikang/nezha]] - Code Editor for the AI Agents Era. Run multiple Claude Code and Codex agents across projects on your machine.
 	- [[github.com/nashsu/llm_wiki]] - LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources。
 - ## [[2026-07-23 Thursday]]
-	- [[github.com/coulsontl/ai-toolbox]] - Personal AI Toolbox
+	- [[github.com/coulsontl/ai-toolbox]] - Cross-platform multi-agent manager & local proxy gateway with full Magpie plugin support — replace any tab to build your personal AI workbench
 	- [[github.com/lopopolo/harness-engineering]] - 🐎 Ryan Lopopolo’s anthology, field guide, and agent context bundle for harness engineering
 	- [[github.com/mrosnerr/open-zk-kb]] - Shared, persistent memory for AI assistants, built on the Zettelkasten method
 	- [[github.com/SummerSec/SumSec-Skills]] - SummerSec 个人自定义Skill仓库
@@ -499,7 +502,7 @@ updateTime:: 12/27/2026, 7:20:10 AM
 	- [[github.com/yshalsager/logseq-selfhost]] - Self-hosted Logseq db-sync server, Publish, and web PWA app.
 - ## [[2026-07-19 Sunday]]
 	- [[github.com/0xSero/litter]] - No Description Yet.
-	- [[github.com/c0m4r/kula]] - Lightweight, self-contained Linux® server monitoring tool
+	- [[github.com/c0m4r/kula]] - Real-time, self-contained Linux® server monitoring tool
 	- [[github.com/chenyme/grok2api]] - Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 	- [[github.com/ciddwd/overlay-translator]] - 无需 ROOT 的开源 Android 屏幕实时翻译工具，适合游戏、视觉小说和漫画。支持端侧与云端 OCR、离线 LLM、多种翻译服务和文字朗读（TTS），译文可直接显示在画面上。Open-source no-root Android real-time screen translator for games, visual novels, and manga. Supports on-device and cloud OCR, offline LLMs, multiple translation services, on-screen translations, and text-to-speech (TTS).
 	- [[github.com/cmj2002/warp-docker]] - Run Cloudflare WARP in Docker.
@@ -588,7 +591,7 @@ updateTime:: 12/27/2026, 7:20:10 AM
 	- [[github.com/jocmp/capyreader]] - A smallish Android RSS reader
 	- [[github.com/tashfeenahmed/freellmapi]] - 10.1 billion tokens per month. 87 free LLM providers. 1,313 free model endpoints. All behind one /v1 endpoint, plus any custom OpenAI-compatible endpoint. Smart routing, automatic failover, encrypted keys. Personal experimentation only.
 - ## [[2026-06-26 Friday]]
-	- [[github.com/Jamailar/Beav]] - 小红书 AI 运营工作台｜小红书采集、评论区下载、素材库、选题、AI写作、小红书全域解决方案，开箱即用，一键安装，小红书AI工作台，自媒体素材库，AI写作+图片自动编排，小红书版OpenClaw、自媒体资产底座+AI工作台，支持小红书图文+小红书评论区下载、小红书AI创作工具、自媒体版WorkBuddy、抖音、小红书爬虫数据采集
+	- [[github.com/Jamailar/Beav]] - 小红书 AI 运营工作台｜小红书采集、评论区下载、素材库、选题、AI写作、用浏览器插件保存小红书笔记文案到本地，小红书AI工作台，自媒体素材库，AI写作+图片自动编排，小红书版OpenClaw、自媒体资产底座+AI工作台，支持小红书图文+小红书评论区下载、小红书AI创作工具、自媒体版WorkBuddy、抖音、小红书爬虫数据采集
 	- [[github.com/remotion-dev/remotion]] - 🎥      Make videos programmatically with React
 - ## [[2026-06-25 Thursday]]
 	- [[github.com/gitwatch/gitwatch]] - Watch a file or folder and automatically commit changes to a git repo easily.
@@ -1048,7 +1051,6 @@ updateTime:: 12/27/2026, 7:20:10 AM
 	- [[github.com/Darkdragon14/docker-cloudflare-tunnel-sync]] - Automatically synchronize Cloudflare Tunnels and routes from Docker container labels.
 	- [[github.com/fahrez182/AxManager]] - AxManager is an Android application designed to provide deeper control over apps and the system.
 	- [[github.com/Ilshidur/action-discord]] - 🚀 GitHub Action that sends a Discord message.
-	- [[github.com/netbirdio/netbird]] - NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
 	- [[github.com/restic/restic]] - Fast, secure, efficient backup program
 	- [[github.com/tabler/tabler]] - Free and open source admin dashboard UI kit built on Bootstrap: 100+ pages, 7000+ icons, dark mode, RTL.
 	- [[github.com/tt-rss/tt-rss]] - A free, flexible, open-source, web-based news feed (RSS/Atom/other) reader and aggregator.
@@ -1468,7 +1470,6 @@ updateTime:: 12/27/2026, 7:20:10 AM
 - ## [[2025-12-08 Monday]]
 	- [[github.com/basecamp/fizzy]] - Kanban as it should be. Not as it has been.
 	- [[github.com/hafrey1/LunaTV-config]] - MoonTV/LunaTV源配置，每日自动检测API状态，可在CF部署CORSAPI中转被墙API，本人提供的CORSAPI仅为测试使用，请勿滥用！
-	- [[github.com/SeniorMatt/My-NixOS-old]] - My NixOS configuration
 	- [[github.com/travisvn/awesome-claude-skills]] - A curated list of awesome Claude Skills, resources, and tools for customizing Claude AI workflows — particularly Claude Code
 - ## [[2025-12-06 Saturday]]
 	- [[github.com/Amery2010/peinture]] - A general-purpose AI image generation framework that supports Hugging Face, Gitee, Model Scope, and more.
@@ -2037,7 +2038,7 @@ updateTime:: 12/27/2026, 7:20:10 AM
 	- [[github.com/nfrasser/linkifyjs]] - JavaScript plugin for finding links in plain-text and converting them to HTML <a> tags.
 	- [[github.com/open-policy-agent/gatekeeper]] - 🐊 Policy Controller for Kubernetes
 	- [[github.com/pgdogdev/pgdog]] - PostgreSQL connection pooler, load balancer and database sharder.
-	- [[github.com/tiagozip/cap]] - The open-source, privacy-friendly CAPTCHA you host yourself. Bots and AI agents out, people in.
+	- [[github.com/tiagozip/cap]] - the open-source, privacy-friendly CAPTCHA you host yourself. bots and AI agents out, people in.
 	- [[github.com/tuist/tuist]] - Tuist builds infrastructure for faster, more reliable build and test workflows across developers, CI, and coding agents. Shared cache, tests, and insights that sit alongside your existing CI.
 	- [[github.com/xyflow/xyflow]] - React Flow | Svelte Flow | Vue Flow - Powerful open source libraries for building node-based UIs with React (https://reactflow.dev), Svelte (https://svelteflow.dev) and Vue (https://vueflow.dev). Ready out-of-the-box and infinitely customizable.
 - ## [[2025-06-01 Sunday]]
@@ -4360,7 +4361,7 @@ updateTime:: 12/27/2026, 7:20:10 AM
 	- [[github.com/ZingerLittleBee/ServerBee]] - Self-hosted VPS monitoring: live load, carrier routes, IP unlock, server costs, custom dashboards and a native iOS app. One server binary, SQLite built in.
 - ## [[2023-09-26 Tuesday]]
 	- [[github.com/aws-actions/configure-aws-credentials]] - Configure AWS credential environment variables for use in other GitHub Actions.
-	- [[github.com/blakeblackshear/frigate]] - NVR with realtime local object detection for IP cameras
+	- [[github.com/blakeblackshear/frigate]] - Network video recorder (NVR) with realtime local object detection for IP cameras
 	- [[github.com/cxfksword/jellyfin-plugin-metashark]] - jellyfin电影元数据插件
 	- [[github.com/harness/harness]] - Harness Open Source is an end-to-end developer platform with Source Control Management, CI/CD Pipelines, Hosted Developer Environments, and Artifact Registries.
 	- [[github.com/ignisda/ryot]] - Roll your own tracker!
