@@ -2,10 +2,15 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/28/2026, 7:29:22 AM
+updateTime:: 12/29/2026, 10:47:57 AM
 
+- ## [[2026-12-29 Tuesday]]
+	- [[github.com/zhaochunqi/pi-company-consent]] - Pi extension: explicit company-model consent and one-shot company questions
 - ## [[2026-12-28 Monday]]
+	- [[github.com/AltBeacon/android-beacon-library]] - Allows Android apps to interact with BLE beacons
+	- [[github.com/ersinkoc/phonebox]] - Turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS: over 160 widgets and 35 templates for PC stats, AI coding quotas and sessions, media, smart home and automation, in 25 languages. USB or paired Wi-Fi; no root, no account, no cloud.
 	- [[github.com/netbirdio/netbird]] - NetBird securely connects people, machines and AI agents across any network with one identity-based Zero Trust platform. Powered by peer-to-peer WireGuard®
+	- [[github.com/walidboulanouar/freefall]] - The ＃1 open-source alternative to OpenAI Skydive. Talk, it clicks. Voice + screen agent for macOS that works with any model.
 - ## [[2026-12-27 Sunday]]
 	- [[github.com/dbachelder/pi-btw]] - No Description Yet.
 	- [[github.com/erkamyaman/sleepytoken]] - Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects.
@@ -139,7 +144,7 @@ updateTime:: 12/28/2026, 7:29:22 AM
 	- [[github.com/dream-num/univer]] - Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
 	- [[github.com/google-labs-code/stitch-skills]] - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 	- [[github.com/GoogleChrome/modern-web-guidance]] - Keep your coding agent up to date with the latest web best practices
-	- [[github.com/libracoder/kiri]] - Extremely Fast Docker-compatible container runtime for macOS, Windows, and Linux, with Linux machines, Kubernetes, and built-in HTTPS sharing.
+	- [[github.com/libracoder/kiri]] - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 	- [[github.com/omnigent-ai/omnigent]] - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 	- [[github.com/pinche-team/rules]] - Surge rules
 	- [[github.com/Tencent/LoopForge]] - Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
@@ -179,7 +184,6 @@ updateTime:: 12/28/2026, 7:29:22 AM
 	- [[github.com/herdrdev/herdr-app]] - herdr desktop app
 - ## [[2026-11-01 Sunday]]
 	- [[github.com/awslabs/cli-agent-orchestrator]] - Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions
-	- [[github.com/Droid-Deck/DroidDeck]] - DroidDeck brings the SteamOS experience to Android
 - ## [[2026-10-31 Saturday]]
 	- [[github.com/chris124567/cfsolve]] - Cloudflare turnstile and challenge page solver in Rust (full reverse, request based) #Archived
 	- [[github.com/ospfranco/sol]] - MacOS launcher & command palette
@@ -502,7 +506,7 @@ updateTime:: 12/28/2026, 7:29:22 AM
 	- [[github.com/yshalsager/logseq-selfhost]] - Self-hosted Logseq db-sync server, Publish, and web PWA app.
 - ## [[2026-07-19 Sunday]]
 	- [[github.com/0xSero/litter]] - No Description Yet.
-	- [[github.com/c0m4r/kula]] - Real-time, self-contained Linux® server monitoring tool
+	- [[github.com/c0m4r/kula]] - Real-time, self-contained Linux® monitoring tool
 	- [[github.com/chenyme/grok2api]] - Multi-account API gateway for Grok Build, Grok Web, and Grok Console
 	- [[github.com/ciddwd/overlay-translator]] - 无需 ROOT 的开源 Android 屏幕实时翻译工具，适合游戏、视觉小说和漫画。支持端侧与云端 OCR、离线 LLM、多种翻译服务和文字朗读（TTS），译文可直接显示在画面上。Open-source no-root Android real-time screen translator for games, visual novels, and manga. Supports on-device and cloud OCR, offline LLMs, multiple translation services, on-screen translations, and text-to-speech (TTS).
 	- [[github.com/cmj2002/warp-docker]] - Run Cloudflare WARP in Docker.
@@ -789,7 +793,7 @@ updateTime:: 12/28/2026, 7:29:22 AM
 	- [[github.com/toon-format/toon-rust]] - 🦀 Community-driven Rust implementation of TOON
 	- [[github.com/tw93/Kami]] - 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
 	- [[github.com/VoltAgent/awesome-codex-subagents]] - A collection of 130+ specialized Codex subagents covering a wide range of development use cases.
-	- [[github.com/w3dev33/beads-task-issue-tracker]] - This project's successor is PaiR (v0.55.0) — download at https://pair.w3dev.fr
+	- [[github.com/w3dev33/beads-task-issue-tracker]] - This project's successor is PaiR (v0.62.0) - download at https://pair.w3dev.fr
 - ## [[2026-04-25 Saturday]]
 	- [[github.com/adr/madr]] - Markdown Architectural Decision Records
 	- [[github.com/eljulians/skillfile]] - Manage AI skills and agents like dependencies, with built-in search across 100K+ community skills. Lock versions, keep your edits on update, install to Claude Code, Codex, Cursor and more.
@@ -2589,7 +2593,7 @@ updateTime:: 12/28/2026, 7:29:22 AM
 	- [[github.com/RaJiska/terraform-aws-fck-nat]] - Terraform module for fck-nat
 - ## [[2024-12-23 Monday]]
 	- [[github.com/getumbrel/umbrel]] - An elegant home server OS. Run AI agents, store your files, backup your photos, and do more with over 400 apps in the Umbrel App Store.
-	- [[github.com/NilsIrl/dockerc]] - container image to single executable compiler
+	- [[github.com/nilsirl/dockerc]] - container image to single executable compiler
 	- [[github.com/NixOS/nixfmt]] - The official formatter for Nix code
 - ## [[2024-12-22 Sunday]]
 	- [[github.com/postmodern/ruby-install]] - Installs Ruby, JRuby, TruffleRuby, or mruby
@@ -3935,7 +3939,7 @@ updateTime:: 12/28/2026, 7:29:22 AM
 	- [[github.com/m3db/m3]] - M3 monorepo - Distributed TSDB, Aggregator and Query Engine, Prometheus Sidecar, Graphite Compatible, Metrics Platform
 	- [[github.com/Mintplex-Labs/anything-llm]] - Stop renting your intelligence. Own it with AnythingLLM. Everything you need for a powerful local-first agent experience
 	- [[github.com/mkluge/logseq-openproject]] - Logseq Plugin to have OpenProject tasks inside logseq
-	- [[github.com/openinterpreter/openinterpreter]] - A coding agent for open models like Kimi K3.1 and GLM 5.3
+	- [[github.com/openinterpreter/openinterpreter]] - Free, open-source AI agent for your desktop and terminal. An alternative to Claude Cowork and ChatGPT Work that runs open models through OpenRouter, local models, or your own provider.
 	- [[github.com/opf/openproject]] - OpenProject is the leading open source project management software for product, project and portfolio management. A powerful Jira alternative with agile planning, issue tracking, roadmaps, Gantt charts, time tracking, collaboration features, and more. Available on premises or in the cloud. ⭐ Star us on GitHub
 	- [[github.com/outline/outline]] - The fastest knowledge base for growing teams. Beautiful, realtime collaborative, feature packed, and markdown compatible.
 	- [[github.com/tweepy/tweepy]] - Twitter for Python!
