@@ -2,9 +2,10 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/29/2026, 10:47:57 AM
+updateTime:: 12/30/2026, 9:07:09 AM
 
 - ## [[2026-12-29 Tuesday]]
+	- [[github.com/nimbra-mail/desktop]] - A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust.
 	- [[github.com/zhaochunqi/pi-company-consent]] - Pi extension: explicit company-model consent and one-shot company questions
 - ## [[2026-12-28 Monday]]
 	- [[github.com/AltBeacon/android-beacon-library]] - Allows Android apps to interact with BLE beacons
@@ -144,7 +145,7 @@ updateTime:: 12/29/2026, 10:47:57 AM
 	- [[github.com/dream-num/univer]] - Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
 	- [[github.com/google-labs-code/stitch-skills]] - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 	- [[github.com/GoogleChrome/modern-web-guidance]] - Keep your coding agent up to date with the latest web best practices
-	- [[github.com/libracoder/kiri]] - A drop-in Rust container rutume with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+	- [[github.com/libracoder/kiri]] - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 	- [[github.com/omnigent-ai/omnigent]] - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 	- [[github.com/pinche-team/rules]] - Surge rules
 	- [[github.com/Tencent/LoopForge]] - Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
@@ -201,7 +202,7 @@ updateTime:: 12/29/2026, 10:47:57 AM
 - ## [[2026-10-26 Monday]]
 	- [[github.com/aliyun/alibaba-cloud-ops-mcp-server]] - AlibabaCloud CloudOps MCP Server
 	- [[github.com/Ikaleio/dubias]] - Model fingerprint detection with a shared Web and Bun CLI reference bank
-	- [[github.com/JetBrains/thinkrail]] - ThinkRail is the agentic IDE that gets better every time you use it
+	- [[github.com/thinkrail/thinkrail]] - ThinkRail is the agentic IDE that gets better every time you use it
 - ## [[2026-10-24 Saturday]]
 	- [[github.com/anthropics/sandbox-runtime]] - A lightweight sandboxing tool for enforcing filesystem and network restrictions on arbitrary processes at the OS level, without requiring a container.
 - ## [[2026-10-23 Friday]]
@@ -392,7 +393,7 @@ updateTime:: 12/29/2026, 10:47:57 AM
 	- [[github.com/nutshellai-tech/mobius]] - The first self-evolving open-source Agent OS, connecting your team, AI agents, devices, and compute
 - ## [[2026-08-13 Thursday]]
 	- [[github.com/2dust/v2rayN]] - A GUI client for Windows, Linux and macOS, support Xray and sing-box and others
-	- [[github.com/adysec/tracker]] - BT tracker 服务器列表，提供全网最全的 tracker 列表，每日聚合并测试存活服务器，trackers_all.txt 为全量列表（2902 行），trackers_best.txt 为可用列表（1137 行）
+	- [[github.com/adysec/tracker]] - BT tracker 服务器列表，提供全网最全的 tracker 列表，每日更新，trackers_all.txt 为全量列表，trackers_best.txt 为可用列表
 - ## [[2026-08-12 Wednesday]]
 	- [[github.com/cathrynlavery/diagram-design]] - Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 54 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid slop.
 - ## [[2026-08-11 Tuesday]]
@@ -1599,7 +1600,7 @@ updateTime:: 12/29/2026, 10:47:57 AM
 - ## [[2025-10-25 Saturday]]
 	- [[github.com/balsoft/nixos-config]] - Mirror of https://code.balsoft.ru/balsoft/nixos-config
 	- [[github.com/holman/dotfiles]] - @holman does dotfiles
-	- [[github.com/joyce677/TrendRadar]] - 一键监控今日头条、百度热搜、微博、抖音、知乎、B站等35个平台，智能关键词筛选，自动生成热点分析报告。支持企业微信、飞书、钉钉、Telegram推送，30秒网页部署，1分钟手机通知，无需编程基础。还有文字和图片版api可调用
+	- [[github.com/joyce677/TrendRadar]] - 一键监控今日头条、百度热搜、微博、抖音、知乎、B站等35个平台，智能关键词筛选，热门事件追踪，自动生成热点分析报告。支持企业微信、飞书、钉钉、Telegram推送，30秒网页部署，1分钟手机通知，无需编程基础。还有文字和图片版api可调用
 	- [[github.com/numtide/flake-utils]] - Pure Nix flake utility functions [maintainer=@zimbatm]
 	- [[github.com/peco/peco]] - Simplistic interactive filtering tool
 - ## [[2025-10-24 Friday]]
@@ -1962,7 +1963,7 @@ updateTime:: 12/29/2026, 10:47:57 AM
 	- [[github.com/JefferyHcool/BiliNote]] - AI 视频笔记生成工具 让 AI 为你的视频做笔记
 	- [[github.com/meilisearch/meilisearch]] - A lightning-fast search engine API bringing AI-powered hybrid search to your sites and applications.
 	- [[github.com/MrLesk/Backlog.md]] - Backlog.md - A tool for managing project collaboration between humans and AI Agents in a git ecosystem
-	- [[github.com/OpenCut-app/OpenCut]] - The open-source CapCut alternative
+	- [[github.com/OpenCut-app/editor]] - The open-source CapCut alternative
 	- [[github.com/OpenListTeam/OpenList]] - A new AList Fork to Anti Trust Crisis
 	- [[github.com/web-infra-dev/midscene]] - Use the UI like a user. E2E testing in natural language.
 - ## [[2025-07-09 Wednesday]]
@@ -4724,7 +4725,7 @@ updateTime:: 12/29/2026, 10:47:57 AM
 	- [[github.com/iggredible/Learn-Vim]] - Learning Vim and Vimscript doesn't have to be hard. This is the guide that you're looking for 📖
 - ## [[2023-07-26 Wednesday]]
 	- [[github.com/containerd/nerdctl]] - contaiNERD CTL - Docker-compatible CLI for containerd, with support for Compose, Rootless, eStargz, OCIcrypt, IPFS, ...
-	- [[github.com/warp-tech/warpgate]] - Fully transparent SSH, HTTPS, Kubernetes, database and RDP/VNC bastion/PAM that doesn't need additional client-side software
+	- [[github.com/warp-tech/warpgate]] - Fully transparent SSH/Kubernetes/RDP+ bastion/PAM that doesn't need a client
 	- [[github.com/yuvadm/cidr.xyz]] - CIDR Calculator and Subnetting Visualizer
 - ## [[2023-07-25 Tuesday]]
 	- [[github.com/bytedance/sonic]] - A blazingly fast JSON serializing & deserializing library
