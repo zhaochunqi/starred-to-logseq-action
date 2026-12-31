@@ -2,8 +2,13 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/30/2026, 9:07:09 AM
+updateTime:: 12/31/2026, 8:50:44 AM
 
+- ## [[2026-12-30 Wednesday]]
+	- [[github.com/acsandmann/rift]] - a tiling window manager for macos
+	- [[github.com/alexpasmantier/television]] - A very fast, portable and hackable fuzzy finder.
+	- [[github.com/anomalyco/spaceman]] - A macOS tiling window manager with stable logical windows
+	- [[github.com/HoodyNetwork/hoody-sdk]] - Computers, Bots and one API for you and your AI. Everything is a URL.
 - ## [[2026-12-29 Tuesday]]
 	- [[github.com/nimbra-mail/desktop]] - A calm, fast email client for macOS, Windows and Linux. Native, keyboard-first and private by default. Works with Gmail, Microsoft, IMAP and JMAP. Built in Rust.
 	- [[github.com/zhaochunqi/pi-company-consent]] - Pi extension: explicit company-model consent and one-shot company questions
@@ -345,7 +350,7 @@ updateTime:: 12/30/2026, 9:07:09 AM
 	- [[github.com/pehlicd/crd-wizard]] - CR(D) Wizard is a web and tui based dashboard designed to provide a clear and intuitive interface for visualizing and exploring Kubernetes Custom Resource Definitions (CRDs) and their corresponding Custom Resources (CRs). It helps k8s users to quickly understand the state of their custom controllers and the resources they manage.
 - ## [[2026-08-30 Sunday]]
 	- [[github.com/davatron5000/microlighter]] - A zero-dep syntax highlighter that uses the CSS Highlights API
-	- [[github.com/oomol-lab/open-connector]] - Open-source auth gateway connecting 1700+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.
+	- [[github.com/oomol-lab/open-connector]] - Open-source auth gateway connecting 1800+ SaaS providers to AI agents through SDK, CLI, MCP, HTTP, and OpenAPI.
 - ## [[2026-08-29 Saturday]]
 	- [[github.com/iwe-org/iwe]] - Markdown knowledge graph — persistent memory for you and your AI agents
 	- [[github.com/zosmaai/pi-llm-wiki]] - Self-maintaining, Obsidian-compatible knowledge base for pi — turn raw sources into an interlinked wiki that compounds. Native Open Knowledge Format (OKF) v0.2.
@@ -721,7 +726,7 @@ updateTime:: 12/30/2026, 9:07:09 AM
 	- [[github.com/spinningfactory/kloak]] - Cloud native zero trust security for AI agents run environments
 	- [[github.com/yetone/native-feel-skill]] - An Agent Skill for designing cross-platform desktop apps that feel native — distilled from Raycast's 2.0 deep-dive and reverse engineering of Raycast Beta.app. Eight architectural tenets, four-layer architecture, WebKit/WebView2 survival guide, 75-item ship audit.
 - ## [[2026-05-18 Monday]]
-	- [[github.com/HKUDS/AI-Trader]] - "AI-Trader: 100% Fully-Automated Agent-Native Trading"
+	- [[github.com/HKUDS/AI-Trader]] - AI-Trader: From Trading Agents to Financial Intelligence. Build autonomous trading agents. Explore collective intelligence. Verify financial reasoning.
 	- [[github.com/millionco/react-doctor]] - Your agent writes bad React. This catches it
 - ## [[2026-05-17 Sunday]]
 	- [[github.com/antirez/ds4]] - DeepSeek 4 Flash and PRO local inference engine for Metal, CUDA and ROCm
@@ -910,7 +915,7 @@ updateTime:: 12/30/2026, 9:07:09 AM
 	- [[github.com/bitwarden/agent-access]] - Agent Access is an open protocol, CLI tool, and SDK to provide agents with credentials without exposing their entire vault
 	- [[github.com/bubbuild/bub]] - Bub it. Build it. A tiny agent runtime, composable with plugins.
 	- [[github.com/dooit-org/dooit]] - An awesome TUI todo manager
-	- [[github.com/guardrails-ai/guardrails]] - Adding guardrails to large language models.
+	- [[github.com/guardrails-ai/guardrails]] - Adding guardrails to large language models. #Archived
 	- [[github.com/Helicone/helicone]] - 🧊 Open source LLM observability platform. One line of code to monitor, evaluate, and experiment. YC W23 🍓
 	- [[github.com/vercel-labs/portless]] - Replace port numbers with stable, named local URLs. For humans and agents.
 - ## [[2026-03-28 Saturday]]
@@ -949,7 +954,7 @@ updateTime:: 12/30/2026, 9:07:09 AM
 	- [[github.com/envoyproxy/gateway]] - Manages Envoy Proxy as a Standalone or Kubernetes-based Application Gateway
 	- [[github.com/joaoh82/rustunnel]] - Self-hosted, secure tunnel server in Rust. Expose local HTTP/HTTPS/TCP/UDP services to the public internet via TLS-encrypted WebSocket. Open-source, pay-as-you-go managed option, MCP server for AI agents.
 	- [[github.com/lifedever/health-tick-release]] - HealthTick - macOS Menu Bar Sedentary Reminder Tool
-	- [[github.com/mnfst/llm-gateway]] - Open Source LLM Gateway 🦚
+	- [[github.com/mnfst/manifest]] - Manifest: open-source LLM gateway for AI agents and apps 🦚
 	- [[github.com/wolfi-dev/os]] - Main package repository for production Wolfi images
 	- [[github.com/Xuanwo/xurl]] - xURL: Client for AI Agents URLs
 - ## [[2026-03-19 Thursday]]
@@ -1253,7 +1258,7 @@ updateTime:: 12/30/2026, 9:07:09 AM
 	- [[github.com/docker/buildx]] - Docker CLI plugin for extended build capabilities with BuildKit
 	- [[github.com/dockpeek/dockpeek]] - Easily access your Docker container web interfaces and keep them up to date — across all your hosts.
 	- [[github.com/Finsys/dockhand]] - Dockhand - Docker management you will like.
-	- [[github.com/harshit181/RSSPub]] - Turn your RSS feeds and Read later articles into a personal daily newspaper for your e-reader.
+	- [[github.com/harshit181/RSSPub]] - Turn your RSS feeds and Read later articles into a personal daily newspaper for your e-reader. Rss to Kindle.
 	- [[github.com/hhftechnology/Dock-Dploy]] - A  web-based tool for building, managing, and converting Docker Compose files, configuration files, and schedulers.
 	- [[github.com/javedh-dev/tracktor]] - Self-hosted vehicle management: fuel logs, maintenance, insurance, pollution certificates and reminders. SvelteKit + SQLite.
 	- [[github.com/nicotsx/zerobyte]] - Backup automation for self-hosters. Built on top of restic
@@ -2444,7 +2449,7 @@ updateTime:: 12/30/2026, 9:07:09 AM
 	- [[github.com/zhumeng11/IPTV]] - 📺IPTV电视直播，IPv6源[全网可用]，完善的台标，几近完美的EPG节目预告🎈[强迫症福音]
 - ## [[2025-01-31 Friday]]
 	- [[github.com/cure53/DOMPurify]] - DOMPurify - a DOM-only, super-fast, uber-tolerant XSS sanitizer for HTML, MathML and SVG. DOMPurify works with a secure default, but offers a lot of configurability and hooks. Demo:
-	- [[github.com/highlightjs/highlight.js]] - JavaScript syntax highlighter with language auto-detection and zero dependencies.
+	- [[github.com/highlightjs/highlight.js]] - JavaScript syntax highlighter with zero dependencies.
 	- [[github.com/pacocoursey/next-themes]] - Perfect Next.js dark mode in 2 lines of code. Support System preference and any other theme with no flashing
 	- [[github.com/react-syntax-highlighter/react-syntax-highlighter]] - syntax highlighting component for react with prismjs or highlightjs ast using inline styles
 - ## [[2025-01-30 Thursday]]
@@ -2812,7 +2817,7 @@ updateTime:: 12/30/2026, 9:07:09 AM
 	- [[github.com/Mic92/dotfiles]] - My NixOS dotfiles
 	- [[github.com/nix-community/home-manager]] - Manage a user environment using Nix  [maintainer=@khaneliman, @rycee]
 	- [[github.com/schedule-x/schedule-x]] - JavaScript event calendar. Modern alternative to fullcalendar and react-big-calendar.
-	- [[github.com/screenpipe/screenpipe]] - YC (S26) | Screenpipe finds the work worth automating | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
+	- [[github.com/screenpipe/screenpipe]] - YC (S26) | Continuously record computer work locally, discover recurring workflows, and hand the result to any agent you already use.
 	- [[github.com/simplex-chat/simplex-chat]] - SimpleX - the first messaging network operating without user identifiers of any kind - 100% private by design! iOS, Android and desktop apps 📱!
 	- [[github.com/so-fancy/diff-so-fancy]] - Make your diffs human readable for improved code quality and faster defect detection. :tada:
 	- [[github.com/spring-projects/spring-graphql]] - Spring Integration for GraphQL
