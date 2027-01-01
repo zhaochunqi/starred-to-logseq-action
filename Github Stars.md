@@ -2,8 +2,11 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 12/31/2026, 8:50:44 AM
+updateTime:: 1/1/2027, 9:07:24 AM
 
+- ## [[2026-12-31 Thursday]]
+	- [[github.com/coder-xieshijie/dev-skills]] - Production-grade Agent Skills: from requirement to a verified, mergeable pull request.
+	- [[github.com/LodyAI/Lody]] - Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.
 - ## [[2026-12-30 Wednesday]]
 	- [[github.com/acsandmann/rift]] - a tiling window manager for macos
 	- [[github.com/alexpasmantier/television]] - A very fast, portable and hackable fuzzy finder.
@@ -150,7 +153,7 @@ updateTime:: 12/31/2026, 8:50:44 AM
 	- [[github.com/dream-num/univer]] - Build your own AI office with Univer Office SDK. Bring editing, calculation, collaboration, and file processing into your product for people and AI agents. Built on an extensible open-source core.
 	- [[github.com/google-labs-code/stitch-skills]] - A library of Agent Skills designed to work with the Stitch MCP server. Each skill follows the Agent Skills open standard, for compatibility with coding agents such as Antigravity, Gemini CLI, Claude Code, Cursor.
 	- [[github.com/GoogleChrome/modern-web-guidance]] - Keep your coding agent up to date with the latest web best practices
-	- [[github.com/libracoder/kiri]] - A drop-in Rust container runtime and free Docker Desktop alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
+	- [[github.com/libracoder/kiri]] - A drop-in Rust container runtime and free Docker alternative, with full Docker Engine compatibility, Kubernetes CRI v1 and --GPU passthrough for macOS, Windows and Linux.
 	- [[github.com/omnigent-ai/omnigent]] - Omnigent is an open-source AI agent framework and meta-harness: orchestrate Claude Code, Codex, Cursor, Pi, and custom agents — swap harnesses without rewriting, enforce policies and sandboxing, and collaborate in real time from any device.
 	- [[github.com/pinche-team/rules]] - Surge rules
 	- [[github.com/Tencent/LoopForge]] - Self-hosted workflows for coding-agent delivery. Orchestrate CodeBuddy, Codex and Claude Code with scripts and human approval gates. Includes Local workflows for coding assistants.
@@ -189,7 +192,7 @@ updateTime:: 12/31/2026, 8:50:44 AM
 	- [[github.com/deepseek-ai/dsh-superagent-prototype]] - Towards a More Autonomous Agent System
 	- [[github.com/herdrdev/herdr-app]] - herdr desktop app
 - ## [[2026-11-01 Sunday]]
-	- [[github.com/awslabs/cli-agent-orchestrator]] - Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux sessions
+	- [[github.com/awslabs/cli-agent-orchestrator]] - Multi-agent orchestration for AI coding CLIs — Claude Code, Kiro, Codex, and more, coordinated in isolated tmux, herdr and herdr-core sessions
 - ## [[2026-10-31 Saturday]]
 	- [[github.com/chris124567/cfsolve]] - Cloudflare turnstile and challenge page solver in Rust (full reverse, request based) #Archived
 	- [[github.com/ospfranco/sol]] - MacOS launcher & command palette
@@ -392,7 +395,7 @@ updateTime:: 12/31/2026, 8:50:44 AM
 	- [[github.com/wilhelmsendk/wake-up-supabase]] - A tiny GitHub Actions helper that prevents **free Supabase projects**   from being automatically paused due to inactivity
 - ## [[2026-08-15 Saturday]]
 	- [[github.com/google/agents-cli]] - The CLI and skills that turn any coding assistant into an expert at creating, evaluating, and deploying AI agents on Google Cloud.
-	- [[github.com/NevaMind-AI/memU]] - Personal memory across agents
+	- [[github.com/NevaMind-AI/memU]] - Open-source personal memory for AI agents. One long-term memory shared by Claude Code, Codex, Cursor, OpenClaw and more.
 - ## [[2026-08-14 Friday]]
 	- [[github.com/deepseek-ai/deepseek-harness]] - DeepSeek Harness: Everything is a Plugin.
 	- [[github.com/nutshellai-tech/mobius]] - The first self-evolving open-source Agent OS, connecting your team, AI agents, devices, and compute
@@ -491,7 +494,7 @@ updateTime:: 12/31/2026, 8:50:44 AM
 	- [[github.com/block/buzz]] - A hive mind communication platform
 	- [[github.com/mnemosyne-oss/mnemosyne]] - Zero-cloud AI memory that works everywhere. SQLite-backed. One pure-Python dependency.
 - ## [[2026-07-24 Friday]]
-	- [[github.com/apmantza/pi-lens]] - Real-time code feedback for pi — LSP, linters, formatters, structural analysis
+	- [[github.com/apmantza/pi-lens]] - Real-time code feedback for AI coding agents: language servers, linters, formatters, tests and structural analysis. For pi, and any MCP client.
 	- [[github.com/Chunyu33/viap]] - Windows application management and data migration tool.
 	- [[github.com/hanshuaikang/nezha]] - Code Editor for the AI Agents Era. Run multiple Claude Code and Codex agents across projects on your machine.
 	- [[github.com/nashsu/llm_wiki]] - LLM Wiki is a cross-platform desktop application that turns your documents into an organized, interlinked knowledge base — automatically. Instead of traditional RAG (retrieve-and-answer from scratch every time), the LLM incrementally builds and maintains a persistent wiki from your sources。
@@ -954,13 +957,13 @@ updateTime:: 12/31/2026, 8:50:44 AM
 	- [[github.com/envoyproxy/gateway]] - Manages Envoy Proxy as a Standalone or Kubernetes-based Application Gateway
 	- [[github.com/joaoh82/rustunnel]] - Self-hosted, secure tunnel server in Rust. Expose local HTTP/HTTPS/TCP/UDP services to the public internet via TLS-encrypted WebSocket. Open-source, pay-as-you-go managed option, MCP server for AI agents.
 	- [[github.com/lifedever/health-tick-release]] - HealthTick - macOS Menu Bar Sedentary Reminder Tool
-	- [[github.com/mnfst/manifest]] - Manifest: open-source LLM gateway for AI agents and apps 🦚
+	- [[github.com/mnfst/manifest]] - Open-source LLM gateway 🦚
 	- [[github.com/wolfi-dev/os]] - Main package repository for production Wolfi images
 	- [[github.com/Xuanwo/xurl]] - xURL: Client for AI Agents URLs
 - ## [[2026-03-19 Thursday]]
 	- [[github.com/helix-editor/nucleo]] - A fast and convenient fuzzy matcher library for rust
 	- [[github.com/Monika-Dream/live-dashboard]] - 视监面板
-	- [[github.com/openai/skills]] - Skills Catalog for Codex
+	- [[github.com/openai/skills]] - Skills Catalog for Codex #Archived
 	- [[github.com/Prat011/awesome-llm-skills]] - A curated list of awesome LLM and AI Agent Skills, resources and tools for customising AI Agent workflows - that works with Claude Code, Codex, Gemini CLI and your custom AI Agents
 	- [[github.com/TraderAlice/OpenAlice]] - Your one-person Wall Street. An AI trading agent covering equities, crypto, commodities, forex, and macro — from research through position entry, ongoing management, to exit.
 - ## [[2026-03-18 Wednesday]]
@@ -2740,7 +2743,7 @@ updateTime:: 12/31/2026, 8:50:44 AM
 - ## [[2024-10-23 Wednesday]]
 	- [[github.com/Script-Hub-Org/Script-Hub]] - Advanced Script Converter for QX, Loon, Surge, Stash, Egern, LanceX and Shadowrocket - 重写 & 规则集转换
 - ## [[2024-10-22 Tuesday]]
-	- [[github.com/clash-verge-rev/clash-verge-rev]] - A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience
+	- [[github.com/clash-verge-rev/clash-verge-rev]] - A modern GUI client based on Tauri, designed to run in Windows, macOS and Linux for tailored proxy experience. DESKTOP devices only.
 	- [[github.com/maoserr/epublifier]] - Converts some webnovels to epub format
 	- [[github.com/openlayers/openlayers]] - OpenLayers
 	- [[github.com/sbt/sbt]] - sbt, the interactive build tool
@@ -2873,7 +2876,7 @@ updateTime:: 12/31/2026, 8:50:44 AM
 	- [[github.com/dtinth/comic-mono-font]] - A legible monospace font... the very typeface you’ve been trained to recognize since childhood
 	- [[github.com/GoogleChrome/chrome-extensions-samples]] - Chrome Extensions Samples
 	- [[github.com/k8sgpt-ai/k8sgpt]] - Giving Kubernetes Superpowers to everyone
-	- [[github.com/letta-ai/letta]] - Platform for stateful agents: AI with advanced memory that can learn and self-improve over time.
+	- [[github.com/letta-ai/letta]] - Build stateful agents: AI that can learn and self-improve over time.
 	- [[github.com/watchexec/watchexec]] - Executes commands in response to file modifications
 	- [[github.com/xlite-dev/Awesome-LLM-Inference]] - 📚A curated list of Awesome LLM/VLM Inference Papers with Codes: Flash-Attention, Paged-Attention, WINT8/4, Parallelism, etc.🎉
 	- [[github.com/Zhengqbbb/cz-git]] - cz-git | czg  🛠️ DX first and more engineered, lightweight, customizable, standard output format Commitizen adapter and CLI
@@ -3314,8 +3317,8 @@ updateTime:: 12/31/2026, 8:50:44 AM
 - ## [[2024-05-27 Monday]]
 	- [[github.com/TheNetAdmin/zjuthesis]] - Zhejiang University Graduation Thesis LaTeX Template
 - ## [[2024-05-26 Sunday]]
-	- [[github.com/andydunstall/piko]] - An open-source alternative to Ngrok, designed to serve production traffic and be simple to host (particularly on Kubernetes)
 	- [[github.com/be5invis/Iosevka]] - Versatile typeface for code, from code.
+	- [[github.com/dragonflydb/piko]] - An open-source alternative to Ngrok, designed to serve production traffic and be simple to host (particularly on Kubernetes)
 	- [[github.com/gruntwork-io/terragrunt-action]] - A GitHub Action for installing and running Terragrunt
 	- [[github.com/khoj-ai/khoj]] - Your private AI second brain. Get answers from the web and your docs. Build custom agents, schedule automations, do deep research. Turn any online or local LLM into your personal AI (gpt, claude, gemini, deepseek, kimi)
 	- [[github.com/naklecha/llama3-from-scratch]] - llama3 implementation one matrix multiplication at a time
@@ -3633,7 +3636,7 @@ updateTime:: 12/31/2026, 8:50:44 AM
 	- [[github.com/wasp-lang/wasp]] - The batteries-included full-stack framework for the AI era. Develop JS/TS web apps (React, Node.js, and Prisma) using declarative code that abstracts away complex full-stack features like auth, background jobs, RPC, email sending, end-to-end type safety, single-command deployment, and more.
 	- [[github.com/withastro/starlight]] - 🌟 Build beautiful, accessible, high-performance documentation websites with Astro
 - ## [[2024-02-24 Saturday]]
-	- [[github.com/spider-rs/spider]] - Web crawler and scraper in Rust.
+	- [[github.com/spider-rs/spider]] - Crawl and scrape any site from Rust, Python or Node.js. Run it on your machine, or on Spider Cloud with no proxies or browsers to run.
 - ## [[2024-02-22 Thursday]]
 	- [[github.com/wasp-lang/open-saas]] - A 100% free modern JS SaaS boilerplate (React, NodeJS, Prisma). Full-featured: Auth (email, google, github, slack, MS), Email sending, Background jobs, Landing page, Payments (Stripe, Polar.sh), Shadcn UI, S3 file upload. AI-ready with tailored AGENTS.md, skills, and Claude Code plugin. One cmd deploy. Powered by Wasp full-stack framework.
 	- [[github.com/weijunext/indie-hacker-tools]] - 收录独立开发者出海技术栈和工具
@@ -4719,7 +4722,7 @@ updateTime:: 12/31/2026, 8:50:44 AM
 	- [[github.com/chathub-dev/chathub]] - No Description Yet.
 	- [[github.com/dubinc/dub.link]] - The modern link attribution platform. Loved by world-class engineering teams at Twilio, Zillow, Jobber, Vercel, Raycast, and more.
 	- [[github.com/goldbergyoni/nodebestpractices]] - ✅ The Node.js best practices list (July 2026)
-	- [[github.com/krahets/hello-algo]] - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語，提供 Python, Java, C++, C, C＃, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现
+	- [[github.com/krahets/hello-algo]] - 《Hello 算法》：动画图解、一键运行的数据结构与算法教程。支持简中、繁中、English、日本語、Русский、한국어，提供 Python, Java, C++, C, C＃, JS, Go, Swift, Rust, Ruby, Kotlin, TS, Dart 等代码实现
 	- [[github.com/lucia-auth/lucia]] - Authentication, simple and clean
 	- [[github.com/open-circle/valibot]] - The modular and type safe schema library for validating structural data 🤖
 	- [[github.com/renovatebot/renovate]] - Home of the Mend Renovate CLI: Cross-platform Dependency Automation by Mend.io
@@ -4892,7 +4895,7 @@ updateTime:: 12/31/2026, 8:50:44 AM
 	- [[github.com/avestura/EyesGuard]] - 👀 Windows Application for protecting your eyes
 - ## [[2022-10-08 Saturday]]
 	- [[github.com/iranee/qnap-openlist-webdav]] - 一款挂载多个云盘的工具
-	- [[github.com/soxoj/maigret]] - 🕵️‍♂️ Collect a dossier on a person by username from 6K websites
+	- [[github.com/soxoj/maigret]] - 🕵️‍♂️ Collect a dossier on a person by username from 30K websites
 - ## [[2022-10-06 Thursday]]
 	- [[github.com/daltonmenezes/aura-theme]] - ✨ A beautiful dark theme for your favorite apps.
 - ## [[2022-10-03 Monday]]
@@ -5142,6 +5145,7 @@ updateTime:: 12/31/2026, 8:50:44 AM
 	- [[github.com/al-one/hass-xiaomi-miot]] - Automatic integrate all Xiaomi devices to HomeAssistant via miot-spec, support Wi-Fi, BLE, ZigBee devices. 小米米家智能家居设备接入Hass集成
 	- [[github.com/zhaoolee/pi]] - 树莓派教程，树莓派防吃灰小分队，让树莓派不再吃灰~
 - ## [[2021-11-01 Monday]]
+	- [[github.com/GrowingGit/GitHub-Chinese-Top-Charts]] - :cn: GitHub中文排行榜，各语言分设「软件 | 资料」榜单，精准定位中文好项目。各取所需，高效学习。
 	- [[github.com/novuhq/novu]] - The open-source communication infrastructure for agents and products
 - ## [[2021-10-31 Sunday]]
 	- [[github.com/arco-design/arco-design-vue]] - A Vue.js 3 UI Library based on Arco Design
