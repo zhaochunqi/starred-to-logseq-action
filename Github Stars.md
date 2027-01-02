@@ -2,8 +2,13 @@ icon:: ⭐
 tags:: 自动更新
 public:: false
 description:: 本页面是每日由 [[GitHub Action]] 自动构建生成的。
-updateTime:: 1/1/2027, 9:07:24 AM
+updateTime:: 1/2/2027, 9:05:24 AM
 
+- ## [[2027-01-02 Saturday]]
+	- [[github.com/acoyfellow/rexweb]] - Native WebKit browser panes for Rex
+	- [[github.com/almonk/bloom]] - Import, develop on simulated film, organise and export photos from a Ricoh GR or Fujifilm X-T50. A Mac app in the spirit of Aperture, written in Blood.
+	- [[github.com/beejmaxx/awesome-rex]] - A curated list of tools, plugins and integrations for the Rex terminal workspace
+	- [[github.com/tornikegomareli/rex-stack]] - My own Rex setup for working with coding agents: GitHub pull requests and issues beside each agent, an agent monitor, edit review, checkpoints, a file tree and more. Most of it is customizable.
 - ## [[2026-12-31 Thursday]]
 	- [[github.com/coder-xieshijie/dev-skills]] - Production-grade Agent Skills: from requirement to a verified, mergeable pull request.
 	- [[github.com/LodyAI/Lody]] - Open-source (Apache-2.0) workspace for Claude Code, Codex, Antigravity & ACP coding agents on desktop & mobile — parallel Git worktrees, local-first sync, and team session sharing.
@@ -125,9 +130,9 @@ updateTime:: 1/1/2027, 9:07:24 AM
 	- [[github.com/integry/propr]] - Open source, self-hosted GitHub orchestration for AI coding agents. Runs Claude Code, Codex, Antigravity, OpenCode and Mistral Vibe on your server and ships every change as a reviewed pull request: issue to PR, AI code review, automated fix loops.
 - ## [[2026-11-28 Saturday]]
 	- [[github.com/fengyiqicoder/awesome-fable-5.2]] - Games, 3D worlds and web pages built with Claude Fable 5.2 that you can actually open — 309 live works (every link checked) + 179 video demos, each with a GIF preview and creator credit. Updated daily.
+	- [[github.com/offhive/nectarlink]] - Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.
 	- [[github.com/phone-harness/phone-harness]] - let your agent control your phone
 	- [[github.com/pithings/unkernel]] - A real Linux kernel, compiled to WebAssembly. It boots to a shell in less than a second.
-	- [[github.com/thtbee/nectarlink]] - Your Android phone and your PC, working as one. Windows, Mac and Linux. Local-first, end-to-end encrypted, no account.
 - ## [[2026-11-27 Friday]]
 	- [[github.com/poco-ai/Agentero]] - Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。
 - ## [[2026-11-25 Wednesday]]
@@ -359,7 +364,7 @@ updateTime:: 1/1/2027, 9:07:24 AM
 	- [[github.com/zosmaai/pi-llm-wiki]] - Self-maintaining, Obsidian-compatible knowledge base for pi — turn raw sources into an interlinked wiki that compounds. Native Open Knowledge Format (OKF) v0.2.
 - ## [[2026-08-28 Friday]]
 	- [[github.com/HEJustinSun/my-girlfriend-jingtian-latex]] - No Description Yet.
-	- [[github.com/tt-a1i/archify]] - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill for Claude Code, Codex, Cursor and more.
+	- [[github.com/tt-a1i/archify]] - Turn any idea, plan, or codebase into an interactive diagram or one-page answer: 10 diagram types, Architecture Diagnosis, Story video and PR walkthroughs. An Agent Skill & MCP server for Claude Code, Codex, Cursor and more.
 	- [[github.com/tt-a1i/simplify-codebase]] - Prove and remove accidental codebase complexity without breaking behavior.
 - ## [[2026-08-27 Thursday]]
 	- [[github.com/kserve/kserve]] - Standardized Distributed Generative and Predictive AI Inference Platform for Scalable, Multi-Framework Deployment on Kubernetes
@@ -440,7 +445,7 @@ updateTime:: 1/1/2027, 9:07:24 AM
 	- [[github.com/kirodotdev/KiroCrew]] - A persistent workspace for development work that self-improves and continues beyond one session.
 	- [[github.com/serjs/socks5-server]] - No Description Yet.
 - ## [[2026-08-05 Wednesday]]
-	- [[github.com/dongyubin/DockerHub]] - 2026年12月更新，目前国内可用Docker镜像源汇总，DockerHub国内镜像加速列表，🚀DockerHub镜像加速器
+	- [[github.com/dongyubin/DockerHub]] - 2027年1月更新，目前国内可用Docker镜像源汇总，DockerHub国内镜像加速列表，🚀DockerHub镜像加速器
 	- [[github.com/Infisical/agent-vault]] - A HTTP credential proxy and vault for AI agents like Claude Code, OpenClaw, Hermes, custom agents + harnesses, and more.
 	- [[github.com/mcuadros/ofelia]] - A docker job scheduler (aka. crontab for docker)
 	- [[github.com/moghtech/komodo]] - 🦎 a tool to build and deploy software on many servers 🦎
@@ -802,7 +807,7 @@ updateTime:: 1/1/2027, 9:07:24 AM
 	- [[github.com/toon-format/toon-rust]] - 🦀 Community-driven Rust implementation of TOON
 	- [[github.com/tw93/Kami]] - 👩‍🚒 Good content deserves good paper. Layout rules and templates that let AI agents export PDF, PNG and editable PowerPoint.
 	- [[github.com/VoltAgent/awesome-codex-subagents]] - A collection of 130+ specialized Codex subagents covering a wide range of development use cases.
-	- [[github.com/w3dev33/beads-task-issue-tracker]] - This project's successor is PaiR (v0.62.0) - download at https://pair.w3dev.fr
+	- [[github.com/w3dev33/beads-task-issue-tracker]] - This project's successor is PaiR (v0.63.0) - download at https://pair.w3dev.fr
 - ## [[2026-04-25 Saturday]]
 	- [[github.com/adr/madr]] - Markdown Architectural Decision Records
 	- [[github.com/eljulians/skillfile]] - Manage AI skills and agents like dependencies, with built-in search across 100K+ community skills. Lock versions, keep your edits on update, install to Claude Code, Codex, Cursor and more.
@@ -1335,7 +1340,7 @@ updateTime:: 1/1/2027, 9:07:24 AM
 	- [[github.com/requestly/requestly]] - Community hub for Requestly API Client — bugs, feature requests, and roadmap. The privacy-first Postman alternative.
 	- [[github.com/rgwood/systemctl-tui]] - A fast, simple TUI for interacting with systemd services and their logs
 	- [[github.com/ridafkih/keeper.sh]] - Calendar sync tool & universal calendar MCP server. Aggregate, sync and control calendars on Google, Outlook, Office 365, iCloud, CalDAV or ICS.
-	- [[github.com/rohanprasadofficial/localflare]] - local cloudflare
+	- [[github.com/rohanprasadofficial/localflare]] - Local development and testing for Cloudflare Workers. Inspect D1, KV, R2, Durable Objects and Queues in Localflare Studio.
 	- [[github.com/sweetpad-dev/sweetpad]] - xcodebuild for humans and agents: build, run, debug, and test iOS, macOS, tvOS, watchOS, and visionOS apps from your terminal.
 	- [[github.com/technomancer702/nodecast-tv]] - A self-hosted web application that lets you stream Live TV, Movies, and Series from your Xtream Codes or M3U provider directly in your browser. It's built with performance in mind and handles large libraries smoothly.
 - ## [[2026-01-02 Friday]]
@@ -1378,7 +1383,7 @@ updateTime:: 1/1/2027, 9:07:24 AM
 	- [[github.com/johnwarne/upvote-rss]] - Generate rich RSS feeds from Reddit, Hacker News, Lemmy, Mbin, and more
 	- [[github.com/LogicLabs-OU/OpenArchiver]] - An open-source platform for legally compliant email archiving.
 	- [[github.com/papra-hq/papra]] - The minimalistic document archiving platform.
-	- [[github.com/PatchMon/PatchMon]] - Linux Patch Management & Automation Platform
+	- [[github.com/PatchMon/PatchMon]] - Open source Linux patch management platform, including Windows, macOS and FreeBSD
 	- [[github.com/pranshuparmar/witr]] - Why is this running? Trace any process, port, container, or file back to what started it - CLI + TUI.
 	- [[github.com/Ranchero-Software/NetNewsWire]] - RSS reader for macOS and iOS.
 	- [[github.com/rustmailer/bichon]] - Bichon – A lightweight, high-performance Rust email archiver with WebUI
@@ -1694,7 +1699,7 @@ updateTime:: 1/1/2027, 9:07:24 AM
 	- [[github.com/agentic-commerce-protocol/agentic-commerce-protocol]] - The Agentic Commerce Protocol (ACP) is an interaction model and open standard for connecting buyers, their AI agents, and businesses to complete purchases seamlessly. The specification is currently maintained by OpenAI and Stripe.
 	- [[github.com/dbeaver/dbeaver]] - Free universal database tool and SQL client
 	- [[github.com/dingdangdog/cashbook]] - 适合家庭部署的私人记账本！
-	- [[github.com/dongyubin/IPTV]] - 2026年12月更新直播源，体育直播源、F1直播源，IPTV电视直播源、APTV电视直播源、IPTV直播软件、中国IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6，TVBox接口，福利节目源，IPTV检查工具、电视家替代APP
+	- [[github.com/dongyubin/IPTV]] - 2027年1月更新直播源，体育直播源、F1直播源，IPTV电视直播源、APTV电视直播源、IPTV直播软件、中国IPTV直播源M3U、TV观看工具，iptv最新可用直播源iptv4/iptv6，TVBox接口，福利节目源，IPTV检查工具、电视家替代APP
 	- [[github.com/juliangarnier/anime]] - JavaScript animation engine
 	- [[github.com/maxiee/the_maeiee_book]] - 《The Maeiee's Book》（简称 TMB）
 	- [[github.com/neovateai/neovate-code]] - Neovate Code is a code agent to enhance your development. You can use it to generate code, fix bugs, review code, add tests, and more. You can run it in interactive mode or headless mode.
@@ -2862,7 +2867,7 @@ updateTime:: 1/1/2027, 9:07:24 AM
 	- [[github.com/a690700752/KJump]] - Easymotion for IdeaVim
 	- [[github.com/h5bp/html5-boilerplate]] - A professional front-end template for building fast, robust, and adaptable web apps or sites.
 	- [[github.com/nukeop/nuclear]] - Streaming music player that finds free music for you
-	- [[github.com/oxsecurity/megalinter]] - 🦙 MegaLinter analyzes 50 languages, 22 formats, 21 tooling formats, excessive copy-pastes, spelling mistakes and security issues in your repository sources with a GitHub Action, other CI tools or locally.
+	- [[github.com/oxsecurity/megalinter]] - 🦙 Lint your whole repository in one command: 66 languages, 22 formats, security, spelling and copy-pastes. In CI, on your machine, or as the guardrail of your coding agent.
 	- [[github.com/shortlink-org/shortlink]] - Shortlink service (Microservice example) ⭐️ Star the repo if you like it!
 	- [[github.com/zlwaterfield/scramble]] - Open-Source Grammarly Alternative
 - ## [[2024-09-24 Tuesday]]
@@ -3093,7 +3098,7 @@ updateTime:: 1/1/2027, 9:07:24 AM
 	- [[github.com/folke/todo-comments.nvim]] - ✅  Highlight, list and search todo comments in your projects
 - ## [[2024-07-09 Tuesday]]
 	- [[github.com/ente/ente]] - 💚 End-to-end encrypted cloud for everything.
-	- [[github.com/mr-karan/doggo]] - :dog: Command-line DNS Client for Humans. Written in Golang
+	- [[github.com/mr-karan/doggo]] - 🐶 Command-line DNS Client for Humans. Written in Golang
 	- [[github.com/nieheyong/starflare]] - A web app helps you manage your GitHub stars simply and efficiently
 	- [[github.com/robusta-dev/krr]] - Prometheus-based Kubernetes Resource Recommendations
 - ## [[2024-07-08 Monday]]
@@ -3975,7 +3980,7 @@ updateTime:: 1/1/2027, 9:07:24 AM
 	- [[github.com/exelban/stats]] - macOS system monitor in your menu bar
 	- [[github.com/gobackup/gobackup]] - 🗄 CLI tool for backup your databases, files to cloud storages in schedully.
 	- [[github.com/irbis-sh/zen-desktop]] - System-wide ad-blocker and privacy guard for Windows, macOS and Linux.
-	- [[github.com/jhuckaby/Cronicle]] - A simple, distributed task scheduler and runner with a web based UI.
+	- [[github.com/jhuckaby/Cronicle]] - A simple, distributed task scheduler and runner with a web based UI. #Archived
 	- [[github.com/muety/wakapi]] - 📊 A minimalist, self-hosted WakaTime-compatible backend for coding statistics
 	- [[github.com/RayWangQvQ/BiliBiliToolPro]] - B 站（bilibili）自动任务工具，支持docker、青龙、k8s等多种部署方式。全面拥抱AI。敏感肌也能用。
 - ## [[2023-12-07 Thursday]]
